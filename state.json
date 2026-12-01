@@ -1,1 +1,602 @@
-{}
+{
+  "0G": {
+    "state": "neutral",
+    "rsi": 45.08,
+    "price": 0.1059,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "2Z": {
+    "state": "neutral",
+    "rsi": 48.67,
+    "price": 0.01663,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "A2Z": {
+    "state": "bear",
+    "rsi": 13.88,
+    "price": 8.4e-05,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "A47": {
+    "state": "bear",
+    "rsi": 42.99,
+    "price": 0.0006329,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "A8": {
+    "state": "neutral",
+    "rsi": 43.92,
+    "price": 0.002992,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AAL": {
+    "state": "neutral",
+    "rsi": 56.42,
+    "price": 12.866,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AAOI": {
+    "state": "bull",
+    "rsi": 60.36,
+    "price": 44.2,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AAOIB": {
+    "state": "bull",
+    "rsi": 63.73,
+    "price": 44.18,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AAPLB": {
+    "state": "neutral",
+    "rsi": 43.91,
+    "price": 352.69,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AAPLG": {
+    "state": "bear",
+    "rsi": 42.92,
+    "price": 352.36,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AAPLON": {
+    "state": "neutral",
+    "rsi": 45.42,
+    "price": 353.02,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AAPLX": {
+    "state": "neutral",
+    "rsi": 43.81,
+    "price": 352.79,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AAPU": {
+    "state": "neutral",
+    "rsi": 44.42,
+    "price": 48.375,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AARK": {
+    "state": "bear",
+    "rsi": 30.29,
+    "price": 0.0005876,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AART": {
+    "state": "bear",
+    "rsi": 42.46,
+    "price": 9.61e-06,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AAVE": {
+    "state": "neutral",
+    "rsi": 50.24,
+    "price": 98.43,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AB": {
+    "state": "neutral",
+    "rsi": 49.73,
+    "price": 0.0005197,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ABBV": {
+    "state": "neutral",
+    "rsi": 44.38,
+    "price": 290.14,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ABBVG": {
+    "state": "neutral",
+    "rsi": 43.39,
+    "price": 289.87,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ABBVX": {
+    "state": "neutral",
+    "rsi": 45.96,
+    "price": 290.29,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ABNB": {
+    "state": "neutral",
+    "rsi": 52.6,
+    "price": 178.09,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ABT": {
+    "state": "neutral",
+    "rsi": 44.81,
+    "price": 0.2068,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ABTON": {
+    "state": "neutral",
+    "rsi": 46.24,
+    "price": 106.04,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ABTX": {
+    "state": "neutral",
+    "rsi": 51.0,
+    "price": 106.33,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ACA": {
+    "state": "bear",
+    "rsi": 22.1,
+    "price": 0.0018,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ACCELINK": {
+    "state": "bull",
+    "rsi": 78.67,
+    "price": 15.44,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ACE": {
+    "state": "neutral",
+    "rsi": 46.03,
+    "price": 0.08078,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ACH": {
+    "state": "neutral",
+    "rsi": 48.86,
+    "price": 0.003665,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ACHR": {
+    "state": "neutral",
+    "rsi": 55.56,
+    "price": 3.371,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ACM": {
+    "state": "neutral",
+    "rsi": 46.35,
+    "price": 0.203,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ACN": {
+    "state": "bear",
+    "rsi": 35.52,
+    "price": 0.003092,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ACN1": {
+    "state": "bear",
+    "rsi": 36.97,
+    "price": 0.003088,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ACNON": {
+    "state": "neutral",
+    "rsi": 53.97,
+    "price": 239.43,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ACNX": {
+    "state": "neutral",
+    "rsi": 48.0,
+    "price": 237.02,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ACP": {
+    "state": "neutral",
+    "rsi": 49.68,
+    "price": 0.001986,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ACS": {
+    "state": "neutral",
+    "rsi": 56.46,
+    "price": 0.000122,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ACT": {
+    "state": "bear",
+    "rsi": 28.29,
+    "price": 0.006993,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ACU": {
+    "state": "bull",
+    "rsi": 59.84,
+    "price": 0.11179,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ACX": {
+    "state": "neutral",
+    "rsi": 52.49,
+    "price": 0.04123,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ADA": {
+    "state": "neutral",
+    "rsi": 54.87,
+    "price": 0.1515,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ADAPAD": {
+    "state": "bear",
+    "rsi": 41.1,
+    "price": 8.526e-05,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ADBE": {
+    "state": "bear",
+    "rsi": 34.44,
+    "price": 225.42,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ADBEB": {
+    "state": "bear",
+    "rsi": 35.41,
+    "price": 225.37,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ADI": {
+    "state": "neutral",
+    "rsi": 52.58,
+    "price": 355.57,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ADP": {
+    "state": "bear",
+    "rsi": 32.75,
+    "price": 0.0002736,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ADSK": {
+    "state": "bear",
+    "rsi": 33.11,
+    "price": 242.64,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ADX": {
+    "state": "neutral",
+    "rsi": 47.88,
+    "price": 0.0422,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AE": {
+    "state": "bull",
+    "rsi": 58.43,
+    "price": 0.003503,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AEON": {
+    "state": "neutral",
+    "rsi": 44.16,
+    "price": 0.0179,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AERGO": {
+    "state": "bear",
+    "rsi": 34.22,
+    "price": 0.0635,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AERO": {
+    "state": "neutral",
+    "rsi": 48.61,
+    "price": 0.4082,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AEVO": {
+    "state": "neutral",
+    "rsi": 45.74,
+    "price": 0.0159,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AFC": {
+    "state": "bear",
+    "rsi": 35.71,
+    "price": 0.1153,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AGG": {
+    "state": "neutral",
+    "rsi": 52.63,
+    "price": 96.91,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AGGON": {
+    "state": "neutral",
+    "rsi": 49.24,
+    "price": 95.85,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AGI": {
+    "state": "bear",
+    "rsi": 37.05,
+    "price": 0.002944,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AGIX": {
+    "state": "neutral",
+    "rsi": 45.75,
+    "price": 0.6141,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AGLD": {
+    "state": "neutral",
+    "rsi": 48.37,
+    "price": 0.135,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AGPU": {
+    "state": "bull",
+    "rsi": 61.27,
+    "price": 7.568,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AGPUB": {
+    "state": "bull",
+    "rsi": 65.78,
+    "price": 7.59,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AGT": {
+    "state": "bear",
+    "rsi": 20.93,
+    "price": 0.01102,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AI": {
+    "state": "bear",
+    "rsi": 37.77,
+    "price": 0.0124,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AIA": {
+    "state": "bear",
+    "rsi": 39.58,
+    "price": 0.06115,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AIAV": {
+    "state": "neutral",
+    "rsi": 43.7,
+    "price": 0.0004799,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AIC": {
+    "state": "bull",
+    "rsi": 58.74,
+    "price": 0.011466,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AIDOGE": {
+    "state": "bear",
+    "rsi": 25.68,
+    "price": 4.82e-12,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AIGENSYN": {
+    "state": "neutral",
+    "rsi": 53.83,
+    "price": 0.01522,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AIN": {
+    "state": "bear",
+    "rsi": 42.62,
+    "price": 0.09853,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AINVDA": {
+    "state": "neutral",
+    "rsi": 49.05,
+    "price": 0.01989,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AIO": {
+    "state": "neutral",
+    "rsi": 45.46,
+    "price": 0.02919,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AION": {
+    "state": "bear",
+    "rsi": 9.39,
+    "price": 0.00943,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AIOT": {
+    "state": "bear",
+    "rsi": 37.32,
+    "price": 0.07491,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AIOZ": {
+    "state": "bear",
+    "rsi": 42.88,
+    "price": 0.07205,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AIR": {
+    "state": "neutral",
+    "rsi": 48.2,
+    "price": 0.003507,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AIRDROP": {
+    "state": "bear",
+    "rsi": 34.49,
+    "price": 2.077e-05,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AIV": {
+    "state": "bull",
+    "rsi": 59.43,
+    "price": 0.0019471,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AIXBT": {
+    "state": "neutral",
+    "rsi": 49.15,
+    "price": 0.0125,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AKAM": {
+    "state": "bull",
+    "rsi": 69.06,
+    "price": 94.54,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AKE": {
+    "state": "bear",
+    "rsi": 21.61,
+    "price": 0.000895,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AKESO": {
+    "state": "bull",
+    "rsi": 78.49,
+    "price": 9.837,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AKRO": {
+    "state": "bear",
+    "rsi": 9.71,
+    "price": 0.000981,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "AKT": {
+    "state": "neutral",
+    "rsi": 48.34,
+    "price": 0.494,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ALA": {
+    "state": "bull",
+    "rsi": 84.9,
+    "price": 0.01996,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ALAB": {
+    "state": "bull",
+    "rsi": 65.28,
+    "price": 228.8,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ALABB": {
+    "state": "bull",
+    "rsi": 66.6,
+    "price": 228.67,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ALB": {
+    "state": "neutral",
+    "rsi": 47.57,
+    "price": 82.92,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ALCH": {
+    "state": "neutral",
+    "rsi": 55.97,
+    "price": 0.02986,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ALCX": {
+    "state": "bear",
+    "rsi": 26.06,
+    "price": 1.91,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ALE": {
+    "state": "bear",
+    "rsi": 25.58,
+    "price": 0.258,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ALEO": {
+    "state": "bear",
+    "rsi": 29.07,
+    "price": 0.02702,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ALEPH": {
+    "state": "neutral",
+    "rsi": 56.22,
+    "price": 0.011211,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ALEX": {
+    "state": "bull",
+    "rsi": 69.83,
+    "price": 0.0025819,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ALGO": {
+    "state": "neutral",
+    "rsi": 54.44,
+    "price": 0.08091,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ALI": {
+    "state": "bull",
+    "rsi": 75.91,
+    "price": 0.0011666,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ALICE": {
+    "state": "neutral",
+    "rsi": 52.61,
+    "price": 0.1017,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ALIGN": {
+    "state": "bear",
+    "rsi": 38.81,
+    "price": 0.002906,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ALKIMI": {
+    "state": "bear",
+    "rsi": 13.42,
+    "price": 0.000233,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ALL": {
+    "state": "neutral",
+    "rsi": 53.41,
+    "price": 0.4618,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ALLO": {
+    "state": "bear",
+    "rsi": 36.61,
+    "price": 0.11732,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  },
+  "ALPA": {
+    "state": "neutral",
+    "rsi": 47.41,
+    "price": 0.000648,
+    "updated_pkt": "01 Dec 2026, 04:41:04 PM PKT"
+  }
+}
