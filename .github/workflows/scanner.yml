@@ -1,21 +1,9 @@
-# Daily RSI-7 Scanner v1 (multi-exchange v3) — bilkul free, GitHub Actions par chalta hai
-# Har 5 minute par run hota hai. HAR RUN MEIN SIRF EK BATCH (100 coins)
-# scan hota hai — rotation.json batata hai agla batch kaun sa hai.
-# Tamam ~5,600 coins (Binance + Bitget + Gate.io, futures + spot)
-# = ~56 batches = poora cycle ~4 ghante 40 minute.
-# Phir dobara Batch 1 se start.
-#
-# FREE QUOTA — ZAROORI: repo PUBLIC rakho to GitHub Actions minutes
-# public repo par FREE hain (unlimited). Agar repo PRIVATE hai to
-# free account mein sirf 2,000 minutes/month milte hain aur har 5 min
-# par ~8,640 runs/month banenge — quota ~7 din mein khatam ho jayega.
-# Is liye: ya repo Public rakho, ya cron ko '*/15' kar do.
 name: RSI Daily Scanner
 
 on:
   schedule:
-    - cron: "*/5 * * * *"   # har 5 minute — ek batch per run (UTC time par chalta hai, farq nahi parta)
-  workflow_dispatch:         # GitHub se haath se bhi "Run workflow" daba sakte hain
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -35,7 +23,7 @@ jobs:
       - name: Requests install karo
         run: pip install -r requirements.txt
 
-      - name: Scanner chalao (ek batch — 100 coins)
+      - name: Scanner chalao
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -43,21 +31,10 @@ jobs:
           SEND_SUMMARY: "true"
         run: python3 rsi_scanner_daily.py
 
-      - name: State wapas save karo (repeat alert + rotation ke liye)
-        # state.json mein har coin ki aakhri state, rotation.json mein agla
-        # batch number, cache_daily.json mein band daily closes,
-        # universe.json mein teeno exchanges ki coin list hoti hai.
-        # In ko commit kiye baghair har run pehla run lagega: dobara alert
-        # bhejega AUR hamesha Batch 1 hi scan karega.
+      - name: State wapas save karo
         run: |
           git config user.name "rsi-scanner-daily"
           git config user.email "rsi-scanner-daily@users.noreply.github.com"
           git add state.json rotation.json cache_daily.json universe.json
           git diff --cached --quiet || git commit -m "Update scanner state [skip ci]"
           git push
-```[cite: 2, 3, 4, 5]
-
-### Paste karte waqt dhyan rakhein
-* File ka exact path `.github/workflows/scanner.yml` hona chahiye[cite: 2].
-* YAML mein spaces (indentation) zaroori hain—isay copy karke seedha paste karein aur spaces khud se na badlein[cite: 3].
-* Agar ab bhi koi YAML ya workflow error aaye to exact error message bhej dein, main usay foran theek kar dunga.
