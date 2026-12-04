@@ -2956,5 +2956,605 @@
     "rsi": 20.22,
     "price": 93.66,
     "updated_pkt": "04 Dec 2026, 09:27:52 PM PKT"
+  },
+  "COING": {
+    "state": "bear",
+    "rsi": 16.14,
+    "price": 89.02,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "COINON": {
+    "state": "bear",
+    "rsi": 16.25,
+    "price": 88.92,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "COINX": {
+    "state": "bear",
+    "rsi": 16.04,
+    "price": 88.77,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "COLLECT": {
+    "state": "bear",
+    "rsi": 26.95,
+    "price": 0.0219,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "COMBO": {
+    "state": "bear",
+    "rsi": 7.16,
+    "price": 0.0276,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "COMMON": {
+    "state": "bear",
+    "rsi": 38.3,
+    "price": 1.756e-05,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "COMP": {
+    "state": "bear",
+    "rsi": 15.47,
+    "price": 14.87,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CONL": {
+    "state": "bear",
+    "rsi": 24.25,
+    "price": 1.146,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "COOKIE": {
+    "state": "bear",
+    "rsi": 16.19,
+    "price": 0.005674,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "COP": {
+    "state": "neutral",
+    "rsi": 46.76,
+    "price": 137.49,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "COPPER": {
+    "state": "neutral",
+    "rsi": 45.18,
+    "price": 5.616,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "COQ": {
+    "state": "bear",
+    "rsi": 12.55,
+    "price": 5.59e-08,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CORE": {
+    "state": "bear",
+    "rsi": 7.16,
+    "price": 0.00523,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CORN": {
+    "state": "bear",
+    "rsi": 1.43,
+    "price": 0.004258,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CORZ": {
+    "state": "bear",
+    "rsi": 42.93,
+    "price": 11.592,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "COS": {
+    "state": "bear",
+    "rsi": 11.01,
+    "price": 0.000251,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "COST": {
+    "state": "neutral",
+    "rsi": 56.75,
+    "price": 1104.48,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "COSTG": {
+    "state": "bull",
+    "rsi": 63.92,
+    "price": 1106.23,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "COTI": {
+    "state": "bear",
+    "rsi": 12.4,
+    "price": 0.00601,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "COW": {
+    "state": "bear",
+    "rsi": 21.45,
+    "price": 0.0813,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CP": {
+    "state": "bear",
+    "rsi": 22.01,
+    "price": 0.004078,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CPNG": {
+    "state": "bull",
+    "rsi": 58.28,
+    "price": 16.238,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRCLB": {
+    "state": "bear",
+    "rsi": 18.21,
+    "price": 43.37,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRCLG": {
+    "state": "bear",
+    "rsi": 18.87,
+    "price": 43.48,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRCLON": {
+    "state": "bear",
+    "rsi": 18.54,
+    "price": 43.49,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRCLX": {
+    "state": "bear",
+    "rsi": 18.35,
+    "price": 43.41,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRDO": {
+    "state": "bear",
+    "rsi": 36.86,
+    "price": 100.97,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRDOB": {
+    "state": "bear",
+    "rsi": 36.83,
+    "price": 101.38,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRE": {
+    "state": "bull",
+    "rsi": 70.75,
+    "price": 0.0002734,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CREAM": {
+    "state": "neutral",
+    "rsi": 45.19,
+    "price": 2.1,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CREDI": {
+    "state": "bear",
+    "rsi": 26.62,
+    "price": 0.000361,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CREO": {
+    "state": "bear",
+    "rsi": 35.22,
+    "price": 0.0022035,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRF": {
+    "state": "bear",
+    "rsi": 39.39,
+    "price": 6.949e-05,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRM": {
+    "state": "bear",
+    "rsi": 34.01,
+    "price": 178.48,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRMB": {
+    "state": "bear",
+    "rsi": 34.42,
+    "price": 177.91,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRML": {
+    "state": "bear",
+    "rsi": 37.47,
+    "price": 3.01,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRO": {
+    "state": "bear",
+    "rsi": 11.21,
+    "price": 0.03152,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CROSS": {
+    "state": "bear",
+    "rsi": 30.96,
+    "price": 0.11386,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CROWN": {
+    "state": "bear",
+    "rsi": 15.72,
+    "price": 0.04194,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRTS": {
+    "state": "bear",
+    "rsi": 20.12,
+    "price": 4.07e-05,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRU": {
+    "state": "bear",
+    "rsi": 24.18,
+    "price": 0.00441,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRV": {
+    "state": "bear",
+    "rsi": 8.57,
+    "price": 0.1276,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRVUSD": {
+    "state": "bear",
+    "rsi": 13.86,
+    "price": 0.8326,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRWD": {
+    "state": "bull",
+    "rsi": 68.29,
+    "price": 263.88,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRWDB": {
+    "state": "bull",
+    "rsi": 75.04,
+    "price": 264.63,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRWDX": {
+    "state": "bull",
+    "rsi": 83.49,
+    "price": 272.7,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRWV": {
+    "state": "neutral",
+    "rsi": 47.38,
+    "price": 46.83,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRWVB": {
+    "state": "neutral",
+    "rsi": 47.24,
+    "price": 46.86,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CRWVG": {
+    "state": "neutral",
+    "rsi": 47.63,
+    "price": 46.95,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CSCO": {
+    "state": "bull",
+    "rsi": 85.99,
+    "price": 109.64,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CSCOG": {
+    "state": "bull",
+    "rsi": 84.98,
+    "price": 109.43,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CSCOON": {
+    "state": "bull",
+    "rsi": 84.15,
+    "price": 109.35,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CSCOX": {
+    "state": "bull",
+    "rsi": 84.56,
+    "price": 109.13,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CSOPSAMSUNG2L": {
+    "state": "neutral",
+    "rsi": 45.96,
+    "price": 4.127,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CSOPSK2LHKD": {
+    "state": "neutral",
+    "rsi": 52.29,
+    "price": 15.782,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CSOPSKHYNIX2L": {
+    "state": "neutral",
+    "rsi": 51.35,
+    "price": 2.016,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CSOPSS2LHKD": {
+    "state": "neutral",
+    "rsi": 46.49,
+    "price": 32.49,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CSPR": {
+    "state": "bear",
+    "rsi": 22.8,
+    "price": 0.0014683,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CSX": {
+    "state": "bull",
+    "rsi": 64.62,
+    "price": 52.41,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CT": {
+    "state": "bear",
+    "rsi": 33.7,
+    "price": 0.11614,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CTC": {
+    "state": "bear",
+    "rsi": 26.87,
+    "price": 0.05229,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CTK": {
+    "state": "bear",
+    "rsi": 12.12,
+    "price": 0.0537,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CTP": {
+    "state": "neutral",
+    "rsi": 48.83,
+    "price": 0.0005269,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CTR": {
+    "state": "bear",
+    "rsi": 41.54,
+    "price": 0.015003,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CTSI": {
+    "state": "bear",
+    "rsi": 10.82,
+    "price": 0.01559,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CTXC": {
+    "state": "bear",
+    "rsi": 16.91,
+    "price": 0.0634,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CUDIS": {
+    "state": "bear",
+    "rsi": 17.45,
+    "price": 0.0001012,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CVAULTCORE": {
+    "state": "bear",
+    "rsi": 32.4,
+    "price": 3339.0,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CVC": {
+    "state": "bear",
+    "rsi": 10.47,
+    "price": 0.01204,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CVNA": {
+    "state": "bull",
+    "rsi": 61.65,
+    "price": 73.0,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CVP": {
+    "state": "bear",
+    "rsi": 9.51,
+    "price": 0.0339,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CVS": {
+    "state": "bull",
+    "rsi": 65.19,
+    "price": 86.76,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CVX": {
+    "state": "bear",
+    "rsi": 10.91,
+    "price": 0.848,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CVXG": {
+    "state": "neutral",
+    "rsi": 45.42,
+    "price": 211.97,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CVXON": {
+    "state": "neutral",
+    "rsi": 44.76,
+    "price": 212.08,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CWAR": {
+    "state": "neutral",
+    "rsi": 46.04,
+    "price": 0.0001942,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CWEB": {
+    "state": "bear",
+    "rsi": 38.14,
+    "price": 0.0001658,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CWIF": {
+    "state": "neutral",
+    "rsi": 47.62,
+    "price": 1.136e-08,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CWS": {
+    "state": "neutral",
+    "rsi": 49.48,
+    "price": 0.001505,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CXMT": {
+    "state": "bull",
+    "rsi": 58.36,
+    "price": 5.872,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CXT": {
+    "state": "neutral",
+    "rsi": 53.96,
+    "price": 0.001127,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CYBER": {
+    "state": "bear",
+    "rsi": 21.65,
+    "price": 0.1598,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CYPH": {
+    "state": "neutral",
+    "rsi": 55.78,
+    "price": 1.9028,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CYPHB": {
+    "state": "neutral",
+    "rsi": 55.6,
+    "price": 1.9,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CYRUS": {
+    "state": "neutral",
+    "rsi": 55.07,
+    "price": 9.295e-06,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "CYS": {
+    "state": "bear",
+    "rsi": 18.26,
+    "price": 0.03087,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "D2T": {
+    "state": "bear",
+    "rsi": 42.77,
+    "price": 2.994e-05,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "DADDY": {
+    "state": "bear",
+    "rsi": 29.19,
+    "price": 0.004198,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "DAG": {
+    "state": "bear",
+    "rsi": 15.04,
+    "price": 0.002185,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "DANGOTE": {
+    "state": "bear",
+    "rsi": 28.76,
+    "price": 0.4574,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "DAO": {
+    "state": "bear",
+    "rsi": 31.22,
+    "price": 0.01517,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "DAR": {
+    "state": "bull",
+    "rsi": 75.44,
+    "price": 0.21707,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "DASH": {
+    "state": "bear",
+    "rsi": 13.67,
+    "price": 28.23,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "DATA": {
+    "state": "bear",
+    "rsi": 20.57,
+    "price": 0.00088,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "DATAIP": {
+    "state": "bear",
+    "rsi": 11.82,
+    "price": 0.0534,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "DBC": {
+    "state": "neutral",
+    "rsi": 50.18,
+    "price": 9.526e-05,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "DBR": {
+    "state": "bear",
+    "rsi": 26.49,
+    "price": 0.01181,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "DCR": {
+    "state": "bear",
+    "rsi": 14.7,
+    "price": 9.09,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "DCTY": {
+    "state": "bear",
+    "rsi": 18.51,
+    "price": 0.000713,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "DDOG": {
+    "state": "bull",
+    "rsi": 60.8,
+    "price": 184.33,
+    "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
   }
 }
