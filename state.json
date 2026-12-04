@@ -1780,5 +1780,587 @@
     "rsi": 21.91,
     "price": 52503.89,
     "updated_pkt": "03 Dec 2026, 04:58:38 PM PKT"
+  },
+  "BGSC": {
+    "state": "neutral",
+    "rsi": 52.57,
+    "price": 0.000855,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BGSOL": {
+    "state": "bear",
+    "rsi": 35.42,
+    "price": 79.88,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BHARTIARTL": {
+    "state": "bear",
+    "rsi": 38.8,
+    "price": 22.114,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BHP": {
+    "state": "bull",
+    "rsi": 58.32,
+    "price": 74.68,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BICO": {
+    "state": "bear",
+    "rsi": 32.03,
+    "price": 0.00985,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BID": {
+    "state": "bear",
+    "rsi": 19.92,
+    "price": 0.003157,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BIDU": {
+    "state": "bear",
+    "rsi": 38.1,
+    "price": 63.32,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BIFI": {
+    "state": "bear",
+    "rsi": 11.82,
+    "price": 32.1,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BIFIF": {
+    "state": "bear",
+    "rsi": 42.74,
+    "price": 0.0002814,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BIGPUMP": {
+    "state": "bear",
+    "rsi": 27.83,
+    "price": 1.668e-07,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BIGTIME": {
+    "state": "neutral",
+    "rsi": 54.98,
+    "price": 0.004873,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BIIB": {
+    "state": "bull",
+    "rsi": 83.62,
+    "price": 302.65,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BILL": {
+    "state": "neutral",
+    "rsi": 51.82,
+    "price": 0.004448,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BIO": {
+    "state": "bear",
+    "rsi": 25.47,
+    "price": 0.01367,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BIRB": {
+    "state": "bear",
+    "rsi": 33.39,
+    "price": 0.05168,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BITBOARD": {
+    "state": "bull",
+    "rsi": 62.7,
+    "price": 6.67e-05,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BITO": {
+    "state": "bear",
+    "rsi": 33.47,
+    "price": 13.534,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BIWIN": {
+    "state": "neutral",
+    "rsi": 55.53,
+    "price": 20.95,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BKNG": {
+    "state": "bear",
+    "rsi": 40.11,
+    "price": 148.14,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BKRW": {
+    "state": "bear",
+    "rsi": 1.08,
+    "price": 0.0,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BLD": {
+    "state": "bear",
+    "rsi": 3.74,
+    "price": 0.002199,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BLEND": {
+    "state": "bear",
+    "rsi": 30.9,
+    "price": 0.04176,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BLESS": {
+    "state": "bear",
+    "rsi": 41.62,
+    "price": 0.0128,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BLKDIGON": {
+    "state": "bull",
+    "rsi": 62.47,
+    "price": 4.793,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BLKGRWON": {
+    "state": "neutral",
+    "rsi": 54.03,
+    "price": 4.653,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BLKHION": {
+    "state": "neutral",
+    "rsi": 46.03,
+    "price": 4.875,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BLSH": {
+    "state": "bear",
+    "rsi": 29.6,
+    "price": 17.201,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BLUAI": {
+    "state": "neutral",
+    "rsi": 48.23,
+    "price": 0.006041,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BLUE": {
+    "state": "bear",
+    "rsi": 23.52,
+    "price": 0.004935,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BLUEFOCUS": {
+    "state": "neutral",
+    "rsi": 47.36,
+    "price": 1.799,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BLUM": {
+    "state": "bear",
+    "rsi": 27.96,
+    "price": 0.000603,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BLUR": {
+    "state": "bear",
+    "rsi": 25.62,
+    "price": 0.003788,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BLZ": {
+    "state": "bear",
+    "rsi": 18.4,
+    "price": 0.0582,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BMNRB": {
+    "state": "bear",
+    "rsi": 25.22,
+    "price": 12.76,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BMT": {
+    "state": "bear",
+    "rsi": 18.73,
+    "price": 0.01512,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BNB": {
+    "state": "bear",
+    "rsi": 17.88,
+    "price": 506.8,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BNC": {
+    "state": "bear",
+    "rsi": 25.78,
+    "price": 2.6835,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BNCB": {
+    "state": "bear",
+    "rsi": 19.14,
+    "price": 2.69,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BNKR": {
+    "state": "bear",
+    "rsi": 27.95,
+    "price": 0.0001886,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BNSOL": {
+    "state": "bear",
+    "rsi": 26.99,
+    "price": 76.7,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BNT": {
+    "state": "bear",
+    "rsi": 21.97,
+    "price": 0.2008,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BNX": {
+    "state": "bull",
+    "rsi": 69.38,
+    "price": 1.7819,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BOB": {
+    "state": "bear",
+    "rsi": 19.8,
+    "price": 0.0015218,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BOBA": {
+    "state": "bear",
+    "rsi": 19.93,
+    "price": 0.011587,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BOE": {
+    "state": "bear",
+    "rsi": 26.36,
+    "price": 0.6354,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BOME": {
+    "state": "neutral",
+    "rsi": 49.97,
+    "price": 0.0004882,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BOND": {
+    "state": "bull",
+    "rsi": 66.22,
+    "price": 2.152,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BONE": {
+    "state": "bear",
+    "rsi": 36.5,
+    "price": 0.0372,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BONEBONE": {
+    "state": "bear",
+    "rsi": 3.61,
+    "price": 0.0002593,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BONER": {
+    "state": "bear",
+    "rsi": 38.63,
+    "price": 0.00284,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BONK": {
+    "state": "bear",
+    "rsi": 30.94,
+    "price": 0.002008,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BOOP": {
+    "state": "bear",
+    "rsi": 0.21,
+    "price": 0.003658,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BORA": {
+    "state": "bear",
+    "rsi": 20.24,
+    "price": 0.01767,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BOS": {
+    "state": "bear",
+    "rsi": 17.28,
+    "price": 9.46e-06,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BOSON": {
+    "state": "bear",
+    "rsi": 41.36,
+    "price": 0.012327,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BOT": {
+    "state": "bull",
+    "rsi": 61.92,
+    "price": 22.02,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BOTB": {
+    "state": "bull",
+    "rsi": 66.41,
+    "price": 21.97,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BOTZ": {
+    "state": "neutral",
+    "rsi": 56.59,
+    "price": 30.811,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BOX": {
+    "state": "bear",
+    "rsi": 24.37,
+    "price": 0.01839,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BP": {
+    "state": "neutral",
+    "rsi": 51.66,
+    "price": 44.129,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BPT": {
+    "state": "neutral",
+    "rsi": 56.22,
+    "price": 0.000326,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BR": {
+    "state": "bear",
+    "rsi": 14.77,
+    "price": 0.284,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BRAINON": {
+    "state": "bull",
+    "rsi": 75.54,
+    "price": 4.284,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BRETT": {
+    "state": "bear",
+    "rsi": 36.22,
+    "price": 0.003017,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BREV": {
+    "state": "bear",
+    "rsi": 29.09,
+    "price": 0.05107,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BRI": {
+    "state": "bear",
+    "rsi": 32.84,
+    "price": 0.001989,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BRIC": {
+    "state": "neutral",
+    "rsi": 54.29,
+    "price": 0.0005853,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BRISE": {
+    "state": "bear",
+    "rsi": 24.42,
+    "price": 8.277e-09,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BRKB": {
+    "state": "neutral",
+    "rsi": 55.21,
+    "price": 580.03,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BRKBB": {
+    "state": "neutral",
+    "rsi": 52.27,
+    "price": 578.82,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BRKBG": {
+    "state": "neutral",
+    "rsi": 52.79,
+    "price": 579.11,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BRKL": {
+    "state": "bear",
+    "rsi": 15.94,
+    "price": 0.001061,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BRN": {
+    "state": "neutral",
+    "rsi": 54.0,
+    "price": 0.06153,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BROCCOLI": {
+    "state": "bear",
+    "rsi": 22.67,
+    "price": 0.01149,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BROCCOLI714": {
+    "state": "bear",
+    "rsi": 16.46,
+    "price": 0.01142,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BROCCOLIF3B": {
+    "state": "bear",
+    "rsi": 29.83,
+    "price": 0.003864,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BSB": {
+    "state": "bear",
+    "rsi": 42.52,
+    "price": 0.06888,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BSP": {
+    "state": "bear",
+    "rsi": 36.49,
+    "price": 41.217,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BSPB": {
+    "state": "bear",
+    "rsi": 35.89,
+    "price": 41.1,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BST": {
+    "state": "bear",
+    "rsi": 21.96,
+    "price": 0.003184,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BSV": {
+    "state": "bear",
+    "rsi": 18.97,
+    "price": 12.66,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BSW": {
+    "state": "bear",
+    "rsi": 20.25,
+    "price": 0.0112,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BSX": {
+    "state": "neutral",
+    "rsi": 51.2,
+    "price": 44.38,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BTC": {
+    "state": "bear",
+    "rsi": 9.49,
+    "price": 51119.0,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BTCDOM": {
+    "state": "bear",
+    "rsi": 12.58,
+    "price": 5298.3,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BTCST": {
+    "state": "bear",
+    "rsi": 27.0,
+    "price": 5.35,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BTG": {
+    "state": "neutral",
+    "rsi": 43.57,
+    "price": 17.65,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BTGO": {
+    "state": "bear",
+    "rsi": 27.74,
+    "price": 3.482,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BTGOON": {
+    "state": "bear",
+    "rsi": 40.32,
+    "price": 3.568,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BTR": {
+    "state": "neutral",
+    "rsi": 56.76,
+    "price": 0.04265,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BTRST": {
+    "state": "bear",
+    "rsi": 32.62,
+    "price": 0.0541,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BTS": {
+    "state": "bear",
+    "rsi": 26.59,
+    "price": 0.0054,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BTT": {
+    "state": "bear",
+    "rsi": 9.03,
+    "price": 0.0,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BTTC": {
+    "state": "bear",
+    "rsi": 7.11,
+    "price": 3e-07,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BTW": {
+    "state": "bull",
+    "rsi": 88.07,
+    "price": 2.4091,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BTX": {
+    "state": "bear",
+    "rsi": 30.77,
+    "price": 0.003177,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
+  },
+  "BUCK": {
+    "state": "bear",
+    "rsi": 38.61,
+    "price": 0.0002636,
+    "updated_pkt": "04 Dec 2026, 12:45:25 PM PKT"
   }
 }
