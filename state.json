@@ -3556,5 +3556,605 @@
     "rsi": 60.8,
     "price": 184.33,
     "updated_pkt": "05 Dec 2026, 04:29:03 AM PKT"
+  },
+  "DE": {
+    "state": "bull",
+    "rsi": 65.21,
+    "price": 671.55,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DEBIT": {
+    "state": "bear",
+    "rsi": 30.61,
+    "price": 0.4192,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DEEP": {
+    "state": "bear",
+    "rsi": 16.12,
+    "price": 0.00906,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DEEPSEEK": {
+    "state": "bear",
+    "rsi": 31.54,
+    "price": 3.953e-05,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DEEPTECH": {
+    "state": "bear",
+    "rsi": 35.1,
+    "price": 0.801,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DEGEN": {
+    "state": "bear",
+    "rsi": 14.83,
+    "price": 0.0005185,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DEGO": {
+    "state": "bear",
+    "rsi": 9.82,
+    "price": 0.028,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DELABS": {
+    "state": "bear",
+    "rsi": 6.02,
+    "price": 5.498e-05,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DELL": {
+    "state": "neutral",
+    "rsi": 55.98,
+    "price": 349.5,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DELLB": {
+    "state": "neutral",
+    "rsi": 56.55,
+    "price": 349.57,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DELLG": {
+    "state": "neutral",
+    "rsi": 56.74,
+    "price": 350.04,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DEMINGLI": {
+    "state": "neutral",
+    "rsi": 48.92,
+    "price": 27.3,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DENT": {
+    "state": "bear",
+    "rsi": 8.76,
+    "price": 3.8e-05,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DEP": {
+    "state": "bear",
+    "rsi": 13.11,
+    "price": 0.0009258,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DESO": {
+    "state": "bear",
+    "rsi": 13.15,
+    "price": 0.4908,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DEXE": {
+    "state": "bear",
+    "rsi": 20.86,
+    "price": 0.86,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DF": {
+    "state": "bear",
+    "rsi": 24.71,
+    "price": 0.00164,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DFDVX": {
+    "state": "bear",
+    "rsi": 29.6,
+    "price": 2.092,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DFEN": {
+    "state": "bull",
+    "rsi": 67.41,
+    "price": 52.34,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DGAI": {
+    "state": "bear",
+    "rsi": 38.42,
+    "price": 0.8213,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DGB": {
+    "state": "bear",
+    "rsi": 18.49,
+    "price": 0.00225,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DGMA": {
+    "state": "bull",
+    "rsi": 59.95,
+    "price": 0.008097,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DHR": {
+    "state": "bull",
+    "rsi": 58.98,
+    "price": 230.93,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DHRX": {
+    "state": "neutral",
+    "rsi": 51.01,
+    "price": 229.2,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DHV": {
+    "state": "bear",
+    "rsi": 11.01,
+    "price": 0.003675,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DIA": {
+    "state": "bear",
+    "rsi": 20.9,
+    "price": 0.0945,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DIAM": {
+    "state": "bear",
+    "rsi": 27.46,
+    "price": 0.002649,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DIMO": {
+    "state": "bear",
+    "rsi": 31.65,
+    "price": 0.010519,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DIN": {
+    "state": "bear",
+    "rsi": 42.4,
+    "price": 0.008536,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DIS": {
+    "state": "bull",
+    "rsi": 77.6,
+    "price": 129.88,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DISK": {
+    "state": "bull",
+    "rsi": 60.34,
+    "price": 23.95,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DJT": {
+    "state": "bear",
+    "rsi": 40.66,
+    "price": 3.883,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DJTB": {
+    "state": "bear",
+    "rsi": 40.71,
+    "price": 3.89,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DKA": {
+    "state": "bear",
+    "rsi": 21.03,
+    "price": 0.001951,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DKNG": {
+    "state": "neutral",
+    "rsi": 50.09,
+    "price": 17.626,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DL": {
+    "state": "bear",
+    "rsi": 41.47,
+    "price": 0.00114,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DMC": {
+    "state": "bear",
+    "rsi": 12.02,
+    "price": 0.0001847,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DMTR": {
+    "state": "bear",
+    "rsi": 39.44,
+    "price": 0.005827,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DN": {
+    "state": "bear",
+    "rsi": 9.32,
+    "price": 0.003386,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DNA": {
+    "state": "bear",
+    "rsi": 38.78,
+    "price": 0.14073,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DNT": {
+    "state": "bull",
+    "rsi": 64.11,
+    "price": 0.036,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DOCK": {
+    "state": "bear",
+    "rsi": 22.5,
+    "price": 0.0039,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DODO": {
+    "state": "bear",
+    "rsi": 36.98,
+    "price": 0.03578,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DODOX": {
+    "state": "bear",
+    "rsi": 37.18,
+    "price": 0.035858,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DOG": {
+    "state": "bear",
+    "rsi": 22.17,
+    "price": 0.0005878,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DOGE": {
+    "state": "bear",
+    "rsi": 15.3,
+    "price": 0.04593,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DOGELONMARS": {
+    "state": "bear",
+    "rsi": 25.71,
+    "price": 1.361e-08,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DOGINME": {
+    "state": "bear",
+    "rsi": 23.69,
+    "price": 4.34e-05,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DOGS": {
+    "state": "bear",
+    "rsi": 20.07,
+    "price": 1.896e-05,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DOLO": {
+    "state": "bear",
+    "rsi": 19.65,
+    "price": 0.0147,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DOME": {
+    "state": "bear",
+    "rsi": 16.69,
+    "price": 1.32e-06,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DOOD": {
+    "state": "bear",
+    "rsi": 16.02,
+    "price": 0.00103,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DOOSBOT": {
+    "state": "neutral",
+    "rsi": 54.8,
+    "price": 42.59,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DOOSENER": {
+    "state": "bull",
+    "rsi": 61.03,
+    "price": 37.91,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DOS": {
+    "state": "bear",
+    "rsi": 17.17,
+    "price": 0.0502,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DOT": {
+    "state": "bear",
+    "rsi": 14.86,
+    "price": 0.5089,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DPR": {
+    "state": "bear",
+    "rsi": 33.39,
+    "price": 7.96e-05,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DRAM": {
+    "state": "bull",
+    "rsi": 57.88,
+    "price": 41.87,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DRAMB": {
+    "state": "neutral",
+    "rsi": 56.15,
+    "price": 41.86,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DRAMG": {
+    "state": "bull",
+    "rsi": 57.06,
+    "price": 42.11,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DREP": {
+    "state": "bear",
+    "rsi": 17.41,
+    "price": 0.0256,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DRESS": {
+    "state": "bear",
+    "rsi": 23.62,
+    "price": 9.77e-05,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DRIFT": {
+    "state": "bear",
+    "rsi": 23.37,
+    "price": 0.00713,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DRV": {
+    "state": "bear",
+    "rsi": 39.78,
+    "price": 0.32869,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DSBJ": {
+    "state": "neutral",
+    "rsi": 47.19,
+    "price": 12.16,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DSYNC": {
+    "state": "bear",
+    "rsi": 24.82,
+    "price": 0.003477,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DTEC": {
+    "state": "bear",
+    "rsi": 7.32,
+    "price": 0.002152,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DUCK": {
+    "state": "bear",
+    "rsi": 32.4,
+    "price": 6.692e-06,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DUOL": {
+    "state": "bull",
+    "rsi": 77.29,
+    "price": 165.21,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DUREV": {
+    "state": "bear",
+    "rsi": 32.41,
+    "price": 0.002852,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DUSK": {
+    "state": "bear",
+    "rsi": 12.65,
+    "price": 0.04867,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DXY": {
+    "state": "bull",
+    "rsi": 77.51,
+    "price": 105.27,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DXYZ": {
+    "state": "neutral",
+    "rsi": 49.57,
+    "price": 25.015,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DYDX": {
+    "state": "bear",
+    "rsi": 14.76,
+    "price": 0.05349,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DYM": {
+    "state": "bear",
+    "rsi": 17.9,
+    "price": 0.00838,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "DYOR": {
+    "state": "bull",
+    "rsi": 65.64,
+    "price": 1.644e-05,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "EBAY": {
+    "state": "bear",
+    "rsi": 35.0,
+    "price": 107.11,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "ECHO": {
+    "state": "neutral",
+    "rsi": 45.89,
+    "price": 90.09,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "EDEN": {
+    "state": "bear",
+    "rsi": 18.38,
+    "price": 0.03308,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "EDGE": {
+    "state": "bear",
+    "rsi": 17.11,
+    "price": 0.1609,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "EDGEX": {
+    "state": "bear",
+    "rsi": 17.44,
+    "price": 0.1638,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "EDU": {
+    "state": "bear",
+    "rsi": 6.27,
+    "price": 0.02734,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "EEM": {
+    "state": "neutral",
+    "rsi": 56.27,
+    "price": 59.28,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "EGAME": {
+    "state": "bear",
+    "rsi": 26.51,
+    "price": 1.002e-06,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "EGL1": {
+    "state": "bear",
+    "rsi": 20.07,
+    "price": 0.00689,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "EGLD": {
+    "state": "bear",
+    "rsi": 18.72,
+    "price": 1.766,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "EIDO": {
+    "state": "neutral",
+    "rsi": 45.86,
+    "price": 10.598,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "EIGEN": {
+    "state": "bear",
+    "rsi": 8.05,
+    "price": 0.069,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "EL": {
+    "state": "bear",
+    "rsi": 11.4,
+    "price": 0.0009469,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "ELA": {
+    "state": "bear",
+    "rsi": 15.16,
+    "price": 0.2516,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "ELF": {
+    "state": "neutral",
+    "rsi": 50.98,
+    "price": 0.2272,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "ELICE": {
+    "state": "neutral",
+    "rsi": 52.32,
+    "price": 41.626,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "ELIZAOS": {
+    "state": "neutral",
+    "rsi": 48.55,
+    "price": 0.00021181,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "ELON": {
+    "state": "neutral",
+    "rsi": 55.39,
+    "price": 0.02357,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "ELP": {
+    "state": "bull",
+    "rsi": 76.3,
+    "price": 0.0003839,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "ELSA": {
+    "state": "bear",
+    "rsi": 41.2,
+    "price": 0.08185,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "ELX": {
+    "state": "neutral",
+    "rsi": 49.44,
+    "price": 0.0002547,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "EMC": {
+    "state": "neutral",
+    "rsi": 46.49,
+    "price": 0.00011049,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "EMT": {
+    "state": "bear",
+    "rsi": 32.01,
+    "price": 0.0002844,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
+  },
+  "ENA": {
+    "state": "bear",
+    "rsi": 22.15,
+    "price": 0.08604,
+    "updated_pkt": "05 Dec 2026, 09:41:11 AM PKT"
   }
 }
