@@ -6538,5 +6538,605 @@
     "rsi": 36.74,
     "price": 0.13841,
     "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+  },
+  "JTO": {
+    "state": "bear",
+    "rsi": 19.73,
+    "price": 0.1624,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "JUC": {
+    "state": "bear",
+    "rsi": 21.12,
+    "price": 9.009e-05,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "JUNZHENG": {
+    "state": "neutral",
+    "rsi": 48.13,
+    "price": 14.389,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "JUP": {
+    "state": "bear",
+    "rsi": 41.67,
+    "price": 0.2112,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "JUSUNG": {
+    "state": "neutral",
+    "rsi": 48.98,
+    "price": 119.02,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "JUV": {
+    "state": "bear",
+    "rsi": 33.66,
+    "price": 0.195,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KAIA": {
+    "state": "bear",
+    "rsi": 28.32,
+    "price": 0.02415,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KAIO": {
+    "state": "bear",
+    "rsi": 20.49,
+    "price": 0.01362,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KAITO": {
+    "state": "bear",
+    "rsi": 17.61,
+    "price": 0.1118,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KAKAO": {
+    "state": "neutral",
+    "rsi": 46.72,
+    "price": 23.19,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KALSHI": {
+    "state": "bull",
+    "rsi": 57.97,
+    "price": 39.13,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KAS": {
+    "state": "neutral",
+    "rsi": 51.12,
+    "price": 0.02526,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KAT": {
+    "state": "bear",
+    "rsi": 24.15,
+    "price": 0.002179,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KATC": {
+    "state": "bear",
+    "rsi": 36.33,
+    "price": 7.677e-05,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KAVA": {
+    "state": "bear",
+    "rsi": 27.08,
+    "price": 0.02189,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KBFG": {
+    "state": "bull",
+    "rsi": 57.65,
+    "price": 113.58,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KBHKD": {
+    "state": "bear",
+    "rsi": 42.35,
+    "price": 23.183,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KBHLD": {
+    "state": "neutral",
+    "rsi": 47.86,
+    "price": 4.768,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KBLAM": {
+    "state": "bear",
+    "rsi": 38.27,
+    "price": 2.943,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KCT": {
+    "state": "bear",
+    "rsi": 30.22,
+    "price": 0.0003653,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KDA": {
+    "state": "bear",
+    "rsi": 11.57,
+    "price": 0.006,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KDK": {
+    "state": "bear",
+    "rsi": 2.18,
+    "price": 0.03123,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KDS": {
+    "state": "neutral",
+    "rsi": 46.2,
+    "price": 0.0004847,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KEEP": {
+    "state": "bear",
+    "rsi": 14.01,
+    "price": 0.0,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KEKIUS": {
+    "state": "bear",
+    "rsi": 34.71,
+    "price": 0.00347,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KERNEL": {
+    "state": "bear",
+    "rsi": 37.86,
+    "price": 0.03525,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KEY": {
+    "state": "bear",
+    "rsi": 14.25,
+    "price": 0.001253,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KGEN": {
+    "state": "bear",
+    "rsi": 30.16,
+    "price": 0.06265,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KGST": {
+    "state": "neutral",
+    "rsi": 52.5,
+    "price": 0.011256,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KIA": {
+    "state": "bull",
+    "rsi": 72.12,
+    "price": 74.7,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KII": {
+    "state": "bear",
+    "rsi": 42.63,
+    "price": 0.081776,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KILO": {
+    "state": "bear",
+    "rsi": 15.68,
+    "price": 0.001642,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KIOXIA": {
+    "state": "bull",
+    "rsi": 78.39,
+    "price": 70.34,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KITE": {
+    "state": "bear",
+    "rsi": 20.18,
+    "price": 0.09293,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KITEAI": {
+    "state": "neutral",
+    "rsi": 45.18,
+    "price": 6.075e-08,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KLAC": {
+    "state": "neutral",
+    "rsi": 56.5,
+    "price": 147.89,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KLAY": {
+    "state": "neutral",
+    "rsi": 53.05,
+    "price": 0.1255,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KLV": {
+    "state": "neutral",
+    "rsi": 50.59,
+    "price": 0.0003655,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KMB": {
+    "state": "neutral",
+    "rsi": 55.45,
+    "price": 109.86,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KMD": {
+    "state": "bear",
+    "rsi": 6.14,
+    "price": 0.0163,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KMNO": {
+    "state": "bear",
+    "rsi": 19.12,
+    "price": 0.0192,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KNC": {
+    "state": "bear",
+    "rsi": 26.05,
+    "price": 0.0783,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KO": {
+    "state": "bear",
+    "rsi": 40.15,
+    "price": 95.25,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KOD": {
+    "state": "bull",
+    "rsi": 74.86,
+    "price": 119.15,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KODEX200": {
+    "state": "bull",
+    "rsi": 60.0,
+    "price": 64.0,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KOG": {
+    "state": "bear",
+    "rsi": 39.41,
+    "price": 95.18,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KOMA": {
+    "state": "bear",
+    "rsi": 22.95,
+    "price": 0.008676,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KONET": {
+    "state": "neutral",
+    "rsi": 50.73,
+    "price": 0.006515,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KOON": {
+    "state": "neutral",
+    "rsi": 43.29,
+    "price": 95.4,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KOPN": {
+    "state": "bull",
+    "rsi": 60.09,
+    "price": 3.12,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KOR": {
+    "state": "bear",
+    "rsi": 6.03,
+    "price": 5.6e-05,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KORU": {
+    "state": "bull",
+    "rsi": 59.91,
+    "price": 7.943,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KORUB": {
+    "state": "bull",
+    "rsi": 58.57,
+    "price": 7.94,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KORUG": {
+    "state": "bull",
+    "rsi": 58.55,
+    "price": 7.94,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KOX": {
+    "state": "bear",
+    "rsi": 40.62,
+    "price": 95.07,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KP3R": {
+    "state": "bear",
+    "rsi": 15.39,
+    "price": 16.48,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KR200": {
+    "state": "bull",
+    "rsi": 59.68,
+    "price": 834.4,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KRL": {
+    "state": "bear",
+    "rsi": 7.97,
+    "price": 0.09044,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KSM": {
+    "state": "bear",
+    "rsi": 24.51,
+    "price": 2.032,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KSTR": {
+    "state": "neutral",
+    "rsi": 54.87,
+    "price": 19.286,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KSTRB": {
+    "state": "neutral",
+    "rsi": 54.81,
+    "price": 19.27,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KTOS": {
+    "state": "neutral",
+    "rsi": 49.78,
+    "price": 30.82,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KUAISHOU": {
+    "state": "bear",
+    "rsi": 39.8,
+    "price": 2.632,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KUB": {
+    "state": "neutral",
+    "rsi": 43.43,
+    "price": 0.4296,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KWEB": {
+    "state": "bear",
+    "rsi": 35.37,
+    "price": 21.018,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KYO": {
+    "state": "bear",
+    "rsi": 29.63,
+    "price": 0.00355,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KYVE": {
+    "state": "neutral",
+    "rsi": 53.17,
+    "price": 0.0017775,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "KZEN": {
+    "state": "bear",
+    "rsi": 36.56,
+    "price": 0.0002015,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "L3": {
+    "state": "bear",
+    "rsi": 23.32,
+    "price": 0.001048,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LA": {
+    "state": "bear",
+    "rsi": 20.15,
+    "price": 0.02852,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LAB": {
+    "state": "bear",
+    "rsi": 23.38,
+    "price": 0.01915,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LABUBU": {
+    "state": "bear",
+    "rsi": 40.03,
+    "price": 0.0001932,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LADYS": {
+    "state": "bull",
+    "rsi": 57.09,
+    "price": 4.258e-09,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LAIR": {
+    "state": "bear",
+    "rsi": 2.61,
+    "price": 0.00018,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LAOPU": {
+    "state": "bear",
+    "rsi": 40.1,
+    "price": 32.63,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LAPTOP": {
+    "state": "bear",
+    "rsi": 9.57,
+    "price": 0.01106,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LASERTEC": {
+    "state": "bull",
+    "rsi": 62.55,
+    "price": 231.55,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LAT": {
+    "state": "bear",
+    "rsi": 36.42,
+    "price": 0.0003691,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LAVA": {
+    "state": "bear",
+    "rsi": 21.16,
+    "price": 0.01146,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LAYER": {
+    "state": "bear",
+    "rsi": 22.79,
+    "price": 0.03186,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LAZIO": {
+    "state": "bear",
+    "rsi": 27.41,
+    "price": 0.248,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LDO": {
+    "state": "bear",
+    "rsi": 31.81,
+    "price": 0.1992,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LEGION": {
+    "state": "bear",
+    "rsi": 42.52,
+    "price": 3.937e-05,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LEN": {
+    "state": "bear",
+    "rsi": 38.29,
+    "price": 79.34,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LEND": {
+    "state": "bear",
+    "rsi": 10.94,
+    "price": 0.0,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LENOVO": {
+    "state": "neutral",
+    "rsi": 56.24,
+    "price": 2.4551,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LENOVOHKD": {
+    "state": "neutral",
+    "rsi": 55.69,
+    "price": 18.698,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LEO": {
+    "state": "bear",
+    "rsi": 40.0,
+    "price": 8.9,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LETTALL": {
+    "state": "neutral",
+    "rsi": 50.39,
+    "price": 9.813,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LEVER": {
+    "state": "bear",
+    "rsi": 17.47,
+    "price": 0.000175,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LF": {
+    "state": "bear",
+    "rsi": 31.39,
+    "price": 1.605e-05,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LGELECTRONICS": {
+    "state": "bull",
+    "rsi": 60.46,
+    "price": 117.11,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LGENERGY": {
+    "state": "neutral",
+    "rsi": 48.38,
+    "price": 236.66,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LI": {
+    "state": "neutral",
+    "rsi": 45.02,
+    "price": 11.539,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LIGHT": {
+    "state": "neutral",
+    "rsi": 53.05,
+    "price": 0.2275,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LIGO": {
+    "state": "bear",
+    "rsi": 38.39,
+    "price": 7.665e-08,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LIKE": {
+    "state": "bear",
+    "rsi": 33.92,
+    "price": 0.0004825,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LIME": {
+    "state": "bear",
+    "rsi": 17.58,
+    "price": 0.001036,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LIN": {
+    "state": "bull",
+    "rsi": 60.27,
+    "price": 531.47,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LINA": {
+    "state": "bear",
+    "rsi": 13.52,
+    "price": 0.000337,
+    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
   }
 }
