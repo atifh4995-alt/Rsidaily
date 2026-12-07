@@ -7138,5 +7138,605 @@
     "rsi": 13.52,
     "price": 0.000337,
     "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+  },
+  "LINEA": {
+    "state": "bear",
+    "rsi": 41.06,
+    "price": 0.001541,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LINGO": {
+    "state": "bear",
+    "rsi": 33.1,
+    "price": 0.010036,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LINK": {
+    "state": "bear",
+    "rsi": 24.55,
+    "price": 7.5,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LIQUIDIUM": {
+    "state": "bear",
+    "rsi": 35.51,
+    "price": 0.010922,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LISTA": {
+    "state": "neutral",
+    "rsi": 43.02,
+    "price": 0.07827,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LIT": {
+    "state": "bear",
+    "rsi": 24.94,
+    "price": 2.0273,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LITE": {
+    "state": "neutral",
+    "rsi": 51.13,
+    "price": 563.98,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LITEB": {
+    "state": "neutral",
+    "rsi": 51.27,
+    "price": 563.47,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LITEG": {
+    "state": "neutral",
+    "rsi": 53.09,
+    "price": 568.52,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LL": {
+    "state": "bear",
+    "rsi": 41.42,
+    "price": 0.0006467,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LLY": {
+    "state": "bull",
+    "rsi": 60.56,
+    "price": 1431.59,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LLYB": {
+    "state": "bull",
+    "rsi": 62.26,
+    "price": 1430.69,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LLYG": {
+    "state": "bull",
+    "rsi": 59.46,
+    "price": 1425.42,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LLYON": {
+    "state": "bull",
+    "rsi": 65.16,
+    "price": 1435.86,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LLYX": {
+    "state": "bull",
+    "rsi": 60.38,
+    "price": 1428.63,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LM": {
+    "state": "bear",
+    "rsi": 41.19,
+    "price": 0.000437,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LMT": {
+    "state": "bull",
+    "rsi": 73.97,
+    "price": 628.27,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LMTON": {
+    "state": "bull",
+    "rsi": 69.25,
+    "price": 634.03,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LMTS": {
+    "state": "bear",
+    "rsi": 37.76,
+    "price": 0.01474,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LMWR": {
+    "state": "bear",
+    "rsi": 18.32,
+    "price": 0.00486,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LN": {
+    "state": "bear",
+    "rsi": 25.6,
+    "price": 0.00299,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LNG": {
+    "state": "bull",
+    "rsi": 77.95,
+    "price": 332.68,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LNQ": {
+    "state": "bear",
+    "rsi": 33.24,
+    "price": 0.003869,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LOA": {
+    "state": "bear",
+    "rsi": 22.31,
+    "price": 0.0004599,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LOBO": {
+    "state": "neutral",
+    "rsi": 55.92,
+    "price": 2.662e-05,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LOFI": {
+    "state": "bear",
+    "rsi": 17.3,
+    "price": 0.003907,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LOGT": {
+    "state": "neutral",
+    "rsi": 48.42,
+    "price": 0.00013753,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LOGX": {
+    "state": "bull",
+    "rsi": 63.64,
+    "price": 5.222e-05,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LOKA": {
+    "state": "bull",
+    "rsi": 69.81,
+    "price": 0.1237,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LONGSYS": {
+    "state": "neutral",
+    "rsi": 49.29,
+    "price": 31.1,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LOOM": {
+    "state": "neutral",
+    "rsi": 45.6,
+    "price": 0.04831,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LOT": {
+    "state": "bear",
+    "rsi": 33.61,
+    "price": 0.00355,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LOULOU": {
+    "state": "bear",
+    "rsi": 35.13,
+    "price": 0.00085,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LPT": {
+    "state": "bear",
+    "rsi": 33.14,
+    "price": 0.891,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LQD": {
+    "state": "neutral",
+    "rsi": 55.42,
+    "price": 103.9,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LQTY": {
+    "state": "bear",
+    "rsi": 29.14,
+    "price": 0.1109,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LRC": {
+    "state": "bear",
+    "rsi": 14.14,
+    "price": 0.01879,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LRCX": {
+    "state": "neutral",
+    "rsi": 43.66,
+    "price": 192.3,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LRCXG": {
+    "state": "bear",
+    "rsi": 42.7,
+    "price": 192.27,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LRDS": {
+    "state": "bear",
+    "rsi": 27.79,
+    "price": 0.005001,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LRN": {
+    "state": "neutral",
+    "rsi": 50.42,
+    "price": 0.0004381,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LSK": {
+    "state": "bear",
+    "rsi": 24.52,
+    "price": 0.10723,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LT": {
+    "state": "neutral",
+    "rsi": 47.89,
+    "price": 44.36,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LTC": {
+    "state": "bear",
+    "rsi": 30.21,
+    "price": 34.9,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LTO": {
+    "state": "bear",
+    "rsi": 8.03,
+    "price": 0.0038,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LUCIC": {
+    "state": "bear",
+    "rsi": 31.63,
+    "price": 0.0655,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LULU": {
+    "state": "neutral",
+    "rsi": 44.87,
+    "price": 102.94,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LUMIA": {
+    "state": "bear",
+    "rsi": 12.16,
+    "price": 0.0378,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LUNA": {
+    "state": "bear",
+    "rsi": 20.19,
+    "price": 0.0255,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LUNA2": {
+    "state": "bear",
+    "rsi": 21.16,
+    "price": 0.02561,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LUNC": {
+    "state": "bear",
+    "rsi": 40.36,
+    "price": 0.03873,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LUNR": {
+    "state": "neutral",
+    "rsi": 44.38,
+    "price": 10.17,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LUXSHARE": {
+    "state": "bear",
+    "rsi": 41.97,
+    "price": 7.204,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LVLY": {
+    "state": "bear",
+    "rsi": 23.95,
+    "price": 0.001049,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LVVA": {
+    "state": "bear",
+    "rsi": 22.63,
+    "price": 3.6e-05,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LWLG": {
+    "state": "neutral",
+    "rsi": 50.17,
+    "price": 3.185,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LWP": {
+    "state": "bear",
+    "rsi": 24.09,
+    "price": 0.0014216,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LYN": {
+    "state": "bear",
+    "rsi": 35.79,
+    "price": 0.01363,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LYP": {
+    "state": "bear",
+    "rsi": 42.74,
+    "price": 0.001696,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LYTE": {
+    "state": "neutral",
+    "rsi": 48.79,
+    "price": 15.2,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "LYX": {
+    "state": "bear",
+    "rsi": 35.34,
+    "price": 0.1987,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MA": {
+    "state": "neutral",
+    "rsi": 56.57,
+    "price": 667.93,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MAG7SSI": {
+    "state": "bear",
+    "rsi": 31.89,
+    "price": 0.3068,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MAG7XON": {
+    "state": "bear",
+    "rsi": 30.57,
+    "price": 4.584,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MAGIC": {
+    "state": "bull",
+    "rsi": 61.0,
+    "price": 0.07251,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MAGMA": {
+    "state": "bear",
+    "rsi": 41.25,
+    "price": 0.22892,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MAJO": {
+    "state": "bear",
+    "rsi": 39.83,
+    "price": 0.000944,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MAJOR": {
+    "state": "bear",
+    "rsi": 20.85,
+    "price": 0.01517,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MAK": {
+    "state": "neutral",
+    "rsi": 49.88,
+    "price": 0.0002122,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MAN": {
+    "state": "bear",
+    "rsi": 31.22,
+    "price": 0.0005259,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MANA": {
+    "state": "bear",
+    "rsi": 39.6,
+    "price": 0.05074,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MANA3": {
+    "state": "bear",
+    "rsi": 13.48,
+    "price": 0.002713,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MANTA": {
+    "state": "bear",
+    "rsi": 26.44,
+    "price": 0.02702,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MANTRA": {
+    "state": "bear",
+    "rsi": 41.57,
+    "price": 0.001755,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MAON": {
+    "state": "bull",
+    "rsi": 61.76,
+    "price": 671.5,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MAPO": {
+    "state": "bear",
+    "rsi": 4.54,
+    "price": 0.0005783,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MAR": {
+    "state": "neutral",
+    "rsi": 51.63,
+    "price": 422.51,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MARA": {
+    "state": "bear",
+    "rsi": 36.15,
+    "price": 5.093,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MARSCOIN": {
+    "state": "neutral",
+    "rsi": 49.82,
+    "price": 0.03275,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MART": {
+    "state": "bear",
+    "rsi": 33.21,
+    "price": 0.000492,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MASK": {
+    "state": "bear",
+    "rsi": 35.62,
+    "price": 0.2362,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MAT": {
+    "state": "bear",
+    "rsi": 31.51,
+    "price": 0.0135,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MATCH": {
+    "state": "bear",
+    "rsi": 2.44,
+    "price": 7.376e-07,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MATH": {
+    "state": "bear",
+    "rsi": 27.65,
+    "price": 0.01252,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MATIC": {
+    "state": "bear",
+    "rsi": 35.13,
+    "price": 0.3794,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MAV": {
+    "state": "bear",
+    "rsi": 34.17,
+    "price": 0.005557,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MAVIA": {
+    "state": "neutral",
+    "rsi": 45.3,
+    "price": 0.01892,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MAX": {
+    "state": "bull",
+    "rsi": 64.2,
+    "price": 664.67,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MAXEXCHANGE": {
+    "state": "bear",
+    "rsi": 37.88,
+    "price": 0.1742,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MAY": {
+    "state": "bear",
+    "rsi": 31.72,
+    "price": 0.0001615,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MBG": {
+    "state": "bull",
+    "rsi": 57.49,
+    "price": 0.1043,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MBL": {
+    "state": "bear",
+    "rsi": 30.02,
+    "price": 0.00048,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MBOX": {
+    "state": "bear",
+    "rsi": 6.3,
+    "price": 0.0021,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MBX": {
+    "state": "bear",
+    "rsi": 39.84,
+    "price": 0.01498,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MC": {
+    "state": "bull",
+    "rsi": 69.55,
+    "price": 0.4861,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MCAT": {
+    "state": "bear",
+    "rsi": 39.09,
+    "price": 0.48924,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MCD": {
+    "state": "bull",
+    "rsi": 65.06,
+    "price": 285.65,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MCDON": {
+    "state": "neutral",
+    "rsi": 50.56,
+    "price": 281.96,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MCDX": {
+    "state": "neutral",
+    "rsi": 54.66,
+    "price": 282.04,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MCHEEMS": {
+    "state": "bull",
+    "rsi": 63.08,
+    "price": 0.3432,
+    "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
   }
 }
