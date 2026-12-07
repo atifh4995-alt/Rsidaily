@@ -7738,5 +7738,599 @@
     "rsi": 63.08,
     "price": 0.3432,
     "updated_pkt": "07 Dec 2026, 06:14:35 AM PKT"
+  },
+  "MCHP": {
+    "state": "neutral",
+    "rsi": 46.15,
+    "price": 60.52,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MCO": {
+    "state": "bear",
+    "rsi": 4.47,
+    "price": 0.0,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MCTP": {
+    "state": "bear",
+    "rsi": 18.34,
+    "price": 0.005088,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MDB": {
+    "state": "bear",
+    "rsi": 27.61,
+    "price": 259.88,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MDBB": {
+    "state": "bear",
+    "rsi": 25.61,
+    "price": 259.24,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MDF": {
+    "state": "neutral",
+    "rsi": 47.7,
+    "price": 0.0001625,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MDT": {
+    "state": "bear",
+    "rsi": 10.37,
+    "price": 0.00403,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MDX": {
+    "state": "bear",
+    "rsi": 41.4,
+    "price": 0.0345,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "ME": {
+    "state": "bear",
+    "rsi": 34.12,
+    "price": 0.02792,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MEDIATEK": {
+    "state": "neutral",
+    "rsi": 44.04,
+    "price": 113.39,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MEGA": {
+    "state": "neutral",
+    "rsi": 48.46,
+    "price": 0.03924,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MEITUAN": {
+    "state": "neutral",
+    "rsi": 50.11,
+    "price": 8.411,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MELANIA": {
+    "state": "bear",
+    "rsi": 40.68,
+    "price": 0.04275,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MELD": {
+    "state": "neutral",
+    "rsi": 56.18,
+    "price": 1.1064e-05,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MELI": {
+    "state": "bear",
+    "rsi": 40.87,
+    "price": 1470.7,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MELIB": {
+    "state": "neutral",
+    "rsi": 44.07,
+    "price": 1475.66,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MEME": {
+    "state": "neutral",
+    "rsi": 53.72,
+    "price": 0.0003922,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MERL": {
+    "state": "neutral",
+    "rsi": 47.94,
+    "price": 0.02659,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MET": {
+    "state": "neutral",
+    "rsi": 43.44,
+    "price": 0.1639,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "METAB": {
+    "state": "neutral",
+    "rsi": 53.65,
+    "price": 626.74,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "METAG": {
+    "state": "neutral",
+    "rsi": 53.4,
+    "price": 626.54,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "METAN": {
+    "state": "neutral",
+    "rsi": 44.55,
+    "price": 0.0006353,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "METAON": {
+    "state": "neutral",
+    "rsi": 53.94,
+    "price": 626.64,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "METAX": {
+    "state": "neutral",
+    "rsi": 52.9,
+    "price": 625.97,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "METIS": {
+    "state": "bear",
+    "rsi": 34.23,
+    "price": 1.844,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "METO": {
+    "state": "neutral",
+    "rsi": 44.33,
+    "price": 1.95e-05,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "METU": {
+    "state": "neutral",
+    "rsi": 50.96,
+    "price": 21.7,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MEW": {
+    "state": "bear",
+    "rsi": 41.74,
+    "price": 0.0002673,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MEZO": {
+    "state": "bear",
+    "rsi": 22.5,
+    "price": 0.001783,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MF": {
+    "state": "bear",
+    "rsi": 23.37,
+    "price": 0.001839,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MFT": {
+    "state": "neutral",
+    "rsi": 46.16,
+    "price": 0.005254,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MGO": {
+    "state": "bull",
+    "rsi": 70.47,
+    "price": 0.0064197,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MHA": {
+    "state": "bull",
+    "rsi": 59.76,
+    "price": 0.012346,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MIDEA": {
+    "state": "neutral",
+    "rsi": 47.44,
+    "price": 13.965,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MIHAO": {
+    "state": "bear",
+    "rsi": 32.1,
+    "price": 0.00325,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MILADYCULT": {
+    "state": "neutral",
+    "rsi": 46.82,
+    "price": 9.29e-05,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MILO": {
+    "state": "bear",
+    "rsi": 35.14,
+    "price": 1.292e-09,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MINA": {
+    "state": "neutral",
+    "rsi": 51.5,
+    "price": 0.04062,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MINIMAX": {
+    "state": "bull",
+    "rsi": 84.61,
+    "price": 22.871,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MINIMAXG": {
+    "state": "bull",
+    "rsi": 85.45,
+    "price": 22.91,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MINIMAXHKD": {
+    "state": "bull",
+    "rsi": 84.7,
+    "price": 179.38,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MIR": {
+    "state": "neutral",
+    "rsi": 54.29,
+    "price": 0.14168,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MIRA": {
+    "state": "bear",
+    "rsi": 36.19,
+    "price": 0.025,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MITH": {
+    "state": "bear",
+    "rsi": 7.49,
+    "price": 0.00345,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MITO": {
+    "state": "bear",
+    "rsi": 18.33,
+    "price": 0.00329,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MKR": {
+    "state": "bull",
+    "rsi": 63.57,
+    "price": 1813.7,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "ML": {
+    "state": "bear",
+    "rsi": 14.83,
+    "price": 0.002389,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MLC": {
+    "state": "bear",
+    "rsi": 21.62,
+    "price": 0.01025,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MLK": {
+    "state": "bear",
+    "rsi": 30.5,
+    "price": 0.02547,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MLN": {
+    "state": "bear",
+    "rsi": 17.22,
+    "price": 1.7,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MMPRO": {
+    "state": "neutral",
+    "rsi": 53.61,
+    "price": 0.000554,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MMT": {
+    "state": "bear",
+    "rsi": 35.01,
+    "price": 0.1013,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MNDE": {
+    "state": "bear",
+    "rsi": 36.95,
+    "price": 0.01731,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MNT": {
+    "state": "bear",
+    "rsi": 25.58,
+    "price": 0.2785,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MO": {
+    "state": "bull",
+    "rsi": 74.99,
+    "price": 79.45,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MOB": {
+    "state": "bear",
+    "rsi": 36.32,
+    "price": 0.0623,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MOCA": {
+    "state": "bear",
+    "rsi": 34.57,
+    "price": 0.004682,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MODE": {
+    "state": "bear",
+    "rsi": 28.59,
+    "price": 6.457e-05,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MOEW": {
+    "state": "bear",
+    "rsi": 26.07,
+    "price": 0.0001093,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MOG": {
+    "state": "bear",
+    "rsi": 34.42,
+    "price": 0.06985,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MON": {
+    "state": "bear",
+    "rsi": 17.93,
+    "price": 0.00735,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MONTAGE": {
+    "state": "bear",
+    "rsi": 37.56,
+    "price": 20.62,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MOODENG": {
+    "state": "neutral",
+    "rsi": 52.94,
+    "price": 0.02752,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MOODENGETH": {
+    "state": "bear",
+    "rsi": 30.22,
+    "price": 1.4e-06,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MOONEY": {
+    "state": "bear",
+    "rsi": 26.86,
+    "price": 9.36e-05,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MOONSHOT": {
+    "state": "bear",
+    "rsi": 42.35,
+    "price": 54.54,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MOOV": {
+    "state": "bear",
+    "rsi": 34.4,
+    "price": 0.0001523,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MORPHO": {
+    "state": "bear",
+    "rsi": 16.72,
+    "price": 1.1823,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MOUTAI": {
+    "state": "bull",
+    "rsi": 82.93,
+    "price": 229.7,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MOVE": {
+    "state": "bear",
+    "rsi": 33.28,
+    "price": 0.003839,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MOVR": {
+    "state": "bear",
+    "rsi": 35.06,
+    "price": 0.6858,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MP": {
+    "state": "bull",
+    "rsi": 61.14,
+    "price": 39.79,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MPLX": {
+    "state": "bear",
+    "rsi": 28.67,
+    "price": 0.04172,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MPWR": {
+    "state": "neutral",
+    "rsi": 49.94,
+    "price": 1322.3,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MRK": {
+    "state": "bull",
+    "rsi": 61.99,
+    "price": 145.39,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MRNA": {
+    "state": "bull",
+    "rsi": 62.86,
+    "price": 254.4,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MRNAB": {
+    "state": "bull",
+    "rsi": 66.83,
+    "price": 254.58,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MRVL": {
+    "state": "neutral",
+    "rsi": 49.6,
+    "price": 147.57,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MRVLB": {
+    "state": "neutral",
+    "rsi": 49.76,
+    "price": 147.54,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MRVLG": {
+    "state": "neutral",
+    "rsi": 50.05,
+    "price": 147.88,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MS": {
+    "state": "bear",
+    "rsi": 38.94,
+    "price": 169.78,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MSCI": {
+    "state": "bull",
+    "rsi": 67.3,
+    "price": 661.4,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MSFTB": {
+    "state": "bear",
+    "rsi": 24.64,
+    "price": 453.34,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MSFTG": {
+    "state": "bear",
+    "rsi": 24.67,
+    "price": 453.4,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MSFTON": {
+    "state": "bear",
+    "rsi": 25.3,
+    "price": 453.46,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MSFU": {
+    "state": "bear",
+    "rsi": 27.42,
+    "price": 29.674,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MSOL": {
+    "state": "bear",
+    "rsi": 35.67,
+    "price": 87.31,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MSP": {
+    "state": "bull",
+    "rsi": 58.89,
+    "price": 5.88e-05,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MSQ": {
+    "state": "bear",
+    "rsi": 23.68,
+    "price": 0.03832,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MSTRB": {
+    "state": "bear",
+    "rsi": 36.94,
+    "price": 66.91,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MSTRG": {
+    "state": "bear",
+    "rsi": 37.62,
+    "price": 67.18,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MSTRON": {
+    "state": "bear",
+    "rsi": 37.55,
+    "price": 67.0,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MSTRX": {
+    "state": "bear",
+    "rsi": 37.05,
+    "price": 66.96,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MSTU": {
+    "state": "bear",
+    "rsi": 35.77,
+    "price": 6.112,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MTL": {
+    "state": "bear",
+    "rsi": 34.87,
+    "price": 0.1747,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MTOS": {
+    "state": "neutral",
+    "rsi": 46.31,
+    "price": 5.099e-06,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MTV": {
+    "state": "bull",
+    "rsi": 69.74,
+    "price": 8.793e-05,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MTX": {
+    "state": "bull",
+    "rsi": 81.51,
+    "price": 2.0892,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
+  },
+  "MU": {
+    "state": "neutral",
+    "rsi": 50.38,
+    "price": 705.41,
+    "updated_pkt": "07 Dec 2026, 02:55:35 PM PKT"
   }
 }
