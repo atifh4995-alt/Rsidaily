@@ -11278,5 +11278,605 @@
     "rsi": 57.85,
     "price": 51.45,
     "updated_pkt": "10 Dec 2026, 12:07:52 AM PKT"
+  },
+  "RANDE": {
+    "state": "bear",
+    "rsi": 36.64,
+    "price": 42.94,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RANDG": {
+    "state": "bear",
+    "rsi": 27.8,
+    "price": 51.2,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RANET": {
+    "state": "neutral",
+    "rsi": 53.22,
+    "price": 191.48,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RANGX": {
+    "state": "neutral",
+    "rsi": 51.98,
+    "price": 4.44,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RANIP": {
+    "state": "bull",
+    "rsi": 57.75,
+    "price": 72.03,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RANRO": {
+    "state": "bear",
+    "rsi": 41.12,
+    "price": 29.52,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RANT": {
+    "state": "bull",
+    "rsi": 60.68,
+    "price": 118.9,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RANTD": {
+    "state": "bear",
+    "rsi": 31.35,
+    "price": 6.96,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RANTO": {
+    "state": "bull",
+    "rsi": 61.21,
+    "price": 25.26,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAON": {
+    "state": "bear",
+    "rsi": 39.07,
+    "price": 331.5,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAORT": {
+    "state": "neutral",
+    "rsi": 55.83,
+    "price": 19.75,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAOS": {
+    "state": "neutral",
+    "rsi": 46.46,
+    "price": 65.47,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAOSL": {
+    "state": "neutral",
+    "rsi": 43.37,
+    "price": 24.08,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAPA": {
+    "state": "bear",
+    "rsi": 42.43,
+    "price": 44.8,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAPAM": {
+    "state": "neutral",
+    "rsi": 47.15,
+    "price": 35.08,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAPC": {
+    "state": "bull",
+    "rsi": 65.7,
+    "price": 15.98,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAPD": {
+    "state": "bear",
+    "rsi": 40.4,
+    "price": 310.01,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAPG": {
+    "state": "neutral",
+    "rsi": 44.1,
+    "price": 45.08,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAPH": {
+    "state": "neutral",
+    "rsi": 45.55,
+    "price": 76.44,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAPLD": {
+    "state": "bear",
+    "rsi": 39.96,
+    "price": 12.72,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAPLE": {
+    "state": "bull",
+    "rsi": 64.61,
+    "price": 20.25,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAPMD": {
+    "state": "neutral",
+    "rsi": 52.56,
+    "price": 18.71,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAPO": {
+    "state": "neutral",
+    "rsi": 44.05,
+    "price": 118.83,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAPP": {
+    "state": "bull",
+    "rsi": 68.56,
+    "price": 431.94,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAPPF": {
+    "state": "neutral",
+    "rsi": 48.47,
+    "price": 213.77,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAPPN": {
+    "state": "neutral",
+    "rsi": 47.39,
+    "price": 55.01,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAPPS": {
+    "state": "bull",
+    "rsi": 61.6,
+    "price": 7.39,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAPTV": {
+    "state": "bear",
+    "rsi": 38.75,
+    "price": 36.5,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAQN": {
+    "state": "neutral",
+    "rsi": 51.06,
+    "price": 5.79,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAR": {
+    "state": "neutral",
+    "rsi": 43.81,
+    "price": 36.62,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARCB": {
+    "state": "neutral",
+    "rsi": 54.56,
+    "price": 135.0,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARCC": {
+    "state": "bear",
+    "rsi": 33.76,
+    "price": 18.56,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARCO": {
+    "state": "bear",
+    "rsi": 41.84,
+    "price": 6.79,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARDT": {
+    "state": "bull",
+    "rsi": 59.84,
+    "price": 16.71,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARDX": {
+    "state": "bear",
+    "rsi": 40.38,
+    "price": 3.11,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARE": {
+    "state": "bear",
+    "rsi": 41.75,
+    "price": 0.00995,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARES": {
+    "state": "neutral",
+    "rsi": 48.87,
+    "price": 134.47,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARGX": {
+    "state": "bull",
+    "rsi": 80.75,
+    "price": 1191.43,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARHS": {
+    "state": "bear",
+    "rsi": 29.15,
+    "price": 11.31,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARI": {
+    "state": "neutral",
+    "rsi": 45.92,
+    "price": 0.08439,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARIS": {
+    "state": "bull",
+    "rsi": 61.04,
+    "price": 14.78,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARKG": {
+    "state": "bull",
+    "rsi": 59.69,
+    "price": 45.09,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARKK": {
+    "state": "neutral",
+    "rsi": 53.16,
+    "price": 71.99,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARLO": {
+    "state": "neutral",
+    "rsi": 56.76,
+    "price": 13.87,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARM": {
+    "state": "neutral",
+    "rsi": 43.57,
+    "price": 157.33,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARMK": {
+    "state": "neutral",
+    "rsi": 46.67,
+    "price": 58.75,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAROC": {
+    "state": "neutral",
+    "rsi": 55.45,
+    "price": 28.4,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAROW": {
+    "state": "bear",
+    "rsi": 38.37,
+    "price": 35.74,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARQQ": {
+    "state": "neutral",
+    "rsi": 48.73,
+    "price": 18.01,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARQT": {
+    "state": "bull",
+    "rsi": 70.04,
+    "price": 31.31,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARR": {
+    "state": "neutral",
+    "rsi": 54.62,
+    "price": 11.66,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARTY": {
+    "state": "neutral",
+    "rsi": 47.77,
+    "price": 60.14,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARW": {
+    "state": "neutral",
+    "rsi": 54.02,
+    "price": 181.04,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARWR": {
+    "state": "neutral",
+    "rsi": 52.3,
+    "price": 50.0,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARX": {
+    "state": "bull",
+    "rsi": 74.71,
+    "price": 20.06,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RARXS": {
+    "state": "neutral",
+    "rsi": 47.53,
+    "price": 52.9,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAS": {
+    "state": "neutral",
+    "rsi": 54.85,
+    "price": 30.77,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RASAN": {
+    "state": "bear",
+    "rsi": 37.04,
+    "price": 8.84,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RASB": {
+    "state": "bear",
+    "rsi": 24.08,
+    "price": 27.22,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RASH": {
+    "state": "bull",
+    "rsi": 61.36,
+    "price": 72.74,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RASHR": {
+    "state": "neutral",
+    "rsi": 50.88,
+    "price": 30.26,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RASIC": {
+    "state": "neutral",
+    "rsi": 52.78,
+    "price": 26.02,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RASM": {
+    "state": "bull",
+    "rsi": 63.51,
+    "price": 4.25,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RASML": {
+    "state": "bear",
+    "rsi": 36.5,
+    "price": 1286.86,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RASND": {
+    "state": "bear",
+    "rsi": 41.32,
+    "price": 273.82,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RASO": {
+    "state": "bear",
+    "rsi": 37.52,
+    "price": 62.8,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RASR": {
+    "state": "bear",
+    "rsi": 39.41,
+    "price": 261.51,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RASST": {
+    "state": "bear",
+    "rsi": 32.09,
+    "price": 10.0,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RASTH": {
+    "state": "neutral",
+    "rsi": 46.3,
+    "price": 29.96,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RASTS": {
+    "state": "bear",
+    "rsi": 41.71,
+    "price": 26.49,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RASTX": {
+    "state": "bear",
+    "rsi": 40.77,
+    "price": 17.79,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RASX": {
+    "state": "neutral",
+    "rsi": 46.52,
+    "price": 32.17,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RATAT": {
+    "state": "neutral",
+    "rsi": 55.65,
+    "price": 40.38,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RATEC": {
+    "state": "neutral",
+    "rsi": 45.54,
+    "price": 7.02,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RATEN": {
+    "state": "bull",
+    "rsi": 71.07,
+    "price": 37.75,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RATEX": {
+    "state": "bull",
+    "rsi": 71.2,
+    "price": 112.0,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RATEYY": {
+    "state": "neutral",
+    "rsi": 49.75,
+    "price": 170.5,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RATHM": {
+    "state": "bull",
+    "rsi": 57.13,
+    "price": 21.95,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RATI": {
+    "state": "bull",
+    "rsi": 72.9,
+    "price": 208.59,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RATLC": {
+    "state": "neutral",
+    "rsi": 52.66,
+    "price": 77.77,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RATMU": {
+    "state": "neutral",
+    "rsi": 56.31,
+    "price": 56.03,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RATO": {
+    "state": "bear",
+    "rsi": 39.79,
+    "price": 170.17,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RATR": {
+    "state": "bear",
+    "rsi": 39.76,
+    "price": 140.8,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RATRC": {
+    "state": "neutral",
+    "rsi": 53.54,
+    "price": 59.59,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RATRO": {
+    "state": "bull",
+    "rsi": 66.61,
+    "price": 65.93,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RATS": {
+    "state": "neutral",
+    "rsi": 53.65,
+    "price": 0.01028,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RATTO": {
+    "state": "bear",
+    "rsi": 42.69,
+    "price": 16.56,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAU": {
+    "state": "neutral",
+    "rsi": 48.52,
+    "price": 80.88,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAUB": {
+    "state": "bear",
+    "rsi": 27.12,
+    "price": 34.55,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAUGO": {
+    "state": "bull",
+    "rsi": 66.53,
+    "price": 73.59,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAUPH": {
+    "state": "neutral",
+    "rsi": 46.68,
+    "price": 14.64,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAUR": {
+    "state": "bear",
+    "rsi": 31.57,
+    "price": 3.56,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAURA": {
+    "state": "bear",
+    "rsi": 40.55,
+    "price": 7.41,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAURE": {
+    "state": "bear",
+    "rsi": 14.95,
+    "price": 0.45,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAVA": {
+    "state": "bear",
+    "rsi": 35.29,
+    "price": 38.8,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAVAH": {
+    "state": "neutral",
+    "rsi": 53.29,
+    "price": 12.41,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAVAL": {
+    "state": "bear",
+    "rsi": 36.4,
+    "price": 3.37,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAVAV": {
+    "state": "bull",
+    "rsi": 83.75,
+    "price": 138.25,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAVBP": {
+    "state": "bear",
+    "rsi": 41.86,
+    "price": 11.92,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
+  },
+  "RAVDE": {
+    "state": "bull",
+    "rsi": 57.14,
+    "price": 87.25,
+    "updated_pkt": "10 Dec 2026, 01:17:29 PM PKT"
   }
 }
