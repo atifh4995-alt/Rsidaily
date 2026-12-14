@@ -15478,5 +15478,605 @@
     "rsi": 48.66,
     "price": 37.65,
     "updated_pkt": "14 Dec 2026, 09:52:46 AM PKT"
+  },
+  "REEF": {
+    "state": "bear",
+    "rsi": 20.01,
+    "price": 0.000688,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REEFT": {
+    "state": "neutral",
+    "rsi": 45.85,
+    "price": 68.01,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REEM": {
+    "state": "bear",
+    "rsi": 32.63,
+    "price": 56.22,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REFA": {
+    "state": "bear",
+    "rsi": 26.04,
+    "price": 97.7,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REFC": {
+    "state": "neutral",
+    "rsi": 55.43,
+    "price": 11.28,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REFOR": {
+    "state": "neutral",
+    "rsi": 47.51,
+    "price": 36.39,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REFSC": {
+    "state": "bear",
+    "rsi": 9.63,
+    "price": 53.33,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REFV": {
+    "state": "bear",
+    "rsi": 24.85,
+    "price": 37.58,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REFX": {
+    "state": "bear",
+    "rsi": 33.82,
+    "price": 171.47,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REFXT": {
+    "state": "neutral",
+    "rsi": 52.8,
+    "price": 20.1,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REG": {
+    "state": "bear",
+    "rsi": 21.8,
+    "price": 388.36,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REGBN": {
+    "state": "bear",
+    "rsi": 11.2,
+    "price": 28.29,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REGN": {
+    "state": "neutral",
+    "rsi": 56.18,
+    "price": 1038.3,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REGO": {
+    "state": "bear",
+    "rsi": 36.36,
+    "price": 28.9,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REGP": {
+    "state": "neutral",
+    "rsi": 52.65,
+    "price": 197.0,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REHC": {
+    "state": "bear",
+    "rsi": 27.06,
+    "price": 130.06,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REI": {
+    "state": "bear",
+    "rsi": 14.36,
+    "price": 0.00401,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REIGN": {
+    "state": "neutral",
+    "rsi": 50.04,
+    "price": 5.203e-05,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REIX": {
+    "state": "neutral",
+    "rsi": 50.96,
+    "price": 62.86,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REJPRY": {
+    "state": "neutral",
+    "rsi": 52.93,
+    "price": 12.44,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REKTCOIN": {
+    "state": "bear",
+    "rsi": 27.94,
+    "price": 4.93e-08,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REL": {
+    "state": "bear",
+    "rsi": 38.28,
+    "price": 108.53,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RELAN": {
+    "state": "bull",
+    "rsi": 58.01,
+    "price": 27.96,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RELC": {
+    "state": "neutral",
+    "rsi": 47.4,
+    "price": 18.05,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RELE": {
+    "state": "neutral",
+    "rsi": 50.7,
+    "price": 13.95,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RELF": {
+    "state": "bear",
+    "rsi": 39.04,
+    "price": 113.4,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RELIANCE": {
+    "state": "bear",
+    "rsi": 25.72,
+    "price": 13.905,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RELPC": {
+    "state": "bear",
+    "rsi": 39.92,
+    "price": 10.35,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RELS": {
+    "state": "neutral",
+    "rsi": 48.85,
+    "price": 62.62,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RELV": {
+    "state": "bear",
+    "rsi": 24.12,
+    "price": 365.39,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RELVN": {
+    "state": "neutral",
+    "rsi": 50.78,
+    "price": 50.43,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RELVR": {
+    "state": "bear",
+    "rsi": 38.63,
+    "price": 18.62,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REMA": {
+    "state": "neutral",
+    "rsi": 52.88,
+    "price": 52.06,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REMAT": {
+    "state": "bear",
+    "rsi": 36.38,
+    "price": 0.69,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REMB": {
+    "state": "neutral",
+    "rsi": 43.17,
+    "price": 90.1,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REMBJ": {
+    "state": "bear",
+    "rsi": 31.73,
+    "price": 19.31,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REME": {
+    "state": "bear",
+    "rsi": 42.25,
+    "price": 638.18,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REMN": {
+    "state": "bear",
+    "rsi": 11.66,
+    "price": 54.83,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REMR": {
+    "state": "bear",
+    "rsi": 34.46,
+    "price": 154.4,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REMXC": {
+    "state": "bear",
+    "rsi": 35.47,
+    "price": 82.33,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REN": {
+    "state": "bear",
+    "rsi": 41.68,
+    "price": 0.04274,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RENB": {
+    "state": "bear",
+    "rsi": 37.43,
+    "price": 46.8,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RENDER": {
+    "state": "bear",
+    "rsi": 25.82,
+    "price": 1.006,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RENIC": {
+    "state": "neutral",
+    "rsi": 44.86,
+    "price": 4.09,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RENLT": {
+    "state": "bull",
+    "rsi": 57.85,
+    "price": 74.8,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RENOV": {
+    "state": "bear",
+    "rsi": 40.94,
+    "price": 27.41,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RENPH": {
+    "state": "bear",
+    "rsi": 30.4,
+    "price": 20.0,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RENR": {
+    "state": "bear",
+    "rsi": 39.26,
+    "price": 26.56,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RENS": {
+    "state": "bear",
+    "rsi": 37.54,
+    "price": 129.66,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RENSG": {
+    "state": "bull",
+    "rsi": 74.53,
+    "price": 197.0,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RENTG": {
+    "state": "bear",
+    "rsi": 35.41,
+    "price": 133.82,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RENVA": {
+    "state": "bear",
+    "rsi": 35.2,
+    "price": 161.48,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REOG": {
+    "state": "bear",
+    "rsi": 16.72,
+    "price": 139.0,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REOSE": {
+    "state": "bear",
+    "rsi": 24.55,
+    "price": 1.18,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REP": {
+    "state": "bear",
+    "rsi": 32.84,
+    "price": 4.73,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REPAC": {
+    "state": "bear",
+    "rsi": 20.88,
+    "price": 34.7,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REPAM": {
+    "state": "bear",
+    "rsi": 25.95,
+    "price": 152.38,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REPC": {
+    "state": "bear",
+    "rsi": 24.91,
+    "price": 26.53,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REPR": {
+    "state": "bear",
+    "rsi": 38.47,
+    "price": 59.06,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REPRT": {
+    "state": "neutral",
+    "rsi": 51.33,
+    "price": 28.5,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REQ": {
+    "state": "bear",
+    "rsi": 42.28,
+    "price": 0.0347,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REQBK": {
+    "state": "bear",
+    "rsi": 15.23,
+    "price": 42.4,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REQH": {
+    "state": "bear",
+    "rsi": 22.59,
+    "price": 46.57,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REQIX": {
+    "state": "bear",
+    "rsi": 36.19,
+    "price": 983.5,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REQPT": {
+    "state": "bear",
+    "rsi": 41.76,
+    "price": 15.98,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REQT": {
+    "state": "bear",
+    "rsi": 28.36,
+    "price": 48.71,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REQX": {
+    "state": "bear",
+    "rsi": 32.29,
+    "price": 9.08,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RERAS": {
+    "state": "neutral",
+    "rsi": 46.33,
+    "price": 17.49,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RERIC": {
+    "state": "bear",
+    "rsi": 28.83,
+    "price": 9.94,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RERIE": {
+    "state": "bear",
+    "rsi": 32.11,
+    "price": 262.71,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RERO": {
+    "state": "bear",
+    "rsi": 24.68,
+    "price": 19.59,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REROC": {
+    "state": "neutral",
+    "rsi": 53.69,
+    "price": 7.03,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REROK": {
+    "state": "neutral",
+    "rsi": 48.91,
+    "price": 21.76,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RES": {
+    "state": "bear",
+    "rsi": 21.36,
+    "price": 68.61,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RESAB": {
+    "state": "bear",
+    "rsi": 26.64,
+    "price": 72.28,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RESE": {
+    "state": "neutral",
+    "rsi": 48.02,
+    "price": 221.98,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RESI": {
+    "state": "bear",
+    "rsi": 32.1,
+    "price": 29.8,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RESLT": {
+    "state": "bull",
+    "rsi": 83.42,
+    "price": 800.0,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RESNT": {
+    "state": "bear",
+    "rsi": 33.79,
+    "price": 62.49,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RESOLV": {
+    "state": "bear",
+    "rsi": 31.48,
+    "price": 0.00965,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RESQ": {
+    "state": "bear",
+    "rsi": 27.09,
+    "price": 116.1,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RESS": {
+    "state": "neutral",
+    "rsi": 53.92,
+    "price": 273.74,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RESTA": {
+    "state": "bear",
+    "rsi": 30.15,
+    "price": 66.62,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RESTC": {
+    "state": "bear",
+    "rsi": 37.65,
+    "price": 77.0,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RETHA": {
+    "state": "bear",
+    "rsi": 35.33,
+    "price": 32.16,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RETN": {
+    "state": "bear",
+    "rsi": 37.18,
+    "price": 319.48,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RETON": {
+    "state": "neutral",
+    "rsi": 46.66,
+    "price": 63.33,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RETOR": {
+    "state": "bear",
+    "rsi": 33.34,
+    "price": 17.61,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RETR": {
+    "state": "bear",
+    "rsi": 17.65,
+    "price": 100.44,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "RETSY": {
+    "state": "bear",
+    "rsi": 34.34,
+    "price": 75.02,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REU": {
+    "state": "bear",
+    "rsi": 20.54,
+    "price": 0.38,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REUV": {
+    "state": "neutral",
+    "rsi": 43.9,
+    "price": 17.15,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REVCM": {
+    "state": "bull",
+    "rsi": 57.49,
+    "price": 6.36,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REVEX": {
+    "state": "bear",
+    "rsi": 29.27,
+    "price": 1.17,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REVLV": {
+    "state": "bull",
+    "rsi": 67.94,
+    "price": 5.31,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REVR": {
+    "state": "bear",
+    "rsi": 24.83,
+    "price": 268.42,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REVRG": {
+    "state": "bear",
+    "rsi": 15.14,
+    "price": 81.31,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REVTC": {
+    "state": "bear",
+    "rsi": 28.18,
+    "price": 29.19,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REVU": {
+    "state": "bear",
+    "rsi": 37.96,
+    "price": 0.001395,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
+  },
+  "REW": {
+    "state": "neutral",
+    "rsi": 44.82,
+    "price": 105.5,
+    "updated_pkt": "15 Dec 2026, 02:55:37 AM PKT"
   }
 }
