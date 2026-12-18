@@ -23230,5 +23230,605 @@
     "rsi": 56.79,
     "price": 943.24,
     "updated_pkt": "18 Dec 2026, 11:51:27 PM PKT"
+  },
+  "RPHAR": {
+    "state": "neutral",
+    "rsi": 48.17,
+    "price": 11.17,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPHG": {
+    "state": "neutral",
+    "rsi": 45.61,
+    "price": 28.43,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPHI": {
+    "state": "neutral",
+    "rsi": 56.45,
+    "price": 14.53,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPHIN": {
+    "state": "neutral",
+    "rsi": 54.4,
+    "price": 69.61,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPHM": {
+    "state": "bear",
+    "rsi": 25.24,
+    "price": 113.96,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPHR": {
+    "state": "bull",
+    "rsi": 57.15,
+    "price": 11.39,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPHVS": {
+    "state": "bear",
+    "rsi": 28.45,
+    "price": 31.3,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPHYS": {
+    "state": "neutral",
+    "rsi": 45.31,
+    "price": 27.53,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPI": {
+    "state": "bull",
+    "rsi": 84.19,
+    "price": 214.73,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPICS": {
+    "state": "neutral",
+    "rsi": 44.7,
+    "price": 4.94,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPII": {
+    "state": "bear",
+    "rsi": 34.9,
+    "price": 57.16,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPINS": {
+    "state": "neutral",
+    "rsi": 46.07,
+    "price": 19.6,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPIPR": {
+    "state": "bear",
+    "rsi": 28.95,
+    "price": 55.01,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPJT": {
+    "state": "bear",
+    "rsi": 35.73,
+    "price": 129.06,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPK": {
+    "state": "bear",
+    "rsi": 34.13,
+    "price": 15.86,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPKG": {
+    "state": "bear",
+    "rsi": 21.33,
+    "price": 228.75,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPKX": {
+    "state": "bull",
+    "rsi": 60.92,
+    "price": 52.0,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPL": {
+    "state": "neutral",
+    "rsi": 49.16,
+    "price": 1.093,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPLAB": {
+    "state": "bear",
+    "rsi": 34.4,
+    "price": 20.07,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPLBL": {
+    "state": "bear",
+    "rsi": 42.88,
+    "price": 7.52,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPLD": {
+    "state": "neutral",
+    "rsi": 53.6,
+    "price": 128.32,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPLGO": {
+    "state": "bear",
+    "rsi": 40.82,
+    "price": 26.01,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPLMR": {
+    "state": "bull",
+    "rsi": 58.31,
+    "price": 168.84,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPLNT": {
+    "state": "bear",
+    "rsi": 41.15,
+    "price": 52.59,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPLPC": {
+    "state": "neutral",
+    "rsi": 54.91,
+    "price": 272.73,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPLSE": {
+    "state": "bear",
+    "rsi": 42.35,
+    "price": 48.37,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPLTD": {
+    "state": "bear",
+    "rsi": 20.64,
+    "price": 4.13,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPLTK": {
+    "state": "bear",
+    "rsi": 26.3,
+    "price": 1.8,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPLTR": {
+    "state": "bull",
+    "rsi": 82.01,
+    "price": 204.96,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPLTU": {
+    "state": "bull",
+    "rsi": 82.36,
+    "price": 61.1,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPLUG": {
+    "state": "bull",
+    "rsi": 58.86,
+    "price": 1.13,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPLUS": {
+    "state": "bull",
+    "rsi": 70.88,
+    "price": 103.64,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPLXS": {
+    "state": "bull",
+    "rsi": 58.08,
+    "price": 198.6,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPM": {
+    "state": "neutral",
+    "rsi": 44.33,
+    "price": 181.19,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPNC": {
+    "state": "neutral",
+    "rsi": 43.13,
+    "price": 199.09,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPNFP": {
+    "state": "bear",
+    "rsi": 34.74,
+    "price": 84.4,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPNGAY": {
+    "state": "bear",
+    "rsi": 34.37,
+    "price": 12.73,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPNR": {
+    "state": "bear",
+    "rsi": 34.4,
+    "price": 65.33,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPNTG": {
+    "state": "neutral",
+    "rsi": 51.27,
+    "price": 35.19,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPNW": {
+    "state": "bear",
+    "rsi": 36.9,
+    "price": 98.59,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPODD": {
+    "state": "neutral",
+    "rsi": 48.23,
+    "price": 137.75,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPOET": {
+    "state": "bull",
+    "rsi": 63.77,
+    "price": 4.29,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPONY": {
+    "state": "bear",
+    "rsi": 42.57,
+    "price": 2.9,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPOOL": {
+    "state": "bear",
+    "rsi": 30.93,
+    "price": 200.11,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPOR": {
+    "state": "bear",
+    "rsi": 35.47,
+    "price": 44.24,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPOST": {
+    "state": "bear",
+    "rsi": 35.31,
+    "price": 75.53,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPOWI": {
+    "state": "bull",
+    "rsi": 74.82,
+    "price": 45.22,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPOWL": {
+    "state": "bull",
+    "rsi": 62.1,
+    "price": 167.63,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPPC": {
+    "state": "bull",
+    "rsi": 57.68,
+    "price": 29.81,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPPG": {
+    "state": "bear",
+    "rsi": 37.33,
+    "price": 115.92,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPPL": {
+    "state": "bear",
+    "rsi": 34.17,
+    "price": 32.93,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPPLI": {
+    "state": "bear",
+    "rsi": 41.42,
+    "price": 40.82,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPPLT": {
+    "state": "neutral",
+    "rsi": 49.89,
+    "price": 11.93,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPPTA": {
+    "state": "neutral",
+    "rsi": 46.93,
+    "price": 16.37,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPR": {
+    "state": "bear",
+    "rsi": 40.2,
+    "price": 19.68,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPRAX": {
+    "state": "bear",
+    "rsi": 22.57,
+    "price": 315.5,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPRCH": {
+    "state": "bull",
+    "rsi": 69.43,
+    "price": 24.07,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPRCT": {
+    "state": "bull",
+    "rsi": 64.59,
+    "price": 29.25,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPRDO": {
+    "state": "bull",
+    "rsi": 62.64,
+    "price": 28.13,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPRG": {
+    "state": "bull",
+    "rsi": 70.0,
+    "price": 45.88,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPRGO": {
+    "state": "bull",
+    "rsi": 66.09,
+    "price": 16.28,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPRGS": {
+    "state": "bear",
+    "rsi": 14.9,
+    "price": 29.26,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPRI": {
+    "state": "bear",
+    "rsi": 31.45,
+    "price": 260.13,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPRIM": {
+    "state": "bull",
+    "rsi": 69.5,
+    "price": 72.57,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPRK": {
+    "state": "bear",
+    "rsi": 34.83,
+    "price": 153.86,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPRKS": {
+    "state": "bear",
+    "rsi": 19.05,
+    "price": 31.76,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPRLB": {
+    "state": "bull",
+    "rsi": 76.72,
+    "price": 75.69,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPRM": {
+    "state": "neutral",
+    "rsi": 55.93,
+    "price": 30.9,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPRMB": {
+    "state": "bear",
+    "rsi": 38.04,
+    "price": 22.18,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPRME": {
+    "state": "neutral",
+    "rsi": 48.06,
+    "price": 4.16,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPRS": {
+    "state": "bull",
+    "rsi": 60.25,
+    "price": 19.19,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPRSU": {
+    "state": "bear",
+    "rsi": 37.14,
+    "price": 48.71,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPRU": {
+    "state": "bear",
+    "rsi": 39.29,
+    "price": 107.97,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPRVA": {
+    "state": "neutral",
+    "rsi": 50.2,
+    "price": 26.65,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPS": {
+    "state": "bull",
+    "rsi": 59.48,
+    "price": 34.72,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPSA": {
+    "state": "bear",
+    "rsi": 39.79,
+    "price": 324.05,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPSEC": {
+    "state": "bull",
+    "rsi": 59.13,
+    "price": 1.25,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPSLV": {
+    "state": "neutral",
+    "rsi": 44.41,
+    "price": 13.85,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPSMT": {
+    "state": "bear",
+    "rsi": 35.32,
+    "price": 167.0,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPSN": {
+    "state": "neutral",
+    "rsi": 46.52,
+    "price": 57.45,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPSNL": {
+    "state": "neutral",
+    "rsi": 56.52,
+    "price": 15.05,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPSNY": {
+    "state": "bull",
+    "rsi": 58.28,
+    "price": 2.43,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPSNYW": {
+    "state": "bear",
+    "rsi": 26.44,
+    "price": 2.59,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPSO": {
+    "state": "bear",
+    "rsi": 36.16,
+    "price": 16.44,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPSQ": {
+    "state": "bear",
+    "rsi": 28.37,
+    "price": 26.79,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPSQL": {
+    "state": "bull",
+    "rsi": 89.59,
+    "price": 7.55,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPSX": {
+    "state": "bull",
+    "rsi": 58.08,
+    "price": 246.47,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPTCT": {
+    "state": "neutral",
+    "rsi": 47.11,
+    "price": 61.25,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPTGX": {
+    "state": "bull",
+    "rsi": 57.09,
+    "price": 147.62,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPTON": {
+    "state": "bull",
+    "rsi": 65.03,
+    "price": 5.82,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPTRN": {
+    "state": "neutral",
+    "rsi": 50.64,
+    "price": 20.74,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPUBM": {
+    "state": "bull",
+    "rsi": 75.91,
+    "price": 24.16,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPUK": {
+    "state": "bear",
+    "rsi": 38.79,
+    "price": 23.63,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPUMP": {
+    "state": "bull",
+    "rsi": 66.61,
+    "price": 6.79,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPURR": {
+    "state": "bull",
+    "rsi": 63.49,
+    "price": 8.18,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPVH": {
+    "state": "neutral",
+    "rsi": 50.14,
+    "price": 93.35,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPVLA": {
+    "state": "bull",
+    "rsi": 76.19,
+    "price": 182.49,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPWP": {
+    "state": "bear",
+    "rsi": 30.34,
+    "price": 7.9,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPWR": {
+    "state": "bull",
+    "rsi": 66.76,
+    "price": 657.79,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
+  },
+  "RPYLD": {
+    "state": "bull",
+    "rsi": 59.72,
+    "price": 25.5,
+    "updated_pkt": "19 Dec 2026, 03:33:15 AM PKT"
   }
 }
