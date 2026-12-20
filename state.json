@@ -29830,5 +29830,605 @@
     "rsi": 44.1,
     "price": 0.003876,
     "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SMB": {
+    "state": "bear",
+    "rsi": 15.06,
+    "price": 0.00054,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SMCI": {
+    "state": "bull",
+    "rsi": 70.57,
+    "price": 26.09,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SMCIB": {
+    "state": "bull",
+    "rsi": 70.78,
+    "price": 26.06,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SMH": {
+    "state": "bull",
+    "rsi": 67.98,
+    "price": 468.21,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SMHB": {
+    "state": "bull",
+    "rsi": 65.95,
+    "price": 468.73,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SMHG": {
+    "state": "bull",
+    "rsi": 65.0,
+    "price": 467.88,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SMIC": {
+    "state": "neutral",
+    "rsi": 46.37,
+    "price": 6.421,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SMR": {
+    "state": "bull",
+    "rsi": 58.36,
+    "price": 3.092,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SMTC": {
+    "state": "bull",
+    "rsi": 76.03,
+    "price": 126.19,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SMX": {
+    "state": "bear",
+    "rsi": 34.65,
+    "price": 0.0003992,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SNDKB": {
+    "state": "bear",
+    "rsi": 40.96,
+    "price": 91.31,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SNDKG": {
+    "state": "bear",
+    "rsi": 41.35,
+    "price": 91.57,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SNDQ": {
+    "state": "bear",
+    "rsi": 34.96,
+    "price": 23.21,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SNEK": {
+    "state": "bull",
+    "rsi": 57.18,
+    "price": 0.0003465,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SNOW": {
+    "state": "bull",
+    "rsi": 61.39,
+    "price": 294.73,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SNPS": {
+    "state": "bull",
+    "rsi": 70.18,
+    "price": 479.97,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SNPT": {
+    "state": "neutral",
+    "rsi": 44.43,
+    "price": 0.0006995,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SNT": {
+    "state": "bull",
+    "rsi": 72.25,
+    "price": 0.0272,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SNTR": {
+    "state": "bear",
+    "rsi": 38.19,
+    "price": 4.683e-05,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SNX": {
+    "state": "neutral",
+    "rsi": 44.64,
+    "price": 0.1136,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SNXX": {
+    "state": "bull",
+    "rsi": 61.17,
+    "price": 16.331,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SNXXB": {
+    "state": "bull",
+    "rsi": 65.11,
+    "price": 16.32,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SNXXG": {
+    "state": "bull",
+    "rsi": 65.12,
+    "price": 16.343,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SO": {
+    "state": "bear",
+    "rsi": 29.77,
+    "price": 91.53,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SOFI": {
+    "state": "bull",
+    "rsi": 60.48,
+    "price": 13.262,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SOFTBANK": {
+    "state": "bull",
+    "rsi": 85.97,
+    "price": 27.987,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SOIL": {
+    "state": "neutral",
+    "rsi": 45.82,
+    "price": 0.11055,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SOL": {
+    "state": "neutral",
+    "rsi": 53.91,
+    "price": 59.52,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SOLV": {
+    "state": "neutral",
+    "rsi": 53.95,
+    "price": 0.003635,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SOMI": {
+    "state": "neutral",
+    "rsi": 50.22,
+    "price": 0.1489,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SONIC": {
+    "state": "bull",
+    "rsi": 60.28,
+    "price": 0.0183,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SONY": {
+    "state": "neutral",
+    "rsi": 49.22,
+    "price": 25.591,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SOON": {
+    "state": "bear",
+    "rsi": 26.04,
+    "price": 0.1956,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SOPH": {
+    "state": "bear",
+    "rsi": 29.15,
+    "price": 0.0005705,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SOSO": {
+    "state": "bear",
+    "rsi": 31.45,
+    "price": 0.2395,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SOUL": {
+    "state": "bear",
+    "rsi": 30.24,
+    "price": 0.002326,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SOXLG": {
+    "state": "bull",
+    "rsi": 63.42,
+    "price": 43.85,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SOXSB": {
+    "state": "bear",
+    "rsi": 32.02,
+    "price": 33.49,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SOXSG": {
+    "state": "bear",
+    "rsi": 32.36,
+    "price": 33.57,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SOXX": {
+    "state": "bull",
+    "rsi": 67.74,
+    "price": 147.26,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SOXXB": {
+    "state": "bull",
+    "rsi": 66.46,
+    "price": 147.02,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SP500": {
+    "state": "bull",
+    "rsi": 62.91,
+    "price": 7301.9,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPA": {
+    "state": "bear",
+    "rsi": 39.31,
+    "price": 0.001626,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPACE": {
+    "state": "bear",
+    "rsi": 31.33,
+    "price": 0.003312,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPARKLET": {
+    "state": "neutral",
+    "rsi": 47.45,
+    "price": 0.01881,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPCH": {
+    "state": "bull",
+    "rsi": 77.96,
+    "price": 9.354,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPCXG": {
+    "state": "bull",
+    "rsi": 76.4,
+    "price": 155.35,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPCXON": {
+    "state": "bull",
+    "rsi": 76.67,
+    "price": 155.53,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPCXX": {
+    "state": "bull",
+    "rsi": 75.44,
+    "price": 155.19,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPELL": {
+    "state": "neutral",
+    "rsi": 44.11,
+    "price": 4.96e-05,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPELLFIRE": {
+    "state": "neutral",
+    "rsi": 44.23,
+    "price": 2.117e-05,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPIR": {
+    "state": "bull",
+    "rsi": 73.34,
+    "price": 8.394,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPK": {
+    "state": "bull",
+    "rsi": 78.69,
+    "price": 0.01541,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPMO": {
+    "state": "bull",
+    "rsi": 67.97,
+    "price": 129.79,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPO": {
+    "state": "bear",
+    "rsi": 27.98,
+    "price": 7.604e-06,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPORTFUN": {
+    "state": "bear",
+    "rsi": 27.67,
+    "price": 0.00811,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPOT": {
+    "state": "bear",
+    "rsi": 37.51,
+    "price": 600.18,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPURS": {
+    "state": "bear",
+    "rsi": 42.02,
+    "price": 0.03077,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPX": {
+    "state": "neutral",
+    "rsi": 51.71,
+    "price": 0.248,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPX500": {
+    "state": "bull",
+    "rsi": 63.2,
+    "price": 7309.57,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPY": {
+    "state": "bull",
+    "rsi": 62.22,
+    "price": 727.85,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPYB": {
+    "state": "bull",
+    "rsi": 61.81,
+    "price": 727.59,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPYG": {
+    "state": "bull",
+    "rsi": 62.31,
+    "price": 727.79,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPYM": {
+    "state": "bull",
+    "rsi": 61.58,
+    "price": 85.7,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPYON": {
+    "state": "bull",
+    "rsi": 62.23,
+    "price": 727.67,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SPYX": {
+    "state": "bull",
+    "rsi": 62.5,
+    "price": 728.49,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SQD": {
+    "state": "bear",
+    "rsi": 38.06,
+    "price": 0.00932,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SQQQ": {
+    "state": "bear",
+    "rsi": 30.09,
+    "price": 39.67,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SQQQB": {
+    "state": "bear",
+    "rsi": 31.61,
+    "price": 39.43,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SQR": {
+    "state": "bear",
+    "rsi": 32.12,
+    "price": 6.177e-05,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SRM": {
+    "state": "bear",
+    "rsi": 38.32,
+    "price": 0.24442,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SSBIOLOGICS": {
+    "state": "bear",
+    "rsi": 40.98,
+    "price": 1028.8,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SSG": {
+    "state": "bull",
+    "rsi": 78.34,
+    "price": 4.043e-05,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SSPC": {
+    "state": "bear",
+    "rsi": 22.76,
+    "price": 6.391,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "SSV": {
+    "state": "neutral",
+    "rsi": 56.17,
+    "price": 1.82,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "ST": {
+    "state": "bear",
+    "rsi": 34.24,
+    "price": 0.006885,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STABLE": {
+    "state": "bear",
+    "rsi": 23.29,
+    "price": 0.01149,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STAR": {
+    "state": "bull",
+    "rsi": 68.63,
+    "price": 0.03954,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STBL": {
+    "state": "bear",
+    "rsi": 27.24,
+    "price": 0.01378,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STEEM": {
+    "state": "neutral",
+    "rsi": 49.26,
+    "price": 0.03794,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STETH": {
+    "state": "neutral",
+    "rsi": 56.44,
+    "price": 1536.56,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STG": {
+    "state": "bull",
+    "rsi": 76.05,
+    "price": 0.184,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STIK": {
+    "state": "bear",
+    "rsi": 36.48,
+    "price": 0.0011,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STIX": {
+    "state": "neutral",
+    "rsi": 45.73,
+    "price": 1.251e-06,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STM": {
+    "state": "bull",
+    "rsi": 75.28,
+    "price": 47.09,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STMX": {
+    "state": "neutral",
+    "rsi": 54.23,
+    "price": 0.004565,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STO": {
+    "state": "bear",
+    "rsi": 37.34,
+    "price": 0.01565,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STOC": {
+    "state": "bull",
+    "rsi": 85.37,
+    "price": 0.97919,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STONK": {
+    "state": "neutral",
+    "rsi": 56.65,
+    "price": 0.06159,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STONKBROKER": {
+    "state": "neutral",
+    "rsi": 44.21,
+    "price": 0.002787,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STORJ": {
+    "state": "bear",
+    "rsi": 28.41,
+    "price": 0.0298,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STORM": {
+    "state": "bear",
+    "rsi": 22.44,
+    "price": 0.0,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STPT": {
+    "state": "neutral",
+    "rsi": 51.5,
+    "price": 0.07042,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STRAT": {
+    "state": "bear",
+    "rsi": 15.64,
+    "price": 0.0,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STRAX": {
+    "state": "bear",
+    "rsi": 41.69,
+    "price": 0.00562,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STRC": {
+    "state": "neutral",
+    "rsi": 55.47,
+    "price": 94.31,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STREAM": {
+    "state": "neutral",
+    "rsi": 47.72,
+    "price": 0.008724,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STRK": {
+    "state": "bull",
+    "rsi": 70.64,
+    "price": 0.05281,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STRM": {
+    "state": "bear",
+    "rsi": 35.58,
+    "price": 6.4e-05,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
+  },
+  "STRN": {
+    "state": "bear",
+    "rsi": 23.31,
+    "price": 0.057757,
+    "updated_pkt": "21 Dec 2026, 03:08:27 AM PKT"
   }
 }
