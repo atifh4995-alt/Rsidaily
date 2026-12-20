@@ -29230,5 +29230,605 @@
     "rsi": 64.8,
     "price": 25.25,
     "updated_pkt": "20 Dec 2026, 07:42:48 PM PKT"
+  },
+  "RZM": {
+    "state": "neutral",
+    "rsi": 44.61,
+    "price": 88.2,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "RZS": {
+    "state": "bull",
+    "rsi": 64.06,
+    "price": 287.79,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "RZTO": {
+    "state": "bear",
+    "rsi": 42.11,
+    "price": 20.33,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "RZTS": {
+    "state": "neutral",
+    "rsi": 49.2,
+    "price": 80.05,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "RZVRA": {
+    "state": "bull",
+    "rsi": 70.23,
+    "price": 9.8,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "RZWS": {
+    "state": "bear",
+    "rsi": 42.4,
+    "price": 45.23,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "RZYME": {
+    "state": "bear",
+    "rsi": 34.98,
+    "price": 25.3,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SAFE": {
+    "state": "bear",
+    "rsi": 32.99,
+    "price": 0.05457,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SAFFRONFI": {
+    "state": "bear",
+    "rsi": 39.76,
+    "price": 47.79,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SAGA": {
+    "state": "neutral",
+    "rsi": 51.56,
+    "price": 0.01265,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SAHARA": {
+    "state": "neutral",
+    "rsi": 46.99,
+    "price": 0.003719,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SAI": {
+    "state": "bear",
+    "rsi": 37.73,
+    "price": 0.0005611,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SAITO": {
+    "state": "bull",
+    "rsi": 75.35,
+    "price": 0.0002671,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SAMSUNG": {
+    "state": "neutral",
+    "rsi": 45.46,
+    "price": 133.72,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SAMSUNGEM": {
+    "state": "bull",
+    "rsi": 57.94,
+    "price": 733.7,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SAMSUNGG": {
+    "state": "neutral",
+    "rsi": 45.19,
+    "price": 133.87,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SAND": {
+    "state": "neutral",
+    "rsi": 55.56,
+    "price": 0.02941,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SANTOS": {
+    "state": "bear",
+    "rsi": 37.87,
+    "price": 0.2702,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SAPIEN": {
+    "state": "neutral",
+    "rsi": 47.64,
+    "price": 0.03733,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SAROS": {
+    "state": "bear",
+    "rsi": 20.59,
+    "price": 4.53e-05,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SATL": {
+    "state": "bull",
+    "rsi": 68.83,
+    "price": 2.849,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SATS": {
+    "state": "neutral",
+    "rsi": 43.64,
+    "price": 5.98e-06,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SAUBER": {
+    "state": "bear",
+    "rsi": 41.49,
+    "price": 0.06566,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SAUCE": {
+    "state": "neutral",
+    "rsi": 52.79,
+    "price": 0.007611,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SBETON": {
+    "state": "neutral",
+    "rsi": 56.06,
+    "price": 4.417,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SBIN": {
+    "state": "neutral",
+    "rsi": 45.54,
+    "price": 12.001,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SBP": {
+    "state": "bull",
+    "rsi": 71.5,
+    "price": 0.802,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SBUX": {
+    "state": "neutral",
+    "rsi": 52.54,
+    "price": 104.98,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SBUXON": {
+    "state": "neutral",
+    "rsi": 46.5,
+    "price": 104.16,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SC": {
+    "state": "neutral",
+    "rsi": 54.62,
+    "price": 0.000525,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SCARCITY": {
+    "state": "bull",
+    "rsi": 93.42,
+    "price": 0.014758,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SCHW": {
+    "state": "bull",
+    "rsi": 64.38,
+    "price": 93.1,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SCOR": {
+    "state": "bear",
+    "rsi": 6.48,
+    "price": 0.003473,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SCR": {
+    "state": "neutral",
+    "rsi": 51.54,
+    "price": 0.01607,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SCRT": {
+    "state": "bear",
+    "rsi": 9.52,
+    "price": 0.0071,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SCT": {
+    "state": "neutral",
+    "rsi": 48.07,
+    "price": 0.0006527,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SD": {
+    "state": "bear",
+    "rsi": 9.72,
+    "price": 0.03087,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SDEX": {
+    "state": "bear",
+    "rsi": 4.87,
+    "price": 0.0005289,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SDGR": {
+    "state": "neutral",
+    "rsi": 55.06,
+    "price": 24.441,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SECZ": {
+    "state": "neutral",
+    "rsi": 53.17,
+    "price": 5.515,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SECZB": {
+    "state": "neutral",
+    "rsi": 54.22,
+    "price": 5.49,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SEI": {
+    "state": "neutral",
+    "rsi": 56.22,
+    "price": 0.03114,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SENSO": {
+    "state": "bear",
+    "rsi": 42.01,
+    "price": 0.003052,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SENT": {
+    "state": "neutral",
+    "rsi": 50.12,
+    "price": 0.02538,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SET": {
+    "state": "neutral",
+    "rsi": 44.19,
+    "price": 0.0015,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SFP": {
+    "state": "bull",
+    "rsi": 64.54,
+    "price": 0.1602,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SGOV": {
+    "state": "neutral",
+    "rsi": 55.27,
+    "price": 100.76,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SGR": {
+    "state": "neutral",
+    "rsi": 51.4,
+    "price": 0.1906,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SHAZ": {
+    "state": "bull",
+    "rsi": 70.73,
+    "price": 31.49,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SHAZB": {
+    "state": "bull",
+    "rsi": 77.21,
+    "price": 31.58,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SHEIN": {
+    "state": "neutral",
+    "rsi": 51.27,
+    "price": 4.297,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SHEINHKD": {
+    "state": "neutral",
+    "rsi": 49.96,
+    "price": 33.53,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SHELL": {
+    "state": "neutral",
+    "rsi": 49.3,
+    "price": 0.03062,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SHENHUA": {
+    "state": "bull",
+    "rsi": 68.62,
+    "price": 7.642,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SHFT": {
+    "state": "neutral",
+    "rsi": 54.38,
+    "price": 0.0001974,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SHIB": {
+    "state": "neutral",
+    "rsi": 48.35,
+    "price": 0.003226,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SHIB2": {
+    "state": "bull",
+    "rsi": 71.29,
+    "price": 5.08e-11,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SHIRO": {
+    "state": "neutral",
+    "rsi": 52.53,
+    "price": 3.46e-10,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SHLD": {
+    "state": "bull",
+    "rsi": 66.53,
+    "price": 64.12,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SHM": {
+    "state": "neutral",
+    "rsi": 54.09,
+    "price": 3.639e-05,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SHOP": {
+    "state": "bull",
+    "rsi": 62.89,
+    "price": 165.98,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SHPING": {
+    "state": "neutral",
+    "rsi": 50.45,
+    "price": 0.0003209,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SHTECH": {
+    "state": "neutral",
+    "rsi": 54.53,
+    "price": 19.5,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SHX": {
+    "state": "bear",
+    "rsi": 41.77,
+    "price": 0.002846,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SI": {
+    "state": "bear",
+    "rsi": 40.9,
+    "price": 0.011312,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SIGN": {
+    "state": "neutral",
+    "rsi": 45.41,
+    "price": 0.008253,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SIMO": {
+    "state": "bull",
+    "rsi": 65.05,
+    "price": 162.49,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SIMONSCAT": {
+    "state": "neutral",
+    "rsi": 45.9,
+    "price": 1.1357e-06,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SIN": {
+    "state": "bear",
+    "rsi": 32.09,
+    "price": 8.079e-05,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SINOCERA": {
+    "state": "bear",
+    "rsi": 40.33,
+    "price": 5.582,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SIREN": {
+    "state": "bear",
+    "rsi": 12.9,
+    "price": 0.0098,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SIS": {
+    "state": "bull",
+    "rsi": 71.97,
+    "price": 0.017303,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SITM": {
+    "state": "bear",
+    "rsi": 39.29,
+    "price": 175.44,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SIX": {
+    "state": "bear",
+    "rsi": 32.34,
+    "price": 0.00262,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SKATE": {
+    "state": "bear",
+    "rsi": 16.02,
+    "price": 0.0007509,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SKDD": {
+    "state": "bear",
+    "rsi": 40.11,
+    "price": 6.73,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SKDDB": {
+    "state": "bear",
+    "rsi": 40.55,
+    "price": 6.75,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SKHY": {
+    "state": "neutral",
+    "rsi": 53.65,
+    "price": 130.83,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SKHYB": {
+    "state": "neutral",
+    "rsi": 54.1,
+    "price": 130.65,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SKHYG": {
+    "state": "neutral",
+    "rsi": 54.26,
+    "price": 130.84,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SKHYNIX": {
+    "state": "neutral",
+    "rsi": 50.99,
+    "price": 920.83,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SKHYNIXG": {
+    "state": "neutral",
+    "rsi": 50.7,
+    "price": 911.73,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SKHYON": {
+    "state": "neutral",
+    "rsi": 54.07,
+    "price": 130.79,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SKL": {
+    "state": "neutral",
+    "rsi": 45.92,
+    "price": 0.002301,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SKOP": {
+    "state": "bear",
+    "rsi": 25.79,
+    "price": 0.001985,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SKR": {
+    "state": "bull",
+    "rsi": 60.55,
+    "price": 0.009148,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SKSQUARE": {
+    "state": "neutral",
+    "rsi": 49.4,
+    "price": 538.0,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SKUU": {
+    "state": "neutral",
+    "rsi": 51.92,
+    "price": 11.315,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SKUUB": {
+    "state": "neutral",
+    "rsi": 52.37,
+    "price": 11.29,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SKY": {
+    "state": "neutral",
+    "rsi": 52.72,
+    "price": 0.0453,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SKYA": {
+    "state": "bear",
+    "rsi": 34.25,
+    "price": 0.0001228,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SKYAI": {
+    "state": "bull",
+    "rsi": 87.78,
+    "price": 0.11063,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SLC": {
+    "state": "neutral",
+    "rsi": 52.62,
+    "price": 0.00047,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SLF": {
+    "state": "bear",
+    "rsi": 33.58,
+    "price": 0.0208,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SLP": {
+    "state": "neutral",
+    "rsi": 53.66,
+    "price": 0.0003602,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SLRS": {
+    "state": "bear",
+    "rsi": 39.42,
+    "price": 9.444e-05,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SLV": {
+    "state": "neutral",
+    "rsi": 43.29,
+    "price": 38.76,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SLVON": {
+    "state": "neutral",
+    "rsi": 44.88,
+    "price": 38.81,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SLX": {
+    "state": "bear",
+    "rsi": 42.59,
+    "price": 0.02156,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
+  },
+  "SMART": {
+    "state": "neutral",
+    "rsi": 44.1,
+    "price": 0.003876,
+    "updated_pkt": "20 Dec 2026, 11:54:25 PM PKT"
   }
 }
