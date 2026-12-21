@@ -31030,5 +31030,599 @@
     "rsi": 28.93,
     "price": 0.005218,
     "updated_pkt": "21 Dec 2026, 06:15:30 AM PKT"
+  },
+  "TRADOOR": {
+    "state": "neutral",
+    "rsi": 49.65,
+    "price": 0.6038,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TRAHK": {
+    "state": "bear",
+    "rsi": 19.3,
+    "price": 2.886,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TRB": {
+    "state": "neutral",
+    "rsi": 44.74,
+    "price": 11.777,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TRCL": {
+    "state": "bull",
+    "rsi": 65.6,
+    "price": 0.0006204,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TREAT": {
+    "state": "bear",
+    "rsi": 38.25,
+    "price": 9.79e-05,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TREE": {
+    "state": "bear",
+    "rsi": 39.06,
+    "price": 0.02096,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TRIA": {
+    "state": "neutral",
+    "rsi": 45.82,
+    "price": 0.00224,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TRIBE": {
+    "state": "bear",
+    "rsi": 40.6,
+    "price": 0.2018,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TRIO": {
+    "state": "neutral",
+    "rsi": 44.43,
+    "price": 0.006916,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TROLL": {
+    "state": "neutral",
+    "rsi": 54.52,
+    "price": 0.02023,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TROY": {
+    "state": "bear",
+    "rsi": 13.98,
+    "price": 6.9e-05,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TRU": {
+    "state": "bear",
+    "rsi": 16.82,
+    "price": 0.0023,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TRUF": {
+    "state": "bear",
+    "rsi": 42.27,
+    "price": 0.001845,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TRUMP": {
+    "state": "bear",
+    "rsi": 40.84,
+    "price": 0.7362,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TRUST": {
+    "state": "bull",
+    "rsi": 67.01,
+    "price": 0.08356,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TRUTH": {
+    "state": "bear",
+    "rsi": 31.84,
+    "price": 0.007437,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TRVL": {
+    "state": "bear",
+    "rsi": 35.37,
+    "price": 0.0002152,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TRX": {
+    "state": "neutral",
+    "rsi": 54.74,
+    "price": 0.28025,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TSEM": {
+    "state": "bull",
+    "rsi": 68.92,
+    "price": 145.98,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TSLAB": {
+    "state": "bull",
+    "rsi": 76.79,
+    "price": 403.56,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TSLAG": {
+    "state": "bull",
+    "rsi": 76.7,
+    "price": 403.61,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TSLAON": {
+    "state": "bull",
+    "rsi": 76.0,
+    "price": 402.91,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TSLAX": {
+    "state": "bull",
+    "rsi": 76.75,
+    "price": 403.56,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TSLL": {
+    "state": "bull",
+    "rsi": 71.01,
+    "price": 10.476,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TSM": {
+    "state": "bull",
+    "rsi": 68.26,
+    "price": 362.39,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TSMB": {
+    "state": "bull",
+    "rsi": 66.73,
+    "price": 362.24,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TST": {
+    "state": "bear",
+    "rsi": 41.61,
+    "price": 0.00929,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TSTBSC": {
+    "state": "bear",
+    "rsi": 40.95,
+    "price": 0.009235,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TT": {
+    "state": "bear",
+    "rsi": 4.35,
+    "price": 5.13e-05,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TTMI": {
+    "state": "bull",
+    "rsi": 70.24,
+    "price": 75.71,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TTWO": {
+    "state": "bear",
+    "rsi": 40.57,
+    "price": 211.58,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TTWOB": {
+    "state": "bear",
+    "rsi": 39.49,
+    "price": 211.35,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TUNE": {
+    "state": "bull",
+    "rsi": 58.61,
+    "price": 0.0003385,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TUNGSTEN": {
+    "state": "neutral",
+    "rsi": 55.13,
+    "price": 5.474,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TURBO": {
+    "state": "bear",
+    "rsi": 37.7,
+    "price": 0.0004534,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TURBOS": {
+    "state": "bull",
+    "rsi": 59.82,
+    "price": 5.77e-05,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TURT": {
+    "state": "neutral",
+    "rsi": 52.86,
+    "price": 2.823e-05,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TURTLE": {
+    "state": "bear",
+    "rsi": 40.61,
+    "price": 0.02333,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TUT": {
+    "state": "neutral",
+    "rsi": 48.86,
+    "price": 0.00991,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TVK": {
+    "state": "bull",
+    "rsi": 63.8,
+    "price": 0.05405,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TW88": {
+    "state": "neutral",
+    "rsi": 45.42,
+    "price": 3133.17,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TWASX": {
+    "state": "bull",
+    "rsi": 64.33,
+    "price": 16.831,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TWDELTA": {
+    "state": "bull",
+    "rsi": 65.73,
+    "price": 33.57,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TWLO": {
+    "state": "bear",
+    "rsi": 38.31,
+    "price": 171.23,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TWST": {
+    "state": "bull",
+    "rsi": 85.16,
+    "price": 144.2,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TWT": {
+    "state": "bull",
+    "rsi": 62.39,
+    "price": 0.2584,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TWTSM": {
+    "state": "bull",
+    "rsi": 68.57,
+    "price": 66.59,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TWUMC": {
+    "state": "bull",
+    "rsi": 57.67,
+    "price": 2.682,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TX": {
+    "state": "bear",
+    "rsi": 33.13,
+    "price": 0.0007327,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TXN": {
+    "state": "bull",
+    "rsi": 68.14,
+    "price": 298.94,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TYCOON": {
+    "state": "bear",
+    "rsi": 40.49,
+    "price": 0.0001951,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "TZA": {
+    "state": "bear",
+    "rsi": 42.69,
+    "price": 50.983,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "U2": {
+    "state": "neutral",
+    "rsi": 44.25,
+    "price": 0.004197,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "U2U": {
+    "state": "neutral",
+    "rsi": 53.96,
+    "price": 0.0001282,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UAI": {
+    "state": "neutral",
+    "rsi": 48.07,
+    "price": 0.02798,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UB": {
+    "state": "neutral",
+    "rsi": 48.87,
+    "price": 0.08067,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UBER": {
+    "state": "neutral",
+    "rsi": 47.81,
+    "price": 60.31,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UBTECH": {
+    "state": "bull",
+    "rsi": 88.5,
+    "price": 9.959,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UBTECHHKD": {
+    "state": "bull",
+    "rsi": 87.52,
+    "price": 79.19,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UDAO": {
+    "state": "neutral",
+    "rsi": 48.53,
+    "price": 0.008466,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UFT": {
+    "state": "bear",
+    "rsi": 9.03,
+    "price": 0.0089,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UK100": {
+    "state": "bear",
+    "rsi": 40.99,
+    "price": 13657.66,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "ULL": {
+    "state": "neutral",
+    "rsi": 53.24,
+    "price": 1.1601e-05,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "ULTIMA": {
+    "state": "neutral",
+    "rsi": 45.48,
+    "price": 996.9,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UMA": {
+    "state": "neutral",
+    "rsi": 49.89,
+    "price": 0.2129,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UMC": {
+    "state": "neutral",
+    "rsi": 52.42,
+    "price": 13.4,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UMXM": {
+    "state": "bear",
+    "rsi": 31.92,
+    "price": 0.00039,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UNFI": {
+    "state": "bear",
+    "rsi": 26.14,
+    "price": 1.341,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UNH": {
+    "state": "neutral",
+    "rsi": 46.96,
+    "price": 346.23,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UNHG": {
+    "state": "neutral",
+    "rsi": 48.58,
+    "price": 346.48,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UNHON": {
+    "state": "neutral",
+    "rsi": 47.14,
+    "price": 346.1,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UNHX": {
+    "state": "neutral",
+    "rsi": 50.56,
+    "price": 347.12,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UNI": {
+    "state": "bull",
+    "rsi": 66.03,
+    "price": 4.461,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UNION": {
+    "state": "bear",
+    "rsi": 38.94,
+    "price": 3.711e-05,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UNIS": {
+    "state": "bear",
+    "rsi": 28.1,
+    "price": 3.574,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UNIT0": {
+    "state": "neutral",
+    "rsi": 50.36,
+    "price": 0.000991,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UNITAS": {
+    "state": "bear",
+    "rsi": 13.06,
+    "price": 0.0363,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UNITREE": {
+    "state": "bear",
+    "rsi": 41.7,
+    "price": 107.24,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UNN": {
+    "state": "bull",
+    "rsi": 62.47,
+    "price": 5.137e-05,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UOS": {
+    "state": "neutral",
+    "rsi": 53.62,
+    "price": 0.0006402,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UP": {
+    "state": "bear",
+    "rsi": 11.0,
+    "price": 0.0359,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "UPC": {
+    "state": "bear",
+    "rsi": 39.83,
+    "price": 0.06925,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "URNM": {
+    "state": "bull",
+    "rsi": 67.53,
+    "price": 38.67,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "US": {
+    "state": "bear",
+    "rsi": 33.16,
+    "price": 0.002041,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "US2000": {
+    "state": "bull",
+    "rsi": 62.03,
+    "price": 2710.01,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "US30": {
+    "state": "neutral",
+    "rsi": 55.39,
+    "price": 49718.1,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "USAR": {
+    "state": "bear",
+    "rsi": 41.16,
+    "price": 5.25,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "USARB": {
+    "state": "bear",
+    "rsi": 40.49,
+    "price": 5.24,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "USAT": {
+    "state": "neutral",
+    "rsi": 49.56,
+    "price": 0.9998,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "USDBRL": {
+    "state": "bear",
+    "rsi": 41.91,
+    "price": 5.7025,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "USDD": {
+    "state": "bull",
+    "rsi": 64.63,
+    "price": 0.9999,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "USDE": {
+    "state": "neutral",
+    "rsi": 48.64,
+    "price": 1.0007,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "USDEB": {
+    "state": "bull",
+    "rsi": 67.75,
+    "price": 5.24,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "USDEX": {
+    "state": "bull",
+    "rsi": 73.19,
+    "price": 5.253,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "USDG": {
+    "state": "neutral",
+    "rsi": 47.96,
+    "price": 1.0008,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "USDGO": {
+    "state": "bear",
+    "rsi": 41.73,
+    "price": 1.0007,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "USDJPY": {
+    "state": "bull",
+    "rsi": 61.17,
+    "price": 161.85,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "USDPT": {
+    "state": "neutral",
+    "rsi": 44.39,
+    "price": 0.997,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
+  },
+  "USDS": {
+    "state": "neutral",
+    "rsi": 50.57,
+    "price": 1.0008,
+    "updated_pkt": "21 Dec 2026, 12:22:59 PM PKT"
   }
 }
