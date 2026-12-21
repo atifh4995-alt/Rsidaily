@@ -32224,5 +32224,605 @@
     "rsi": 58.38,
     "price": 3.744e-08,
     "updated_pkt": "21 Dec 2026, 10:02:02 PM PKT"
+  },
+  "WL": {
+    "state": "neutral",
+    "rsi": 52.59,
+    "price": 0.002108,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WLD": {
+    "state": "bull",
+    "rsi": 58.25,
+    "price": 0.2367,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WLFI": {
+    "state": "bear",
+    "rsi": 23.49,
+    "price": 0.0062,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WMT": {
+    "state": "neutral",
+    "rsi": 43.46,
+    "price": 121.82,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WMTG": {
+    "state": "bear",
+    "rsi": 37.85,
+    "price": 121.89,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WMTX": {
+    "state": "bear",
+    "rsi": 34.38,
+    "price": 0.014806,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WNCG": {
+    "state": "bear",
+    "rsi": 22.2,
+    "price": 0.00153,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WNXM": {
+    "state": "bear",
+    "rsi": 37.07,
+    "price": 73.26,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WOD": {
+    "state": "neutral",
+    "rsi": 49.1,
+    "price": 0.012384,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WOJAK": {
+    "state": "neutral",
+    "rsi": 51.8,
+    "price": 3.375e-08,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WOLF": {
+    "state": "bull",
+    "rsi": 62.02,
+    "price": 5.585e-06,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WOO": {
+    "state": "bear",
+    "rsi": 29.69,
+    "price": 0.00883,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WPAY": {
+    "state": "bull",
+    "rsi": 74.38,
+    "price": 1.04934,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WRT": {
+    "state": "neutral",
+    "rsi": 48.34,
+    "price": 0.002108,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WRX": {
+    "state": "bear",
+    "rsi": 17.37,
+    "price": 0.0173,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WSB": {
+    "state": "neutral",
+    "rsi": 55.28,
+    "price": 1.456e-09,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WTC": {
+    "state": "bear",
+    "rsi": 15.88,
+    "price": 0.0103,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WUXIAPPTEC": {
+    "state": "bull",
+    "rsi": 72.22,
+    "price": 23.324,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WUXIBIO": {
+    "state": "bull",
+    "rsi": 73.28,
+    "price": 6.467,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WUXIBIOHKD": {
+    "state": "bull",
+    "rsi": 78.22,
+    "price": 49.812,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WXT": {
+    "state": "bear",
+    "rsi": 28.42,
+    "price": 0.0002002,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WXTM": {
+    "state": "neutral",
+    "rsi": 56.22,
+    "price": 0.0004297,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "WZRD": {
+    "state": "bull",
+    "rsi": 59.26,
+    "price": 9.33e-05,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XAI": {
+    "state": "bear",
+    "rsi": 37.39,
+    "price": 0.004092,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XAL": {
+    "state": "neutral",
+    "rsi": 51.15,
+    "price": 2747.96,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XAN": {
+    "state": "bear",
+    "rsi": 24.95,
+    "price": 0.00747,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XAVA": {
+    "state": "bear",
+    "rsi": 41.53,
+    "price": 0.07887,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XBI": {
+    "state": "neutral",
+    "rsi": 47.21,
+    "price": 158.29,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XCH": {
+    "state": "bear",
+    "rsi": 39.25,
+    "price": 0.831,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XCN": {
+    "state": "neutral",
+    "rsi": 43.12,
+    "price": 0.002552,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XCU": {
+    "state": "neutral",
+    "rsi": 51.76,
+    "price": 5.489,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XCV": {
+    "state": "bear",
+    "rsi": 18.08,
+    "price": 0.0001639,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XCX": {
+    "state": "bear",
+    "rsi": 36.98,
+    "price": 0.000761,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XDC": {
+    "state": "bear",
+    "rsi": 39.24,
+    "price": 0.02373,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XDP": {
+    "state": "bull",
+    "rsi": 67.2,
+    "price": 0.013256,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XEC": {
+    "state": "bear",
+    "rsi": 37.7,
+    "price": 0.004348,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XELS": {
+    "state": "bull",
+    "rsi": 88.97,
+    "price": 0.0049842,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XEM": {
+    "state": "bear",
+    "rsi": 9.06,
+    "price": 0.01596,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XGN": {
+    "state": "bear",
+    "rsi": 41.42,
+    "price": 1.0231e-05,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XIAOMI": {
+    "state": "neutral",
+    "rsi": 56.98,
+    "price": 3.1709,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XIAOMIB": {
+    "state": "neutral",
+    "rsi": 54.27,
+    "price": 3.17,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XIAOMIHKD": {
+    "state": "bull",
+    "rsi": 57.45,
+    "price": 24.831,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XIECHUANG": {
+    "state": "neutral",
+    "rsi": 45.44,
+    "price": 19.5,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XL1": {
+    "state": "neutral",
+    "rsi": 45.37,
+    "price": 0.00010631,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XLE": {
+    "state": "bull",
+    "rsi": 59.08,
+    "price": 60.69,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XLF": {
+    "state": "neutral",
+    "rsi": 55.82,
+    "price": 55.19,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XLK": {
+    "state": "bull",
+    "rsi": 70.95,
+    "price": 168.91,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XLM": {
+    "state": "bear",
+    "rsi": 34.35,
+    "price": 0.11126,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XLU": {
+    "state": "neutral",
+    "rsi": 48.15,
+    "price": 42.811,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XLV": {
+    "state": "bear",
+    "rsi": 42.74,
+    "price": 178.2,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XMR": {
+    "state": "bull",
+    "rsi": 59.15,
+    "price": 374.64,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XNA": {
+    "state": "neutral",
+    "rsi": 47.43,
+    "price": 2.825e-05,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XNDU": {
+    "state": "bull",
+    "rsi": 73.39,
+    "price": 3.581,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XNI": {
+    "state": "bear",
+    "rsi": 36.38,
+    "price": 15089.43,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XNL": {
+    "state": "bear",
+    "rsi": 8.9,
+    "price": 3.599e-05,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XNO": {
+    "state": "bear",
+    "rsi": 38.5,
+    "price": 0.219,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XNY": {
+    "state": "neutral",
+    "rsi": 43.69,
+    "price": 0.00359,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XOM": {
+    "state": "bull",
+    "rsi": 57.89,
+    "price": 156.26,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XOMG": {
+    "state": "neutral",
+    "rsi": 56.41,
+    "price": 156.12,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XP": {
+    "state": "bull",
+    "rsi": 68.39,
+    "price": 16.146,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XPB": {
+    "state": "neutral",
+    "rsi": 52.54,
+    "price": 1875.1,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XPD": {
+    "state": "neutral",
+    "rsi": 51.46,
+    "price": 922.52,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XPIN": {
+    "state": "neutral",
+    "rsi": 43.97,
+    "price": 0.0006751,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XPL": {
+    "state": "bear",
+    "rsi": 32.18,
+    "price": 0.0231,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XPLA": {
+    "state": "neutral",
+    "rsi": 48.75,
+    "price": 0.003711,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XPR": {
+    "state": "bear",
+    "rsi": 36.1,
+    "price": 0.0013203,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XPRT": {
+    "state": "neutral",
+    "rsi": 48.3,
+    "price": 0.001616,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XPT": {
+    "state": "neutral",
+    "rsi": 53.31,
+    "price": 1330.25,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XR": {
+    "state": "bear",
+    "rsi": 34.75,
+    "price": 0.001141,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XRD": {
+    "state": "bear",
+    "rsi": 40.24,
+    "price": 0.0004584,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XRP": {
+    "state": "bear",
+    "rsi": 38.59,
+    "price": 0.7508,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XRWA": {
+    "state": "bear",
+    "rsi": 36.32,
+    "price": 0.001419,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XSEED": {
+    "state": "bear",
+    "rsi": 42.46,
+    "price": 1.398e-06,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XSWAP": {
+    "state": "bull",
+    "rsi": 63.83,
+    "price": 0.003889,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XT": {
+    "state": "neutral",
+    "rsi": 43.47,
+    "price": 2.879,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XTAG": {
+    "state": "bear",
+    "rsi": 10.29,
+    "price": 0.0002907,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XTEN": {
+    "state": "bull",
+    "rsi": 62.9,
+    "price": 0.17124,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XTER": {
+    "state": "bear",
+    "rsi": 33.86,
+    "price": 0.004516,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XTTA": {
+    "state": "bear",
+    "rsi": 23.47,
+    "price": 0.003192,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XTZ": {
+    "state": "neutral",
+    "rsi": 43.74,
+    "price": 0.1828,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XU3O8": {
+    "state": "neutral",
+    "rsi": 45.51,
+    "price": 5.617,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XUNCE": {
+    "state": "bull",
+    "rsi": 84.01,
+    "price": 8.44,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XUSD": {
+    "state": "neutral",
+    "rsi": 52.02,
+    "price": 1.0009,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XVG": {
+    "state": "bear",
+    "rsi": 34.94,
+    "price": 0.001406,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XVS": {
+    "state": "neutral",
+    "rsi": 49.61,
+    "price": 2.152,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XYM": {
+    "state": "bull",
+    "rsi": 63.38,
+    "price": 0.002241,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XYO": {
+    "state": "bear",
+    "rsi": 40.91,
+    "price": 0.002088,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "XZC": {
+    "state": "bear",
+    "rsi": 14.26,
+    "price": 0.0,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "Y8U": {
+    "state": "neutral",
+    "rsi": 52.38,
+    "price": 0.00010381,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "YAGEO": {
+    "state": "neutral",
+    "rsi": 54.75,
+    "price": 10.713,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "YANGTZE": {
+    "state": "bear",
+    "rsi": 24.89,
+    "price": 4.493,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "YB": {
+    "state": "bear",
+    "rsi": 36.31,
+    "price": 0.05721,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "YBDBD": {
+    "state": "neutral",
+    "rsi": 53.79,
+    "price": 5.2e-07,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "YCT": {
+    "state": "neutral",
+    "rsi": 46.64,
+    "price": 9.89e-06,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "YFI": {
+    "state": "neutral",
+    "rsi": 47.35,
+    "price": 1402.0,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "YFII": {
+    "state": "bear",
+    "rsi": 15.51,
+    "price": 435.5,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "YGG": {
+    "state": "bear",
+    "rsi": 31.63,
+    "price": 0.01721,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "YINN": {
+    "state": "bull",
+    "rsi": 61.45,
+    "price": 18.866,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "YJTECH": {
+    "state": "neutral",
+    "rsi": 55.49,
+    "price": 117.35,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "YLD5ON": {
+    "state": "neutral",
+    "rsi": 52.2,
+    "price": 4.907,
+    "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
   }
 }
