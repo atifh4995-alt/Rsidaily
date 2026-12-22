@@ -32824,5 +32824,329 @@
     "rsi": 52.2,
     "price": 4.907,
     "updated_pkt": "22 Dec 2026, 04:31:32 AM PKT"
+  },
+  "YLD8ON": {
+    "state": "bull",
+    "rsi": 58.47,
+    "price": 4.788,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "YOFC": {
+    "state": "neutral",
+    "rsi": 46.79,
+    "price": 10.624,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "YOFCHKD": {
+    "state": "bear",
+    "rsi": 35.43,
+    "price": 82.28,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "YONGDING": {
+    "state": "neutral",
+    "rsi": 47.8,
+    "price": 3.28,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "YPF": {
+    "state": "bull",
+    "rsi": 80.94,
+    "price": 37.14,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZAMA": {
+    "state": "bear",
+    "rsi": 28.03,
+    "price": 0.03068,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZBCN": {
+    "state": "neutral",
+    "rsi": 48.31,
+    "price": 0.001403,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZBT": {
+    "state": "neutral",
+    "rsi": 51.41,
+    "price": 0.05015,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZCAT": {
+    "state": "bear",
+    "rsi": 33.61,
+    "price": 0.01183,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZCSH": {
+    "state": "bear",
+    "rsi": 33.15,
+    "price": 16.467,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZEC": {
+    "state": "bear",
+    "rsi": 33.25,
+    "price": 620.43,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZEN": {
+    "state": "bear",
+    "rsi": 38.18,
+    "price": 3.103,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZENT": {
+    "state": "bear",
+    "rsi": 15.07,
+    "price": 0.001018,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZEREBRO": {
+    "state": "neutral",
+    "rsi": 45.11,
+    "price": 0.022666,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZEST": {
+    "state": "neutral",
+    "rsi": 43.41,
+    "price": 0.09641,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZETA": {
+    "state": "bear",
+    "rsi": 34.18,
+    "price": 0.02082,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZEUM": {
+    "state": "neutral",
+    "rsi": 43.92,
+    "price": 3.817e-05,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZEUS": {
+    "state": "neutral",
+    "rsi": 50.37,
+    "price": 0.003883,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZHIPU": {
+    "state": "bull",
+    "rsi": 73.53,
+    "price": 67.91,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZHIPUB": {
+    "state": "bull",
+    "rsi": 68.54,
+    "price": 67.93,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZHIPUG": {
+    "state": "bull",
+    "rsi": 69.11,
+    "price": 67.96,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZHIPUHKD": {
+    "state": "bull",
+    "rsi": 73.61,
+    "price": 532.84,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZHONGJI": {
+    "state": "bear",
+    "rsi": 39.89,
+    "price": 64.27,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZHONGJIB": {
+    "state": "bear",
+    "rsi": 40.74,
+    "price": 64.34,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZIG": {
+    "state": "neutral",
+    "rsi": 43.39,
+    "price": 0.02564,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZIJINHKD": {
+    "state": "neutral",
+    "rsi": 45.13,
+    "price": 24.758,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZIJINMINING": {
+    "state": "neutral",
+    "rsi": 44.06,
+    "price": 3.109,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZIL": {
+    "state": "bull",
+    "rsi": 58.48,
+    "price": 0.0008576,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZK": {
+    "state": "neutral",
+    "rsi": 49.33,
+    "price": 0.005935,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZKC": {
+    "state": "bear",
+    "rsi": 42.67,
+    "price": 0.01735,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZKJ": {
+    "state": "bear",
+    "rsi": 27.36,
+    "price": 0.001826,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZKL": {
+    "state": "bear",
+    "rsi": 15.83,
+    "price": 4.48e-05,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZKP": {
+    "state": "neutral",
+    "rsi": 45.53,
+    "price": 0.02199,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZLW": {
+    "state": "neutral",
+    "rsi": 46.4,
+    "price": 6.939e-05,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZM": {
+    "state": "neutral",
+    "rsi": 43.34,
+    "price": 87.95,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZMB": {
+    "state": "neutral",
+    "rsi": 46.21,
+    "price": 87.96,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZOON": {
+    "state": "bear",
+    "rsi": 35.06,
+    "price": 0.0003557,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZORA": {
+    "state": "neutral",
+    "rsi": 48.8,
+    "price": 0.003512,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZRC": {
+    "state": "neutral",
+    "rsi": 52.37,
+    "price": 0.000803,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZRO": {
+    "state": "bear",
+    "rsi": 40.45,
+    "price": 0.65,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZRX": {
+    "state": "bear",
+    "rsi": 35.89,
+    "price": 0.0617,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZS": {
+    "state": "bull",
+    "rsi": 62.08,
+    "price": 285.69,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZSC": {
+    "state": "neutral",
+    "rsi": 52.77,
+    "price": 1.518e-05,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZTC": {
+    "state": "bull",
+    "rsi": 83.9,
+    "price": 0.0005358,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZTT": {
+    "state": "bear",
+    "rsi": 29.81,
+    "price": 3.3,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZULU": {
+    "state": "bear",
+    "rsi": 31.47,
+    "price": 0.001968,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "ZYRA": {
+    "state": "bear",
+    "rsi": 16.45,
+    "price": 0.00010371,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "\u54c8\u57fa\u7c73": {
+    "state": "neutral",
+    "rsi": 49.25,
+    "price": 0.01068,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "\u5c0f\u80a1\u4e1c": {
+    "state": "bear",
+    "rsi": 40.79,
+    "price": 2.25e-05,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "\u5e01\u5b89\u4eba\u751f": {
+    "state": "bull",
+    "rsi": 83.01,
+    "price": 0.5465,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "\u6211\u8e0f\u9a6c\u6765\u4e86": {
+    "state": "neutral",
+    "rsi": 53.9,
+    "price": 0.00603,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "\u725b\u6765": {
+    "state": "bull",
+    "rsi": 57.59,
+    "price": 0.03604,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "\u8001\u5b50": {
+    "state": "bear",
+    "rsi": 20.22,
+    "price": 7.779e-05,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
+  },
+  "\u9f99\u867e": {
+    "state": "bull",
+    "rsi": 62.99,
+    "price": 0.01028,
+    "updated_pkt": "22 Dec 2026, 09:08:11 AM PKT"
   }
 }
