@@ -5988,586 +5988,586 @@
     "updated_pkt": "24 Dec 2026, 09:46:47 PM PKT"
   },
   "IAU": {
-    "state": "bull",
-    "rsi": 65.03,
-    "price": 71.1,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 44.27,
+    "price": 68.04,
+    "updated_pkt": "25 Dec 2026, 02:40:38 AM PKT"
   },
   "IAUON": {
-    "state": "bull",
-    "rsi": 70.03,
-    "price": 72.06,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bear",
+    "rsi": 39.69,
+    "price": 68.04,
+    "updated_pkt": "25 Dec 2026, 02:40:38 AM PKT"
   },
   "IBB": {
-    "state": "bull",
-    "rsi": 77.81,
-    "price": 228.06,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 53.53,
+    "price": 221.53,
+    "updated_pkt": "25 Dec 2026, 02:40:38 AM PKT"
   },
   "IBIT": {
-    "state": "bear",
-    "rsi": 22.3,
-    "price": 25.47,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 56.72,
+    "price": 27.494,
+    "updated_pkt": "25 Dec 2026, 02:40:38 AM PKT"
   },
   "IBITB": {
-    "state": "bear",
-    "rsi": 16.06,
-    "price": 25.41,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 58.31,
+    "price": 27.49,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   },
   "IBKR": {
-    "state": "bear",
-    "rsi": 41.34,
-    "price": 75.07,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 64.77,
+    "price": 82.78,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   },
   "IBM": {
     "state": "bull",
-    "rsi": 74.91,
-    "price": 272.07,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 61.0,
+    "price": 284.36,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   },
   "IBMB": {
     "state": "bull",
-    "rsi": 75.81,
-    "price": 272.11,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 67.77,
+    "price": 284.31,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   },
   "IBMG": {
     "state": "bull",
-    "rsi": 74.99,
-    "price": 271.99,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 67.66,
+    "price": 283.89,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   },
   "ICICIBANK": {
-    "state": "bull",
-    "rsi": 63.8,
-    "price": 17.884,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bear",
+    "rsi": 37.79,
+    "price": 17.553,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   },
   "ICNT": {
     "state": "bear",
-    "rsi": 36.81,
-    "price": 0.2116,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 32.62,
+    "price": 0.3268,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   },
   "ICP": {
     "state": "bear",
-    "rsi": 27.52,
-    "price": 1.603,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 40.92,
+    "price": 1.436,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   },
   "ICX": {
     "state": "bear",
     "rsi": 8.23,
     "price": 0.00841,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   },
   "ID": {
-    "state": "bear",
-    "rsi": 25.92,
-    "price": 0.01644,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 49.05,
+    "price": 0.01788,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   },
   "IDEX": {
     "state": "bear",
     "rsi": 10.3,
     "price": 0.00199,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   },
   "IDOL": {
-    "state": "neutral",
-    "rsi": 54.06,
-    "price": 0.022569,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bear",
+    "rsi": 39.72,
+    "price": 0.023923,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   },
   "IDOS": {
     "state": "bear",
-    "rsi": 33.4,
-    "price": 0.002877,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 41.72,
+    "price": 0.00216,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   },
   "IEFA": {
     "state": "bull",
-    "rsi": 69.6,
-    "price": 95.8,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 59.65,
+    "price": 92.59,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   },
   "IEFAON": {
     "state": "bull",
-    "rsi": 59.05,
-    "price": 94.95,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 61.49,
+    "price": 93.53,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   },
   "IEIT": {
-    "state": "neutral",
-    "rsi": 52.84,
-    "price": 7.293,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bear",
+    "rsi": 30.04,
+    "price": 6.669,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   },
   "IGV": {
     "state": "bull",
-    "rsi": 58.07,
-    "price": 100.2,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 67.01,
+    "price": 104.87,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   },
   "IGVB": {
     "state": "bull",
-    "rsi": 77.44,
-    "price": 100.85,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 63.5,
+    "price": 104.1,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   },
   "IKA": {
-    "state": "bear",
-    "rsi": 42.59,
-    "price": 0.0004504,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 60.6,
+    "price": 0.0004806,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   },
   "ILV": {
-    "state": "bear",
-    "rsi": 27.01,
-    "price": 1.889,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 54.52,
+    "price": 1.992,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   },
   "ILY": {
-    "state": "neutral",
-    "rsi": 55.97,
-    "price": 0.14865,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 60.4,
+    "price": 0.176553,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   },
   "IMT": {
-    "state": "neutral",
-    "rsi": 46.5,
-    "price": 0.00026,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bear",
+    "rsi": 38.4,
+    "price": 0.0002052,
+    "updated_pkt": "25 Dec 2026, 02:40:40 AM PKT"
   },
   "IMU": {
-    "state": "bear",
-    "rsi": 37.93,
-    "price": 0.001085,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 51.33,
+    "price": 0.001125,
+    "updated_pkt": "25 Dec 2026, 02:40:40 AM PKT"
   },
   "IMX": {
-    "state": "bear",
-    "rsi": 25.75,
-    "price": 0.0763,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 51.57,
+    "price": 0.0717,
+    "updated_pkt": "25 Dec 2026, 02:40:40 AM PKT"
   },
   "IN": {
-    "state": "bear",
-    "rsi": 9.31,
-    "price": 0.01482,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 52.88,
+    "price": 0.01621,
+    "updated_pkt": "25 Dec 2026, 02:40:40 AM PKT"
   },
   "INC": {
     "state": "bear",
-    "rsi": 13.21,
-    "price": 0.12907,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 6.0,
+    "price": 0.05658,
+    "updated_pkt": "25 Dec 2026, 02:40:40 AM PKT"
   },
   "INCH": {
-    "state": "bear",
-    "rsi": 20.94,
-    "price": 0.04629,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 60.3,
+    "price": 0.05069,
+    "updated_pkt": "25 Dec 2026, 02:40:40 AM PKT"
   },
   "INDA": {
-    "state": "neutral",
-    "rsi": 53.88,
-    "price": 52.85,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bear",
+    "rsi": 22.54,
+    "price": 51.99,
+    "updated_pkt": "25 Dec 2026, 02:40:40 AM PKT"
   },
   "INFI": {
     "state": "bear",
-    "rsi": 23.91,
-    "price": 0.02902,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 26.99,
+    "price": 0.01496,
+    "updated_pkt": "25 Dec 2026, 02:40:40 AM PKT"
   },
   "INFQ": {
-    "state": "bull",
-    "rsi": 66.39,
-    "price": 9.454,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 45.02,
+    "price": 9.323,
+    "updated_pkt": "25 Dec 2026, 02:40:40 AM PKT"
   },
   "INFY": {
-    "state": "bull",
-    "rsi": 62.61,
-    "price": 12.975,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bear",
+    "rsi": 25.25,
+    "price": 11.819,
+    "updated_pkt": "25 Dec 2026, 02:40:40 AM PKT"
   },
   "INIT": {
-    "state": "neutral",
-    "rsi": 53.49,
-    "price": 0.10675,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bear",
+    "rsi": 40.76,
+    "price": 0.16477,
+    "updated_pkt": "25 Dec 2026, 02:40:40 AM PKT"
   },
   "INJ": {
-    "state": "bear",
-    "rsi": 37.28,
-    "price": 5.351,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 56.58,
+    "price": 5.116,
+    "updated_pkt": "25 Dec 2026, 02:40:40 AM PKT"
   },
   "INTCB": {
     "state": "neutral",
-    "rsi": 47.84,
-    "price": 57.65,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 48.76,
+    "price": 56.68,
+    "updated_pkt": "25 Dec 2026, 02:40:40 AM PKT"
   },
   "INTCG": {
     "state": "neutral",
-    "rsi": 46.79,
-    "price": 57.43,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 48.97,
+    "price": 56.7,
+    "updated_pkt": "25 Dec 2026, 02:40:40 AM PKT"
   },
   "INTER": {
-    "state": "bear",
-    "rsi": 7.08,
-    "price": 0.1134,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 71.19,
+    "price": 0.1861,
+    "updated_pkt": "25 Dec 2026, 02:40:40 AM PKT"
   },
   "INTU": {
-    "state": "bear",
-    "rsi": 36.5,
-    "price": 269.8,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 67.09,
+    "price": 280.34,
+    "updated_pkt": "25 Dec 2026, 02:40:40 AM PKT"
   },
   "INTW": {
     "state": "neutral",
-    "rsi": 47.09,
-    "price": 5.227,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 49.45,
+    "price": 4.884,
+    "updated_pkt": "25 Dec 2026, 02:40:40 AM PKT"
   },
   "INTWB": {
     "state": "neutral",
-    "rsi": 45.63,
-    "price": 5.21,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 47.06,
+    "price": 4.88,
+    "updated_pkt": "25 Dec 2026, 02:40:40 AM PKT"
   },
   "INTWG": {
     "state": "neutral",
-    "rsi": 43.54,
-    "price": 5.128,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 47.0,
+    "price": 4.878,
+    "updated_pkt": "25 Dec 2026, 02:40:40 AM PKT"
   },
   "INX": {
-    "state": "bear",
-    "rsi": 30.2,
-    "price": 0.002832,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 53.14,
+    "price": 0.003228,
+    "updated_pkt": "25 Dec 2026, 02:40:40 AM PKT"
   },
   "IO": {
-    "state": "bear",
-    "rsi": 14.73,
-    "price": 0.0692,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 43.62,
+    "price": 0.06939,
+    "updated_pkt": "25 Dec 2026, 02:40:40 AM PKT"
   },
   "IONQ": {
-    "state": "bull",
-    "rsi": 66.42,
-    "price": 32.56,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bear",
+    "rsi": 40.58,
+    "price": 31.03,
+    "updated_pkt": "25 Dec 2026, 02:40:41 AM PKT"
   },
   "IOST": {
-    "state": "bear",
-    "rsi": 26.26,
-    "price": 0.000479,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 58.71,
+    "price": 0.0005312,
+    "updated_pkt": "25 Dec 2026, 02:40:41 AM PKT"
   },
   "IOTA": {
     "state": "bear",
-    "rsi": 33.51,
-    "price": 0.02704,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 41.59,
+    "price": 0.02422,
+    "updated_pkt": "25 Dec 2026, 02:40:41 AM PKT"
   },
   "IOTX": {
     "state": "bear",
-    "rsi": 20.48,
-    "price": 0.001812,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 38.92,
+    "price": 0.002703,
+    "updated_pkt": "25 Dec 2026, 02:40:41 AM PKT"
   },
   "IQ": {
-    "state": "bear",
-    "rsi": 21.95,
-    "price": 0.000498,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 49.88,
+    "price": 0.000544,
+    "updated_pkt": "25 Dec 2026, 02:40:41 AM PKT"
   },
   "IR": {
     "state": "bear",
-    "rsi": 26.45,
-    "price": 0.001356,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 9.1,
+    "price": 0.000764,
+    "updated_pkt": "25 Dec 2026, 02:40:41 AM PKT"
   },
   "IREN": {
     "state": "neutral",
-    "rsi": 45.61,
-    "price": 14.218,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 53.69,
+    "price": 13.639,
+    "updated_pkt": "25 Dec 2026, 02:40:41 AM PKT"
   },
   "IRENB": {
     "state": "neutral",
-    "rsi": 43.79,
-    "price": 14.16,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 54.19,
+    "price": 13.63,
+    "updated_pkt": "25 Dec 2026, 02:40:41 AM PKT"
   },
   "IRIS": {
     "state": "bear",
     "rsi": 27.09,
     "price": 0.00521,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "updated_pkt": "25 Dec 2026, 02:40:41 AM PKT"
   },
   "IRYS": {
-    "state": "bear",
-    "rsi": 26.99,
-    "price": 0.01132,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 56.95,
+    "price": 0.01301,
+    "updated_pkt": "25 Dec 2026, 02:40:41 AM PKT"
   },
   "ISK": {
     "state": "bear",
-    "rsi": 37.83,
-    "price": 0.0001828,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 33.09,
+    "price": 0.00016,
+    "updated_pkt": "25 Dec 2026, 02:40:41 AM PKT"
   },
   "ISP": {
-    "state": "bear",
-    "rsi": 36.98,
-    "price": 1.484e-05,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 72.59,
+    "price": 1.857e-05,
+    "updated_pkt": "25 Dec 2026, 02:40:41 AM PKT"
   },
   "ISRG": {
-    "state": "neutral",
-    "rsi": 49.38,
-    "price": 422.67,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 74.8,
+    "price": 437.95,
+    "updated_pkt": "25 Dec 2026, 02:40:41 AM PKT"
   },
   "ITA": {
-    "state": "neutral",
-    "rsi": 46.27,
-    "price": 12.0,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bear",
+    "rsi": 30.33,
+    "price": 6.623,
+    "updated_pkt": "25 Dec 2026, 02:40:41 AM PKT"
   },
   "ITC": {
-    "state": "neutral",
-    "rsi": 52.28,
-    "price": 3.2632,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bear",
+    "rsi": 28.08,
+    "price": 3.1812,
+    "updated_pkt": "25 Dec 2026, 02:40:41 AM PKT"
   },
   "ITHACA": {
     "state": "bear",
-    "rsi": 18.66,
-    "price": 0.0001802,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 23.74,
+    "price": 0.0001677,
+    "updated_pkt": "25 Dec 2026, 02:40:41 AM PKT"
   },
   "ITUB": {
-    "state": "bear",
-    "rsi": 41.69,
-    "price": 7.148,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 68.14,
+    "price": 6.985,
+    "updated_pkt": "25 Dec 2026, 02:40:41 AM PKT"
   },
   "IVV": {
-    "state": "neutral",
-    "rsi": 43.93,
-    "price": 712.5,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 71.83,
+    "price": 742.38,
+    "updated_pkt": "25 Dec 2026, 02:40:42 AM PKT"
   },
   "IVVG": {
-    "state": "bear",
-    "rsi": 39.34,
-    "price": 713.27,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 69.58,
+    "price": 743.7,
+    "updated_pkt": "25 Dec 2026, 02:40:42 AM PKT"
   },
   "IWM": {
-    "state": "bull",
-    "rsi": 59.97,
-    "price": 275.79,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 55.7,
+    "price": 268.0,
+    "updated_pkt": "25 Dec 2026, 02:40:42 AM PKT"
   },
   "IWMB": {
-    "state": "bull",
-    "rsi": 57.98,
-    "price": 276.5,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 56.63,
+    "price": 268.31,
+    "updated_pkt": "25 Dec 2026, 02:40:42 AM PKT"
   },
   "IZI": {
-    "state": "bull",
-    "rsi": 59.71,
-    "price": 0.001661,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 53.28,
+    "price": 0.00163,
+    "updated_pkt": "25 Dec 2026, 02:40:42 AM PKT"
   },
   "JANET": {
-    "state": "neutral",
-    "rsi": 55.85,
-    "price": 1.972e-05,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 79.04,
+    "price": 2.096e-05,
+    "updated_pkt": "25 Dec 2026, 02:40:42 AM PKT"
   },
   "JASMY": {
-    "state": "bear",
-    "rsi": 29.14,
-    "price": 0.002626,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 50.09,
+    "price": 0.002718,
+    "updated_pkt": "25 Dec 2026, 02:40:42 AM PKT"
   },
   "JCI": {
-    "state": "neutral",
-    "rsi": 49.49,
-    "price": 140.28,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 62.84,
+    "price": 142.96,
+    "updated_pkt": "25 Dec 2026, 02:40:42 AM PKT"
   },
   "JCT": {
     "state": "bear",
-    "rsi": 25.39,
-    "price": 0.000717,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 34.03,
+    "price": 0.0007436,
+    "updated_pkt": "25 Dec 2026, 02:40:42 AM PKT"
   },
   "JD": {
-    "state": "bear",
-    "rsi": 36.94,
-    "price": 25.31,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 68.46,
+    "price": 27.33,
+    "updated_pkt": "25 Dec 2026, 02:40:42 AM PKT"
   },
   "JELLYJELLY": {
-    "state": "bull",
-    "rsi": 60.36,
-    "price": 0.04093,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bear",
+    "rsi": 30.69,
+    "price": 0.02398,
+    "updated_pkt": "25 Dec 2026, 02:40:42 AM PKT"
   },
   "JEPQ": {
-    "state": "neutral",
-    "rsi": 44.72,
-    "price": 53.52,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 69.13,
+    "price": 55.55,
+    "updated_pkt": "25 Dec 2026, 02:40:43 AM PKT"
   },
   "JFI": {
     "state": "bear",
-    "rsi": 19.68,
-    "price": 0.8034,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 13.49,
+    "price": 0.4801,
+    "updated_pkt": "25 Dec 2026, 02:40:43 AM PKT"
   },
   "JIO": {
-    "state": "neutral",
-    "rsi": 52.11,
-    "price": 14.939,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bear",
+    "rsi": 31.86,
+    "price": 14.696,
+    "updated_pkt": "25 Dec 2026, 02:40:43 AM PKT"
   },
   "JMKE": {
-    "state": "bull",
-    "rsi": 79.21,
-    "price": 20.014,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bear",
+    "rsi": 39.37,
+    "price": 18.202,
+    "updated_pkt": "25 Dec 2026, 02:40:46 AM PKT"
   },
   "JNJ": {
-    "state": "bear",
-    "rsi": 42.41,
-    "price": 268.13,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 53.16,
+    "price": 257.78,
+    "updated_pkt": "25 Dec 2026, 02:40:46 AM PKT"
   },
   "JNJG": {
-    "state": "bear",
-    "rsi": 42.3,
-    "price": 267.99,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 51.39,
+    "price": 257.59,
+    "updated_pkt": "25 Dec 2026, 02:40:46 AM PKT"
   },
   "JOBY": {
-    "state": "bear",
-    "rsi": 36.52,
-    "price": 3.76,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 45.62,
+    "price": 3.603,
+    "updated_pkt": "25 Dec 2026, 02:40:46 AM PKT"
   },
   "JOC": {
     "state": "neutral",
-    "rsi": 43.75,
-    "price": 0.010437,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 47.39,
+    "price": 0.010454,
+    "updated_pkt": "25 Dec 2026, 02:40:46 AM PKT"
   },
   "JOE": {
     "state": "bear",
-    "rsi": 18.46,
-    "price": 0.01524,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 29.91,
+    "price": 0.01789,
+    "updated_pkt": "25 Dec 2026, 02:40:46 AM PKT"
   },
   "JP225": {
     "state": "neutral",
-    "rsi": 48.89,
-    "price": 59365.0,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 54.67,
+    "price": 60399.0,
+    "updated_pkt": "25 Dec 2026, 02:40:46 AM PKT"
   },
   "JPM": {
-    "state": "bear",
-    "rsi": 36.16,
-    "price": 316.49,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 65.09,
+    "price": 311.59,
+    "updated_pkt": "25 Dec 2026, 02:40:46 AM PKT"
   },
   "JPMB": {
-    "state": "bear",
-    "rsi": 33.13,
-    "price": 316.15,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 65.83,
+    "price": 311.72,
+    "updated_pkt": "25 Dec 2026, 02:40:46 AM PKT"
   },
   "JPMG": {
-    "state": "bear",
-    "rsi": 34.26,
-    "price": 317.87,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 66.31,
+    "price": 311.99,
+    "updated_pkt": "25 Dec 2026, 02:40:46 AM PKT"
   },
   "JPMON": {
-    "state": "bear",
-    "rsi": 37.54,
-    "price": 315.83,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 59.61,
+    "price": 310.73,
+    "updated_pkt": "25 Dec 2026, 02:40:46 AM PKT"
   },
   "JPMUFG": {
     "state": "neutral",
-    "rsi": 56.37,
-    "price": 20.373,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "rsi": 53.05,
+    "price": 18.947,
+    "updated_pkt": "25 Dec 2026, 02:40:46 AM PKT"
   },
   "JPN225": {
-    "state": "neutral",
-    "rsi": 46.56,
-    "price": 371.77,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 58.28,
+    "price": 377.25,
+    "updated_pkt": "25 Dec 2026, 02:40:47 AM PKT"
   },
   "JPSONY": {
-    "state": "bear",
-    "rsi": 23.87,
-    "price": 26.258,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 68.02,
+    "price": 26.445,
+    "updated_pkt": "25 Dec 2026, 02:40:47 AM PKT"
   },
   "JST": {
-    "state": "bear",
-    "rsi": 36.74,
-    "price": 0.13841,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 79.35,
+    "price": 0.16933,
+    "updated_pkt": "25 Dec 2026, 02:40:47 AM PKT"
   },
   "JTO": {
-    "state": "bear",
-    "rsi": 19.73,
-    "price": 0.1624,
-    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+    "state": "bull",
+    "rsi": 59.38,
+    "price": 0.1635,
+    "updated_pkt": "25 Dec 2026, 02:40:47 AM PKT"
   },
   "JUC": {
     "state": "bear",
-    "rsi": 21.12,
-    "price": 9.009e-05,
-    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+    "rsi": 33.8,
+    "price": 8.67e-05,
+    "updated_pkt": "25 Dec 2026, 02:40:47 AM PKT"
   },
   "JUNZHENG": {
-    "state": "neutral",
-    "rsi": 48.13,
-    "price": 14.389,
-    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+    "state": "bear",
+    "rsi": 22.65,
+    "price": 12.146,
+    "updated_pkt": "25 Dec 2026, 02:40:47 AM PKT"
   },
   "JUP": {
-    "state": "bear",
-    "rsi": 41.67,
-    "price": 0.2112,
-    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+    "state": "neutral",
+    "rsi": 49.19,
+    "price": 0.1955,
+    "updated_pkt": "25 Dec 2026, 02:40:47 AM PKT"
   },
   "JUSUNG": {
-    "state": "neutral",
-    "rsi": 48.98,
-    "price": 119.02,
-    "updated_pkt": "07 Dec 2026, 12:10:45 AM PKT"
+    "state": "bear",
+    "rsi": 42.02,
+    "price": 106.93,
+    "updated_pkt": "25 Dec 2026, 02:40:47 AM PKT"
   },
   "JUV": {
     "state": "bear",
@@ -33256,5 +33256,23 @@
     "rsi": 25.86,
     "price": 67.6,
     "updated_pkt": "24 Dec 2026, 09:46:46 PM PKT"
+  },
+  "ILMN": {
+    "state": "bull",
+    "rsi": 66.27,
+    "price": 235.31,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
+  },
+  "ILUVATAR": {
+    "state": "bear",
+    "rsi": 25.09,
+    "price": 5.731,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
+  },
+  "ILUVATARHKD": {
+    "state": "bear",
+    "rsi": 22.51,
+    "price": 45.36,
+    "updated_pkt": "25 Dec 2026, 02:40:39 AM PKT"
   }
 }
