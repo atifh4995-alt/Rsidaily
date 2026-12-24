@@ -5388,232 +5388,232 @@
     "updated_pkt": "24 Dec 2026, 02:28:26 PM PKT"
   },
   "GS": {
-    "state": "bear",
-    "rsi": 39.27,
-    "price": 814.03,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 57.83,
+    "price": 821.92,
+    "updated_pkt": "24 Dec 2026, 09:46:40 PM PKT"
   },
   "GSB": {
-    "state": "bear",
-    "rsi": 35.97,
-    "price": 812.98,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "neutral",
+    "rsi": 56.88,
+    "price": 820.18,
+    "updated_pkt": "24 Dec 2026, 09:46:40 PM PKT"
   },
   "GSG": {
-    "state": "bear",
-    "rsi": 37.16,
-    "price": 812.87,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 57.4,
+    "price": 820.62,
+    "updated_pkt": "24 Dec 2026, 09:46:40 PM PKT"
   },
   "GSTOCKBSC": {
-    "state": "bear",
-    "rsi": 25.84,
-    "price": 0.0007241,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "neutral",
+    "rsi": 47.36,
+    "price": 0.00065,
+    "updated_pkt": "24 Dec 2026, 09:46:40 PM PKT"
   },
   "GT": {
-    "state": "bear",
-    "rsi": 28.49,
-    "price": 6.022,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "neutral",
+    "rsi": 55.04,
+    "price": 6.375,
+    "updated_pkt": "24 Dec 2026, 09:46:40 PM PKT"
   },
   "GTAI": {
-    "state": "bull",
-    "rsi": 62.86,
-    "price": 0.018052,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bear",
+    "rsi": 30.36,
+    "price": 0.010487,
+    "updated_pkt": "24 Dec 2026, 09:46:40 PM PKT"
   },
   "GTBTC": {
-    "state": "bear",
-    "rsi": 9.41,
-    "price": 43990.9,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 62.59,
+    "price": 50063.4,
+    "updated_pkt": "24 Dec 2026, 09:46:40 PM PKT"
   },
   "GTC": {
-    "state": "bear",
-    "rsi": 22.04,
-    "price": 0.09539,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 64.59,
+    "price": 0.10201,
+    "updated_pkt": "24 Dec 2026, 09:46:40 PM PKT"
   },
   "GTETH": {
-    "state": "bear",
-    "rsi": 17.74,
-    "price": 1369.6,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 62.84,
+    "price": 1585.18,
+    "updated_pkt": "24 Dec 2026, 09:46:41 PM PKT"
   },
   "GTLB": {
     "state": "bull",
-    "rsi": 71.43,
-    "price": 53.56,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 60.03,
+    "price": 52.86,
+    "updated_pkt": "24 Dec 2026, 09:46:41 PM PKT"
   },
   "GTO": {
     "state": "neutral",
     "rsi": 43.9,
     "price": 0.01233,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "updated_pkt": "24 Dec 2026, 09:46:41 PM PKT"
   },
   "GTSOL": {
-    "state": "bear",
-    "rsi": 25.18,
-    "price": 63.46,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 60.34,
+    "price": 66.17,
+    "updated_pkt": "24 Dec 2026, 09:46:41 PM PKT"
   },
   "GUA": {
     "state": "bear",
-    "rsi": 38.79,
-    "price": 0.02822,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 33.96,
+    "price": 0.02706,
+    "updated_pkt": "24 Dec 2026, 09:46:41 PM PKT"
   },
   "GUN": {
-    "state": "bear",
-    "rsi": 17.13,
-    "price": 0.001059,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "neutral",
+    "rsi": 51.71,
+    "price": 0.00108,
+    "updated_pkt": "24 Dec 2026, 09:46:41 PM PKT"
   },
   "GUSD": {
     "state": "neutral",
-    "rsi": 46.54,
-    "price": 0.9993,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 50.14,
+    "price": 0.999,
+    "updated_pkt": "24 Dec 2026, 09:46:41 PM PKT"
   },
   "GVZ": {
     "state": "bear",
-    "rsi": 39.9,
-    "price": 29.44,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 25.43,
+    "price": 27.79,
+    "updated_pkt": "24 Dec 2026, 09:46:41 PM PKT"
   },
   "GWEI": {
-    "state": "bear",
-    "rsi": 32.17,
-    "price": 0.00885,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 85.42,
+    "price": 0.01358,
+    "updated_pkt": "24 Dec 2026, 09:46:41 PM PKT"
   },
   "GXE": {
-    "state": "neutral",
-    "rsi": 51.63,
-    "price": 5.108e-05,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bear",
+    "rsi": 26.25,
+    "price": 4.4e-05,
+    "updated_pkt": "24 Dec 2026, 09:46:41 PM PKT"
   },
   "GXS": {
     "state": "bear",
     "rsi": 10.96,
     "price": 0.0,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "updated_pkt": "24 Dec 2026, 09:46:41 PM PKT"
   },
   "H100": {
-    "state": "bear",
-    "rsi": 40.96,
-    "price": 2.871,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "neutral",
+    "rsi": 56.38,
+    "price": 2.873,
+    "updated_pkt": "24 Dec 2026, 09:46:41 PM PKT"
   },
   "HAEDAL": {
-    "state": "bear",
-    "rsi": 27.28,
-    "price": 0.01265,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "neutral",
+    "rsi": 50.01,
+    "price": 0.01473,
+    "updated_pkt": "24 Dec 2026, 09:46:41 PM PKT"
   },
   "HAHA": {
-    "state": "bear",
-    "rsi": 38.09,
-    "price": 8.9e-07,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 59.33,
+    "price": 1.0845e-06,
+    "updated_pkt": "24 Dec 2026, 09:46:41 PM PKT"
   },
   "HAI": {
-    "state": "bear",
-    "rsi": 40.55,
-    "price": 0.001281,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "neutral",
+    "rsi": 51.54,
+    "price": 0.00136,
+    "updated_pkt": "24 Dec 2026, 09:46:41 PM PKT"
   },
   "HAMSTER": {
     "state": "bear",
-    "rsi": 28.34,
-    "price": 1.718e-05,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 40.96,
+    "price": 1.95e-05,
+    "updated_pkt": "24 Dec 2026, 09:46:41 PM PKT"
   },
   "HANA": {
     "state": "bear",
-    "rsi": 36.6,
-    "price": 0.01092,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 36.61,
+    "price": 0.01326,
+    "updated_pkt": "24 Dec 2026, 09:46:41 PM PKT"
   },
   "HANMI": {
-    "state": "neutral",
-    "rsi": 54.42,
-    "price": 128.21,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bear",
+    "rsi": 38.57,
+    "price": 123.67,
+    "updated_pkt": "24 Dec 2026, 09:46:41 PM PKT"
   },
   "HARD": {
     "state": "bear",
     "rsi": 8.66,
     "price": 0.0095,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "updated_pkt": "24 Dec 2026, 09:46:41 PM PKT"
   },
   "HBAR": {
-    "state": "neutral",
-    "rsi": 47.94,
-    "price": 0.05081,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 57.1,
+    "price": 0.04833,
+    "updated_pkt": "24 Dec 2026, 09:46:42 PM PKT"
   },
   "HC": {
     "state": "bear",
     "rsi": 4.98,
     "price": 0.0,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "updated_pkt": "24 Dec 2026, 09:46:42 PM PKT"
   },
   "HD": {
     "state": "neutral",
-    "rsi": 51.89,
-    "price": 357.23,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 43.95,
+    "price": 333.0,
+    "updated_pkt": "24 Dec 2026, 09:46:42 PM PKT"
   },
   "HDFCBANK": {
-    "state": "bull",
-    "rsi": 60.7,
-    "price": 9.317,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bear",
+    "rsi": 25.48,
+    "price": 9.222,
+    "updated_pkt": "24 Dec 2026, 09:46:42 PM PKT"
   },
   "HDG": {
     "state": "neutral",
-    "rsi": 53.68,
-    "price": 356.62,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 43.63,
+    "price": 333.32,
+    "updated_pkt": "24 Dec 2026, 09:46:42 PM PKT"
   },
   "HDX": {
     "state": "neutral",
-    "rsi": 49.59,
-    "price": 354.62,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 43.28,
+    "price": 332.38,
+    "updated_pkt": "24 Dec 2026, 09:46:42 PM PKT"
   },
   "HEART": {
     "state": "bear",
-    "rsi": 13.2,
-    "price": 0.0001293,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 42.79,
+    "price": 0.0001243,
+    "updated_pkt": "24 Dec 2026, 09:46:42 PM PKT"
   },
   "HEI": {
     "state": "bear",
-    "rsi": 11.81,
-    "price": 0.05136,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 8.56,
+    "price": 0.0092,
+    "updated_pkt": "24 Dec 2026, 09:46:42 PM PKT"
   },
   "HELLO": {
-    "state": "bear",
-    "rsi": 25.82,
-    "price": 0.000575,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 60.23,
+    "price": 0.0006791,
+    "updated_pkt": "24 Dec 2026, 09:46:42 PM PKT"
   },
   "HEMI": {
-    "state": "bear",
-    "rsi": 13.16,
-    "price": 0.002203,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "neutral",
+    "rsi": 45.8,
+    "price": 0.002147,
+    "updated_pkt": "24 Dec 2026, 09:46:42 PM PKT"
   },
   "HENGRUI": {
-    "state": "neutral",
-    "rsi": 56.93,
-    "price": 7.27,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bear",
+    "rsi": 10.95,
+    "price": 6.585,
+    "updated_pkt": "24 Dec 2026, 09:46:42 PM PKT"
   },
   "HERO": {
     "state": "bear",
@@ -5625,193 +5625,193 @@
     "state": "bear",
     "rsi": 39.11,
     "price": 0.00711,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "updated_pkt": "24 Dec 2026, 09:46:42 PM PKT"
   },
   "HGET": {
     "state": "bear",
-    "rsi": 26.78,
-    "price": 0.00952,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 36.38,
+    "price": 0.008826,
+    "updated_pkt": "24 Dec 2026, 09:46:42 PM PKT"
   },
   "HGPT": {
-    "state": "bear",
-    "rsi": 35.05,
-    "price": 0.001047,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "neutral",
+    "rsi": 51.18,
+    "price": 0.0009395,
+    "updated_pkt": "24 Dec 2026, 09:46:42 PM PKT"
   },
   "HHGRACE": {
-    "state": "neutral",
-    "rsi": 48.38,
-    "price": 9.736,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bear",
+    "rsi": 32.62,
+    "price": 8.673,
+    "updated_pkt": "24 Dec 2026, 09:46:42 PM PKT"
   },
   "HIBS": {
-    "state": "neutral",
-    "rsi": 53.41,
-    "price": 3.438e-06,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 70.85,
+    "price": 4.312e-06,
+    "updated_pkt": "24 Dec 2026, 09:46:43 PM PKT"
   },
   "HIFI": {
     "state": "neutral",
     "rsi": 43.55,
     "price": 0.127,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "updated_pkt": "24 Dec 2026, 09:46:43 PM PKT"
   },
   "HIGH": {
     "state": "bear",
     "rsi": 12.25,
     "price": 0.034,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "updated_pkt": "24 Dec 2026, 09:46:43 PM PKT"
   },
   "HIMS": {
-    "state": "bear",
-    "rsi": 34.41,
-    "price": 14.74,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "neutral",
+    "rsi": 48.34,
+    "price": 13.327,
+    "updated_pkt": "24 Dec 2026, 09:46:43 PM PKT"
   },
   "HIMSB": {
-    "state": "bear",
-    "rsi": 33.79,
-    "price": 14.77,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "neutral",
+    "rsi": 47.79,
+    "price": 13.3,
+    "updated_pkt": "24 Dec 2026, 09:46:43 PM PKT"
   },
   "HINDUNILVR": {
-    "state": "bull",
-    "rsi": 70.08,
-    "price": 23.765,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bear",
+    "rsi": 29.77,
+    "price": 22.841,
+    "updated_pkt": "24 Dec 2026, 09:46:43 PM PKT"
   },
   "HINT": {
-    "state": "bear",
-    "rsi": 35.57,
-    "price": 0.0009806,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 63.12,
+    "price": 0.0009967,
+    "updated_pkt": "24 Dec 2026, 09:46:43 PM PKT"
   },
   "HIPPO": {
-    "state": "bear",
-    "rsi": 16.18,
-    "price": 5.138e-05,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "neutral",
+    "rsi": 44.72,
+    "price": 4.924e-05,
+    "updated_pkt": "24 Dec 2026, 09:46:43 PM PKT"
   },
   "HIVE": {
-    "state": "bear",
-    "rsi": 10.94,
-    "price": 0.02547,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "neutral",
+    "rsi": 49.72,
+    "price": 0.02886,
+    "updated_pkt": "24 Dec 2026, 09:46:43 PM PKT"
   },
   "HK50": {
-    "state": "bear",
-    "rsi": 41.68,
-    "price": 2866.0,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 63.28,
+    "price": 2894.47,
+    "updated_pkt": "24 Dec 2026, 09:46:43 PM PKT"
   },
   "HLN": {
     "state": "bear",
-    "rsi": 36.76,
-    "price": 0.01022,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 35.54,
+    "price": 0.00948,
+    "updated_pkt": "24 Dec 2026, 09:46:43 PM PKT"
   },
   "HLT": {
     "state": "neutral",
-    "rsi": 54.21,
-    "price": 370.16,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 53.91,
+    "price": 357.81,
+    "updated_pkt": "24 Dec 2026, 09:46:43 PM PKT"
   },
   "HMSTR": {
-    "state": "bear",
-    "rsi": 19.19,
-    "price": 8.81e-05,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 60.7,
+    "price": 0.000101,
+    "updated_pkt": "24 Dec 2026, 09:46:43 PM PKT"
   },
   "HNB": {
     "state": "neutral",
-    "rsi": 43.23,
-    "price": 8.764e-06,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 45.71,
+    "price": 9.681e-06,
+    "updated_pkt": "24 Dec 2026, 09:46:43 PM PKT"
   },
   "HNT": {
     "state": "neutral",
     "rsi": 46.53,
     "price": 4.67,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "updated_pkt": "24 Dec 2026, 09:46:43 PM PKT"
   },
   "HOD": {
-    "state": "bear",
-    "rsi": 27.58,
-    "price": 1.959e-05,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "neutral",
+    "rsi": 44.32,
+    "price": 1.789e-05,
+    "updated_pkt": "24 Dec 2026, 09:46:43 PM PKT"
   },
   "HOLD": {
     "state": "bear",
-    "rsi": 3.4,
-    "price": 0.08682,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 30.22,
+    "price": 0.07864,
+    "updated_pkt": "24 Dec 2026, 09:46:43 PM PKT"
   },
   "HOLDSTATION": {
     "state": "bear",
-    "rsi": 4.59,
-    "price": 0.08731,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 38.78,
+    "price": 0.07811,
+    "updated_pkt": "24 Dec 2026, 09:46:43 PM PKT"
   },
   "HOLO": {
-    "state": "bear",
-    "rsi": 13.02,
-    "price": 0.02919,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "neutral",
+    "rsi": 55.1,
+    "price": 0.03375,
+    "updated_pkt": "24 Dec 2026, 09:46:43 PM PKT"
   },
   "HOME": {
-    "state": "bear",
-    "rsi": 17.83,
-    "price": 0.003156,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 94.16,
+    "price": 0.008608,
+    "updated_pkt": "24 Dec 2026, 09:46:44 PM PKT"
   },
   "HONEY": {
     "state": "bear",
-    "rsi": 4.66,
-    "price": 0.000121,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 30.53,
+    "price": 0.0001146,
+    "updated_pkt": "24 Dec 2026, 09:46:44 PM PKT"
   },
   "HONHAI": {
-    "state": "neutral",
-    "rsi": 51.22,
-    "price": 6.751,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 62.88,
+    "price": 6.784,
+    "updated_pkt": "24 Dec 2026, 09:46:44 PM PKT"
   },
   "HONX": {
     "state": "bull",
-    "rsi": 74.01,
-    "price": 238.16,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 57.84,
+    "price": 232.03,
+    "updated_pkt": "24 Dec 2026, 09:46:44 PM PKT"
   },
   "HOODB": {
-    "state": "bear",
-    "rsi": 39.41,
-    "price": 67.61,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 67.03,
+    "price": 76.39,
+    "updated_pkt": "24 Dec 2026, 09:46:44 PM PKT"
   },
   "HOODG": {
-    "state": "bear",
-    "rsi": 39.81,
-    "price": 67.47,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 67.56,
+    "price": 76.4,
+    "updated_pkt": "24 Dec 2026, 09:46:44 PM PKT"
   },
   "HOODON": {
-    "state": "bear",
-    "rsi": 39.48,
-    "price": 67.43,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 66.09,
+    "price": 76.3,
+    "updated_pkt": "24 Dec 2026, 09:46:44 PM PKT"
   },
   "HOODX": {
-    "state": "bear",
-    "rsi": 38.69,
-    "price": 67.47,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 65.79,
+    "price": 76.25,
+    "updated_pkt": "24 Dec 2026, 09:46:45 PM PKT"
   },
   "HOOK": {
     "state": "bear",
     "rsi": 16.29,
     "price": 0.0078,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "updated_pkt": "24 Dec 2026, 09:46:45 PM PKT"
   },
   "HOPPY": {
     "state": "bear",
@@ -5820,172 +5820,172 @@
     "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
   },
   "HORD": {
-    "state": "bear",
-    "rsi": 22.84,
-    "price": 0.0002356,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "neutral",
+    "rsi": 45.33,
+    "price": 0.0002344,
+    "updated_pkt": "24 Dec 2026, 09:46:45 PM PKT"
   },
   "HOT": {
-    "state": "bear",
-    "rsi": 26.78,
-    "price": 0.0002715,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "neutral",
+    "rsi": 52.61,
+    "price": 0.0002897,
+    "updated_pkt": "24 Dec 2026, 09:46:45 PM PKT"
   },
   "HP": {
-    "state": "bear",
-    "rsi": 18.16,
-    "price": 0.004681,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 61.95,
+    "price": 0.005259,
+    "updated_pkt": "24 Dec 2026, 09:46:45 PM PKT"
   },
   "HPE": {
-    "state": "neutral",
-    "rsi": 51.93,
-    "price": 45.41,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 76.69,
+    "price": 50.98,
+    "updated_pkt": "24 Dec 2026, 09:46:45 PM PKT"
   },
   "HPEB": {
-    "state": "neutral",
-    "rsi": 52.05,
-    "price": 45.25,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 80.24,
+    "price": 50.94,
+    "updated_pkt": "24 Dec 2026, 09:46:45 PM PKT"
   },
   "HPOS10I": {
-    "state": "bear",
-    "rsi": 27.57,
-    "price": 0.008024,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "neutral",
+    "rsi": 49.51,
+    "price": 0.007906,
+    "updated_pkt": "24 Dec 2026, 09:46:45 PM PKT"
   },
   "HPP": {
     "state": "bear",
-    "rsi": 8.88,
-    "price": 0.002951,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 37.03,
+    "price": 0.003096,
+    "updated_pkt": "24 Dec 2026, 09:46:45 PM PKT"
   },
   "HPQ": {
-    "state": "neutral",
-    "rsi": 56.18,
-    "price": 31.627,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 80.64,
+    "price": 33.061,
+    "updated_pkt": "24 Dec 2026, 09:46:45 PM PKT"
   },
   "HPSP": {
-    "state": "neutral",
-    "rsi": 50.47,
-    "price": 30.74,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 58.38,
+    "price": 31.98,
+    "updated_pkt": "24 Dec 2026, 09:46:45 PM PKT"
   },
   "HSBC": {
-    "state": "bull",
-    "rsi": 68.09,
-    "price": 86.01,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "neutral",
+    "rsi": 56.78,
+    "price": 79.12,
+    "updated_pkt": "24 Dec 2026, 09:46:45 PM PKT"
   },
   "HSBCG": {
     "state": "bull",
-    "rsi": 62.96,
-    "price": 85.18,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 59.62,
+    "price": 79.27,
+    "updated_pkt": "24 Dec 2026, 09:46:45 PM PKT"
   },
   "HSCHKD": {
-    "state": "bear",
-    "rsi": 32.49,
-    "price": 950.52,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 79.74,
+    "price": 989.87,
+    "updated_pkt": "24 Dec 2026, 09:46:46 PM PKT"
   },
   "HSI": {
-    "state": "bear",
-    "rsi": 33.24,
-    "price": 22244.0,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 77.57,
+    "price": 22683.0,
+    "updated_pkt": "24 Dec 2026, 09:46:46 PM PKT"
   },
   "HSK": {
     "state": "bear",
-    "rsi": 18.09,
-    "price": 0.06899,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 22.32,
+    "price": 0.06043,
+    "updated_pkt": "24 Dec 2026, 09:46:46 PM PKT"
   },
   "HT": {
     "state": "bear",
-    "rsi": 22.13,
-    "price": 0.08684,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 33.82,
+    "price": 0.07839,
+    "updated_pkt": "24 Dec 2026, 09:46:46 PM PKT"
   },
   "HTGD": {
-    "state": "neutral",
-    "rsi": 51.03,
-    "price": 6.01,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bear",
+    "rsi": 23.98,
+    "price": 5.21,
+    "updated_pkt": "24 Dec 2026, 09:46:46 PM PKT"
   },
   "HTM": {
-    "state": "neutral",
-    "rsi": 53.91,
-    "price": 0.04554,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 68.03,
+    "price": 0.06794,
+    "updated_pkt": "24 Dec 2026, 09:46:46 PM PKT"
   },
   "HTR": {
     "state": "bear",
-    "rsi": 24.42,
-    "price": 0.002079,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 29.07,
+    "price": 0.001908,
+    "updated_pkt": "24 Dec 2026, 09:46:46 PM PKT"
   },
   "HTX": {
-    "state": "bear",
-    "rsi": 5.47,
-    "price": 1.254e-06,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "neutral",
+    "rsi": 55.03,
+    "price": 1.315e-06,
+    "updated_pkt": "24 Dec 2026, 09:46:46 PM PKT"
   },
   "HUAGONGTECH": {
-    "state": "bull",
-    "rsi": 58.93,
-    "price": 10.955,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bear",
+    "rsi": 18.37,
+    "price": 9.11,
+    "updated_pkt": "24 Dec 2026, 09:46:46 PM PKT"
   },
   "HUMA": {
-    "state": "bear",
-    "rsi": 23.64,
-    "price": 0.005041,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "state": "bull",
+    "rsi": 61.12,
+    "price": 0.005389,
+    "updated_pkt": "24 Dec 2026, 09:46:47 PM PKT"
   },
   "HUT": {
     "state": "neutral",
-    "rsi": 48.48,
-    "price": 56.92,
-    "updated_pkt": "06 Dec 2026, 07:45:40 AM PKT"
+    "rsi": 50.35,
+    "price": 59.2,
+    "updated_pkt": "24 Dec 2026, 09:46:47 PM PKT"
   },
   "HVLO": {
-    "state": "bear",
-    "rsi": 12.99,
-    "price": 3.634e-05,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 56.04,
+    "price": 3.548e-05,
+    "updated_pkt": "24 Dec 2026, 09:46:47 PM PKT"
   },
   "HYGON": {
-    "state": "bull",
-    "rsi": 59.72,
-    "price": 29.68,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bear",
+    "rsi": 30.54,
+    "price": 27.0,
+    "updated_pkt": "24 Dec 2026, 09:46:47 PM PKT"
   },
   "HYPE": {
-    "state": "neutral",
-    "rsi": 45.21,
-    "price": 62.366,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 69.36,
+    "price": 69.596,
+    "updated_pkt": "24 Dec 2026, 09:46:47 PM PKT"
   },
   "HYPER": {
-    "state": "bear",
-    "rsi": 17.96,
-    "price": 0.02945,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "neutral",
+    "rsi": 50.61,
+    "price": 0.03177,
+    "updated_pkt": "24 Dec 2026, 09:46:47 PM PKT"
   },
   "HYUNDAI": {
-    "state": "neutral",
-    "rsi": 51.02,
-    "price": 204.76,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bull",
+    "rsi": 84.47,
+    "price": 246.19,
+    "updated_pkt": "24 Dec 2026, 09:46:47 PM PKT"
   },
   "IAG": {
-    "state": "neutral",
-    "rsi": 48.0,
-    "price": 0.04835,
-    "updated_pkt": "06 Dec 2026, 03:58:26 PM PKT"
+    "state": "bear",
+    "rsi": 27.57,
+    "price": 0.02456,
+    "updated_pkt": "24 Dec 2026, 09:46:47 PM PKT"
   },
   "IAU": {
     "state": "bull",
@@ -33244,5 +33244,17 @@
     "rsi": 21.75,
     "price": 29.51,
     "updated_pkt": "24 Dec 2026, 02:28:23 PM PKT"
+  },
+  "HON": {
+    "state": "bull",
+    "rsi": 62.05,
+    "price": 233.98,
+    "updated_pkt": "24 Dec 2026, 09:46:44 PM PKT"
+  },
+  "HUAHONGHKD": {
+    "state": "bear",
+    "rsi": 25.86,
+    "price": 67.6,
+    "updated_pkt": "24 Dec 2026, 09:46:46 PM PKT"
   }
 }
