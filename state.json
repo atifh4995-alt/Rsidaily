@@ -9606,172 +9606,172 @@
     "updated_pkt": "26 Dec 2026, 06:16:10 AM PKT"
   },
   "PEPECOIN": {
-    "state": "neutral",
-    "rsi": 44.86,
-    "price": 0.06083,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bull",
+    "rsi": 60.88,
+    "price": 0.104,
+    "updated_pkt": "26 Dec 2026, 12:23:45 PM PKT"
   },
   "PEPON": {
-    "state": "bear",
-    "rsi": 31.27,
-    "price": 136.98,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bull",
+    "rsi": 58.65,
+    "price": 141.53,
+    "updated_pkt": "26 Dec 2026, 12:23:45 PM PKT"
   },
   "PEPX": {
-    "state": "bear",
-    "rsi": 23.0,
-    "price": 136.48,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bull",
+    "rsi": 66.39,
+    "price": 140.9,
+    "updated_pkt": "26 Dec 2026, 12:23:45 PM PKT"
   },
   "PERIC": {
-    "state": "neutral",
-    "rsi": 45.44,
-    "price": 21.4,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bear",
+    "rsi": 12.92,
+    "price": 17.2,
+    "updated_pkt": "26 Dec 2026, 12:23:46 PM PKT"
   },
   "PERL": {
     "state": "bear",
     "rsi": 25.61,
     "price": 0.0046,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "updated_pkt": "26 Dec 2026, 12:23:46 PM PKT"
   },
   "PERP": {
     "state": "bear",
     "rsi": 24.12,
     "price": 0.125,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "updated_pkt": "26 Dec 2026, 12:23:46 PM PKT"
   },
   "PFE": {
-    "state": "neutral",
-    "rsi": 52.35,
-    "price": 28.827,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bull",
+    "rsi": 59.99,
+    "price": 26.996,
+    "updated_pkt": "26 Dec 2026, 12:23:46 PM PKT"
   },
   "PG": {
     "state": "bull",
-    "rsi": 73.48,
-    "price": 177.07,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 68.46,
+    "price": 176.44,
+    "updated_pkt": "26 Dec 2026, 12:23:46 PM PKT"
   },
   "PGG": {
-    "state": "neutral",
-    "rsi": 56.77,
-    "price": 174.5,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bull",
+    "rsi": 68.45,
+    "price": 176.41,
+    "updated_pkt": "26 Dec 2026, 12:23:46 PM PKT"
   },
   "PGON": {
     "state": "bull",
-    "rsi": 63.9,
-    "price": 177.32,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 63.57,
+    "price": 176.63,
+    "updated_pkt": "26 Dec 2026, 12:23:46 PM PKT"
   },
   "PGX": {
-    "state": "neutral",
-    "rsi": 56.27,
-    "price": 174.69,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bull",
+    "rsi": 60.44,
+    "price": 176.47,
+    "updated_pkt": "26 Dec 2026, 12:23:46 PM PKT"
   },
   "PHA": {
-    "state": "neutral",
-    "rsi": 45.87,
-    "price": 0.02606,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bull",
+    "rsi": 57.15,
+    "price": 0.02678,
+    "updated_pkt": "26 Dec 2026, 12:23:46 PM PKT"
   },
   "PHAROS": {
     "state": "neutral",
-    "rsi": 54.01,
-    "price": 0.6152,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 43.24,
+    "price": 0.5876,
+    "updated_pkt": "26 Dec 2026, 12:23:46 PM PKT"
   },
   "PHB": {
     "state": "bear",
     "rsi": 15.85,
     "price": 0.015,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "updated_pkt": "26 Dec 2026, 12:23:46 PM PKT"
   },
   "PI": {
-    "state": "bear",
-    "rsi": 40.39,
-    "price": 0.04823,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bull",
+    "rsi": 64.97,
+    "price": 0.056,
+    "updated_pkt": "26 Dec 2026, 12:23:46 PM PKT"
   },
   "PIEVERSE": {
-    "state": "bull",
-    "rsi": 71.92,
-    "price": 4.2055,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "neutral",
+    "rsi": 52.26,
+    "price": 4.0853,
+    "updated_pkt": "26 Dec 2026, 12:23:46 PM PKT"
   },
   "PIGGY": {
     "state": "bear",
-    "rsi": 19.29,
-    "price": 0.007972,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 32.71,
+    "price": 0.002627,
+    "updated_pkt": "26 Dec 2026, 12:23:46 PM PKT"
   },
   "PIN": {
-    "state": "neutral",
-    "rsi": 55.57,
-    "price": 0.03166,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bull",
+    "rsi": 60.04,
+    "price": 0.03136,
+    "updated_pkt": "26 Dec 2026, 12:23:46 PM PKT"
   },
   "PINE": {
-    "state": "neutral",
-    "rsi": 47.52,
-    "price": 0.001018,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bull",
+    "rsi": 87.1,
+    "price": 0.001165,
+    "updated_pkt": "26 Dec 2026, 12:23:46 PM PKT"
   },
   "PINGO": {
-    "state": "bear",
-    "rsi": 3.45,
-    "price": 0.003181,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bull",
+    "rsi": 73.34,
+    "price": 0.025799,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "PIPE": {
-    "state": "bear",
-    "rsi": 26.53,
-    "price": 0.007201,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "neutral",
+    "rsi": 53.13,
+    "price": 0.009983,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "PIPEDOG": {
-    "state": "bear",
-    "rsi": 12.56,
-    "price": 6.565e-05,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "neutral",
+    "rsi": 44.52,
+    "price": 6.032e-05,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "PIPPIN": {
-    "state": "bear",
-    "rsi": 30.39,
-    "price": 0.01025,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "neutral",
+    "rsi": 48.97,
+    "price": 0.0098,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "PIT": {
-    "state": "bear",
-    "rsi": 20.71,
-    "price": 8.72e-11,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "neutral",
+    "rsi": 49.83,
+    "price": 9.26e-11,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "PIVX": {
     "state": "bear",
     "rsi": 8.04,
     "price": 0.0097,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "PIXEL": {
-    "state": "bear",
-    "rsi": 31.65,
-    "price": 0.00238,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bull",
+    "rsi": 61.56,
+    "price": 0.002471,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "PL": {
-    "state": "bear",
-    "rsi": 38.76,
-    "price": 10.892,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "neutral",
+    "rsi": 48.76,
+    "price": 12.545,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "PLA": {
     "state": "bull",
     "rsi": 91.67,
     "price": 0.2347,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "PLAI": {
     "state": "neutral",
@@ -9786,208 +9786,208 @@
     "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
   },
   "PLAY": {
-    "state": "bear",
-    "rsi": 39.54,
-    "price": 0.00585,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bull",
+    "rsi": 89.39,
+    "price": 0.008016,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "PLIAN": {
     "state": "bear",
-    "rsi": 37.67,
-    "price": 0.00013328,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 41.23,
+    "price": 0.000133,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "PLTRB": {
     "state": "bull",
-    "rsi": 73.25,
-    "price": 185.21,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 77.04,
+    "price": 206.75,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "PLTRG": {
     "state": "bull",
-    "rsi": 72.87,
-    "price": 185.14,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 79.39,
+    "price": 207.23,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "PLTRON": {
     "state": "bull",
-    "rsi": 74.12,
-    "price": 184.99,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 77.72,
+    "price": 206.68,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "PLUME": {
-    "state": "bear",
-    "rsi": 29.54,
-    "price": 0.00859,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bull",
+    "rsi": 59.59,
+    "price": 0.008836,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "PMX": {
     "state": "neutral",
-    "rsi": 53.0,
-    "price": 187.55,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 47.87,
+    "price": 181.31,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "PNG": {
-    "state": "neutral",
-    "rsi": 53.04,
-    "price": 0.01937,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bear",
+    "rsi": 38.73,
+    "price": 0.01777,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "PNT": {
     "state": "bear",
     "rsi": 28.17,
     "price": 0.035,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "PNUT": {
     "state": "bear",
-    "rsi": 40.99,
-    "price": 0.02397,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 8.42,
+    "price": 0.0082,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "POET": {
     "state": "bear",
-    "rsi": 38.43,
-    "price": 3.846,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 40.0,
+    "price": 3.836,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "POKT": {
-    "state": "bear",
-    "rsi": 29.31,
-    "price": 0.004118,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "neutral",
+    "rsi": 51.86,
+    "price": 0.00432,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "POL": {
     "state": "bear",
-    "rsi": 26.83,
-    "price": 0.06149,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 34.18,
+    "price": 0.05645,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "POLS": {
     "state": "bear",
     "rsi": 29.78,
     "price": 0.3079,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "POLY": {
     "state": "bull",
     "rsi": 63.28,
     "price": 0.2696,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "POLYMARKET": {
-    "state": "neutral",
-    "rsi": 45.12,
-    "price": 23.762,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bull",
+    "rsi": 93.33,
+    "price": 25.019,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "POLYX": {
-    "state": "bear",
-    "rsi": 36.14,
-    "price": 0.02147,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bull",
+    "rsi": 59.9,
+    "price": 0.02272,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "POND": {
     "state": "bear",
     "rsi": 28.13,
     "price": 0.00081,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "PONKE": {
-    "state": "bear",
-    "rsi": 33.82,
-    "price": 0.01084,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "neutral",
+    "rsi": 46.46,
+    "price": 0.01113,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "PONS": {
     "state": "neutral",
-    "rsi": 53.62,
-    "price": 0.1084,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 44.57,
+    "price": 0.1326,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "POOL": {
-    "state": "bear",
-    "rsi": 22.59,
-    "price": 0.2378,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "neutral",
+    "rsi": 44.34,
+    "price": 0.211,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "POPCAT": {
-    "state": "neutral",
-    "rsi": 49.56,
-    "price": 0.02535,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bear",
+    "rsi": 42.13,
+    "price": 0.02313,
+    "updated_pkt": "26 Dec 2026, 12:23:47 PM PKT"
   },
   "POPMART": {
-    "state": "neutral",
-    "rsi": 44.8,
-    "price": 17.022,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bull",
+    "rsi": 59.25,
+    "price": 17.92,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "POR": {
-    "state": "bear",
-    "rsi": 27.39,
-    "price": 0.05359,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "neutral",
+    "rsi": 48.87,
+    "price": 0.05189,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "PORT": {
-    "state": "bull",
-    "rsi": 60.52,
-    "price": 0.0010315,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bear",
+    "rsi": 27.63,
+    "price": 0.0009087,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "PORT3": {
     "state": "neutral",
-    "rsi": 47.84,
-    "price": 0.0003128,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 55.08,
+    "price": 0.0003558,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "PORTAL": {
-    "state": "bull",
-    "rsi": 59.77,
-    "price": 0.01641,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "neutral",
+    "rsi": 50.4,
+    "price": 0.01518,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "PORTO": {
-    "state": "bear",
-    "rsi": 21.02,
-    "price": 0.231,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "neutral",
+    "rsi": 48.02,
+    "price": 0.3,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "POWER": {
-    "state": "bull",
-    "rsi": 58.25,
-    "price": 0.1103,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "neutral",
+    "rsi": 52.41,
+    "price": 0.13268,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "POWR": {
-    "state": "neutral",
-    "rsi": 45.53,
-    "price": 0.03701,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bull",
+    "rsi": 63.4,
+    "price": 0.04368,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "PRAI": {
-    "state": "neutral",
-    "rsi": 44.81,
-    "price": 0.0005635,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bear",
+    "rsi": 21.94,
+    "price": 0.0003416,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "PRCL": {
     "state": "bear",
-    "rsi": 30.36,
-    "price": 0.004058,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 26.22,
+    "price": 0.003711,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "PREDICT": {
     "state": "bear",
-    "rsi": 20.11,
-    "price": 0.9586,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 28.44,
+    "price": 0.6844,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "PREOPAI": {
-    "state": "neutral",
-    "rsi": 49.75,
-    "price": 715.3,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bull",
+    "rsi": 81.31,
+    "price": 896.76,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "PRESPCX": {
     "state": "neutral",
@@ -9997,159 +9997,159 @@
   },
   "PRIME": {
     "state": "bear",
-    "rsi": 23.37,
-    "price": 0.08451,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 25.69,
+    "price": 0.07637,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "PRL": {
-    "state": "bear",
-    "rsi": 40.04,
-    "price": 0.05658,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "neutral",
+    "rsi": 45.25,
+    "price": 0.05331,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "PRO": {
     "state": "bear",
-    "rsi": 37.19,
-    "price": 0.1907,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 41.4,
+    "price": 0.1921,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "PROM": {
-    "state": "bull",
-    "rsi": 61.15,
-    "price": 4.884,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "neutral",
+    "rsi": 44.62,
+    "price": 3.962,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "PROMPT": {
-    "state": "bear",
-    "rsi": 29.11,
-    "price": 0.00703,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "neutral",
+    "rsi": 52.28,
+    "price": 0.00834,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "PROPC": {
-    "state": "bear",
-    "rsi": 32.22,
-    "price": 0.05154,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "neutral",
+    "rsi": 51.45,
+    "price": 0.05361,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "PROPS": {
     "state": "bear",
-    "rsi": 36.74,
-    "price": 0.003772,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 32.43,
+    "price": 0.003493,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "PROS": {
     "state": "bear",
     "rsi": 17.23,
     "price": 0.0372,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "PROSPER": {
     "state": "bull",
-    "rsi": 70.19,
-    "price": 0.0242,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 64.91,
+    "price": 0.02376,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "PROVE": {
-    "state": "bear",
-    "rsi": 36.81,
-    "price": 0.1073,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "neutral",
+    "rsi": 49.23,
+    "price": 0.1024,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "PSG": {
     "state": "bear",
-    "rsi": 29.14,
-    "price": 0.255,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 34.16,
+    "price": 0.241,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
   },
   "PSI": {
-    "state": "neutral",
-    "rsi": 48.04,
-    "price": 0.000954,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bear",
+    "rsi": 28.86,
+    "price": 0.0007123,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
   },
   "PTB": {
     "state": "bear",
-    "rsi": 42.35,
-    "price": 4.382e-05,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 27.07,
+    "price": 2.624e-05,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
   },
   "PUBLIC": {
     "state": "bear",
-    "rsi": 32.84,
-    "price": 0.002292,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "rsi": 41.52,
+    "price": 0.001791,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
   },
   "PUFFER": {
-    "state": "bear",
-    "rsi": 33.34,
-    "price": 0.014,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bull",
+    "rsi": 59.15,
+    "price": 0.01543,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
   },
   "PUMP": {
-    "state": "bear",
-    "rsi": 42.4,
-    "price": 0.002397,
-    "updated_pkt": "09 Dec 2026, 01:52:17 AM PKT"
+    "state": "bull",
+    "rsi": 70.67,
+    "price": 0.003123,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
   },
   "PYTH": {
-    "state": "bear",
-    "rsi": 33.91,
-    "price": 0.04024,
-    "updated_pkt": "09 Dec 2026, 10:16:19 AM PKT"
+    "state": "neutral",
+    "rsi": 45.38,
+    "price": 0.04104,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
   },
   "PYUSD": {
     "state": "bear",
-    "rsi": 37.29,
+    "rsi": 42.68,
     "price": 1.0004,
-    "updated_pkt": "09 Dec 2026, 10:16:19 AM PKT"
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
   },
   "PZP": {
     "state": "bear",
-    "rsi": 40.15,
-    "price": 0.005424,
-    "updated_pkt": "09 Dec 2026, 10:16:19 AM PKT"
+    "rsi": 37.75,
+    "price": 0.002795,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
   },
   "QAIT": {
     "state": "bear",
-    "rsi": 38.54,
-    "price": 0.0006451,
-    "updated_pkt": "09 Dec 2026, 10:16:19 AM PKT"
+    "rsi": 41.03,
+    "price": 0.000443,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
   },
   "QANX": {
     "state": "bull",
-    "rsi": 60.64,
-    "price": 0.016739,
-    "updated_pkt": "09 Dec 2026, 10:16:19 AM PKT"
+    "rsi": 59.89,
+    "price": 0.016419,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
   },
   "QBTS": {
-    "state": "neutral",
-    "rsi": 55.81,
-    "price": 9.465,
-    "updated_pkt": "09 Dec 2026, 10:16:19 AM PKT"
+    "state": "bear",
+    "rsi": 41.19,
+    "price": 9.126,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
   },
   "QBX": {
-    "state": "bear",
-    "rsi": 37.29,
-    "price": 0.00053,
-    "updated_pkt": "09 Dec 2026, 10:16:19 AM PKT"
+    "state": "bull",
+    "rsi": 60.76,
+    "price": 0.0006121,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
   },
   "QCOM": {
-    "state": "bear",
-    "rsi": 28.21,
-    "price": 154.86,
-    "updated_pkt": "09 Dec 2026, 10:16:19 AM PKT"
+    "state": "neutral",
+    "rsi": 53.55,
+    "price": 164.11,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
   },
   "QCOMB": {
-    "state": "bear",
-    "rsi": 29.47,
-    "price": 154.79,
-    "updated_pkt": "09 Dec 2026, 10:16:19 AM PKT"
+    "state": "neutral",
+    "rsi": 52.35,
+    "price": 163.88,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
   },
   "QCOMG": {
-    "state": "bear",
-    "rsi": 29.19,
-    "price": 154.85,
-    "updated_pkt": "09 Dec 2026, 10:16:19 AM PKT"
+    "state": "neutral",
+    "rsi": 53.63,
+    "price": 164.27,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
   },
   "QI": {
     "state": "neutral",
@@ -33292,5 +33292,77 @@
     "rsi": 39.87,
     "price": 4.79,
     "updated_pkt": "26 Dec 2026, 02:13:10 AM PKT"
+  },
+  "POPMARTB": {
+    "state": "neutral",
+    "rsi": 55.94,
+    "price": 18.23,
+    "updated_pkt": "26 Dec 2026, 12:23:48 PM PKT"
+  },
+  "PUMPBTC": {
+    "state": "neutral",
+    "rsi": 56.07,
+    "price": 0.0007538,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
+  },
+  "PUNDIAI": {
+    "state": "neutral",
+    "rsi": 44.32,
+    "price": 0.10105,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
+  },
+  "PUNDIX": {
+    "state": "bull",
+    "rsi": 62.35,
+    "price": 0.0672,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
+  },
+  "PURR": {
+    "state": "bull",
+    "rsi": 68.32,
+    "price": 8.49,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
+  },
+  "PUYA": {
+    "state": "bear",
+    "rsi": 14.09,
+    "price": 23.98,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
+  },
+  "PWT": {
+    "state": "bear",
+    "rsi": 30.66,
+    "price": 0.015693,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
+  },
+  "PYBOBO": {
+    "state": "neutral",
+    "rsi": 52.49,
+    "price": 0.0003772,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
+  },
+  "PYM": {
+    "state": "neutral",
+    "rsi": 55.82,
+    "price": 0.0001958,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
+  },
+  "PYPL": {
+    "state": "bull",
+    "rsi": 65.18,
+    "price": 57.12,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
+  },
+  "PYPLB": {
+    "state": "bull",
+    "rsi": 66.82,
+    "price": 57.15,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
+  },
+  "PYR": {
+    "state": "bear",
+    "rsi": 14.51,
+    "price": 0.021,
+    "updated_pkt": "26 Dec 2026, 12:23:49 PM PKT"
   }
 }
