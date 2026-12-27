@@ -13146,604 +13146,604 @@
     "updated_pkt": "27 Dec 2026, 01:37:41 PM PKT"
   },
   "RCACI": {
-    "state": "bull",
-    "rsi": 74.92,
-    "price": 722.9,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bear",
+    "rsi": 42.94,
+    "price": 705.56,
+    "updated_pkt": "27 Dec 2026, 08:39:17 PM PKT"
   },
   "RCADL": {
     "state": "bear",
-    "rsi": 24.49,
-    "price": 2.43,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 41.65,
+    "price": 2.5,
+    "updated_pkt": "27 Dec 2026, 08:39:17 PM PKT"
   },
   "RCAE": {
     "state": "bull",
-    "rsi": 58.29,
-    "price": 29.29,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 62.92,
+    "price": 29.76,
+    "updated_pkt": "27 Dec 2026, 08:39:17 PM PKT"
   },
   "RCAG": {
-    "state": "bear",
-    "rsi": 36.66,
-    "price": 13.75,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 54.14,
+    "price": 13.53,
+    "updated_pkt": "27 Dec 2026, 08:39:17 PM PKT"
   },
   "RCAH": {
-    "state": "bear",
-    "rsi": 41.11,
-    "price": 267.45,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 70.86,
+    "price": 279.51,
+    "updated_pkt": "27 Dec 2026, 08:39:17 PM PKT"
   },
   "RCAI": {
-    "state": "bear",
-    "rsi": 33.05,
-    "price": 16.59,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 48.27,
+    "price": 16.93,
+    "updated_pkt": "27 Dec 2026, 08:39:17 PM PKT"
   },
   "RCALM": {
     "state": "bear",
-    "rsi": 36.33,
-    "price": 65.01,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 33.9,
+    "price": 63.6,
+    "updated_pkt": "27 Dec 2026, 08:39:17 PM PKT"
   },
   "RCALX": {
-    "state": "bear",
-    "rsi": 24.07,
-    "price": 31.05,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 81.39,
+    "price": 37.78,
+    "updated_pkt": "27 Dec 2026, 08:39:17 PM PKT"
   },
   "RCALY": {
-    "state": "bull",
-    "rsi": 63.47,
-    "price": 17.93,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 48.09,
+    "price": 17.11,
+    "updated_pkt": "27 Dec 2026, 08:39:17 PM PKT"
   },
   "RCAMT": {
     "state": "bear",
-    "rsi": 27.46,
-    "price": 85.01,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 37.42,
+    "price": 81.35,
+    "updated_pkt": "27 Dec 2026, 08:39:17 PM PKT"
   },
   "RCAPR": {
     "state": "bear",
-    "rsi": 31.41,
-    "price": 1.92,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 30.27,
+    "price": 1.41,
+    "updated_pkt": "27 Dec 2026, 08:39:17 PM PKT"
   },
   "RCAR": {
-    "state": "neutral",
-    "rsi": 48.54,
-    "price": 137.67,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 67.68,
+    "price": 144.54,
+    "updated_pkt": "27 Dec 2026, 08:39:17 PM PKT"
   },
   "RCARG": {
     "state": "neutral",
-    "rsi": 56.03,
-    "price": 33.48,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 55.47,
+    "price": 33.19,
+    "updated_pkt": "27 Dec 2026, 08:39:17 PM PKT"
   },
   "RCARR": {
-    "state": "bear",
-    "rsi": 24.72,
-    "price": 50.17,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 57.99,
+    "price": 51.16,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCART": {
     "state": "neutral",
-    "rsi": 47.4,
-    "price": 56.7,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 50.99,
+    "price": 56.5,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCASH": {
     "state": "bear",
-    "rsi": 23.22,
-    "price": 67.29,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 35.89,
+    "price": 64.39,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCASS": {
-    "state": "bear",
-    "rsi": 23.2,
-    "price": 48.59,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 44.23,
+    "price": 47.48,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCASY": {
     "state": "bull",
-    "rsi": 63.66,
-    "price": 739.95,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 65.86,
+    "price": 783.91,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCAT": {
-    "state": "bear",
-    "rsi": 32.73,
-    "price": 533.35,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 67.26,
+    "price": 588.35,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCATY": {
     "state": "bear",
-    "rsi": 16.74,
-    "price": 55.68,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 42.41,
+    "price": 54.51,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCAVA": {
-    "state": "bull",
-    "rsi": 58.93,
-    "price": 61.22,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bear",
+    "rsi": 36.06,
+    "price": 54.58,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCB": {
-    "state": "bear",
-    "rsi": 20.71,
-    "price": 356.13,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 58.32,
+    "price": 363.33,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCBC": {
-    "state": "bear",
-    "rsi": 15.45,
-    "price": 32.73,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 53.15,
+    "price": 33.99,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCBL": {
     "state": "bear",
-    "rsi": 26.83,
-    "price": 48.28,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 20.56,
+    "price": 45.98,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCBOE": {
     "state": "neutral",
-    "rsi": 52.54,
-    "price": 374.0,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 55.89,
+    "price": 374.03,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCBRE": {
-    "state": "neutral",
-    "rsi": 44.58,
-    "price": 135.02,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 69.2,
+    "price": 140.55,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCBRG": {
     "state": "neutral",
-    "rsi": 47.93,
-    "price": 26.23,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 55.85,
+    "price": 39.07,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCBRL": {
     "state": "bear",
-    "rsi": 27.09,
-    "price": 67.65,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 36.38,
+    "price": 63.45,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCBRS": {
     "state": "neutral",
-    "rsi": 53.0,
-    "price": 105.2,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 56.42,
+    "price": 129.7,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCBSH": {
     "state": "bear",
-    "rsi": 15.26,
-    "price": 46.5,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 31.03,
+    "price": 44.88,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCBT": {
     "state": "bear",
-    "rsi": 18.65,
-    "price": 67.25,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 31.81,
+    "price": 63.22,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCBU": {
     "state": "bear",
-    "rsi": 8.74,
-    "price": 55.69,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 36.71,
+    "price": 53.61,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCC": {
     "state": "bear",
-    "rsi": 24.78,
-    "price": 11.0,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 38.33,
+    "price": 10.9,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCCBG": {
     "state": "bear",
-    "rsi": 20.9,
-    "price": 45.89,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 30.87,
+    "price": 44.49,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCCC": {
-    "state": "neutral",
-    "rsi": 46.53,
-    "price": 7.71,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 72.24,
+    "price": 7.75,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCCEC": {
-    "state": "bull",
-    "rsi": 63.04,
-    "price": 20.38,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 56.38,
+    "price": 20.45,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCCEP": {
-    "state": "bear",
-    "rsi": 36.63,
-    "price": 117.3,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 46.05,
+    "price": 116.32,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCCI": {
-    "state": "neutral",
-    "rsi": 52.06,
-    "price": 85.61,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 72.81,
+    "price": 91.82,
+    "updated_pkt": "27 Dec 2026, 08:39:18 PM PKT"
   },
   "RCCJ": {
-    "state": "neutral",
-    "rsi": 48.37,
-    "price": 64.4,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 62.17,
+    "price": 67.6,
+    "updated_pkt": "27 Dec 2026, 08:39:19 PM PKT"
   },
   "RCCK": {
-    "state": "neutral",
-    "rsi": 50.39,
-    "price": 123.38,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 60.44,
+    "price": 122.12,
+    "updated_pkt": "27 Dec 2026, 08:39:19 PM PKT"
   },
   "RCCL": {
-    "state": "bull",
-    "rsi": 57.94,
-    "price": 29.6,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 55.53,
+    "price": 30.52,
+    "updated_pkt": "27 Dec 2026, 08:39:19 PM PKT"
   },
   "RCCNE": {
     "state": "bear",
-    "rsi": 17.36,
-    "price": 30.36,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 23.63,
+    "price": 28.81,
+    "updated_pkt": "27 Dec 2026, 08:39:19 PM PKT"
   },
   "RCCS": {
     "state": "bear",
-    "rsi": 40.95,
-    "price": 49.21,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 35.57,
+    "price": 43.25,
+    "updated_pkt": "27 Dec 2026, 08:39:19 PM PKT"
   },
   "RCCSI": {
     "state": "bear",
-    "rsi": 35.86,
-    "price": 40.48,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 35.69,
+    "price": 35.68,
+    "updated_pkt": "27 Dec 2026, 08:39:19 PM PKT"
   },
   "RCCU": {
-    "state": "bear",
-    "rsi": 25.13,
-    "price": 9.48,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 45.63,
+    "price": 9.47,
+    "updated_pkt": "27 Dec 2026, 08:39:19 PM PKT"
   },
   "RCDE": {
     "state": "neutral",
-    "rsi": 45.6,
-    "price": 12.73,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 49.0,
+    "price": 12.48,
+    "updated_pkt": "27 Dec 2026, 08:39:19 PM PKT"
   },
   "RCDLR": {
-    "state": "bear",
-    "rsi": 20.16,
-    "price": 5.17,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 45.16,
+    "price": 5.43,
+    "updated_pkt": "27 Dec 2026, 08:39:19 PM PKT"
   },
   "RCDNA": {
     "state": "neutral",
-    "rsi": 48.42,
-    "price": 81.15,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 45.24,
+    "price": 82.8,
+    "updated_pkt": "27 Dec 2026, 08:39:19 PM PKT"
   },
   "RCDNL": {
-    "state": "neutral",
-    "rsi": 47.51,
-    "price": 5.55,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 59.17,
+    "price": 6.33,
+    "updated_pkt": "27 Dec 2026, 08:39:19 PM PKT"
   },
   "RCDNS": {
-    "state": "neutral",
-    "rsi": 50.57,
-    "price": 301.99,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bear",
+    "rsi": 31.93,
+    "price": 279.58,
+    "updated_pkt": "27 Dec 2026, 08:39:19 PM PKT"
   },
   "RCDP": {
-    "state": "bear",
-    "rsi": 39.39,
-    "price": 30.83,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 68.5,
+    "price": 31.82,
+    "updated_pkt": "27 Dec 2026, 08:39:19 PM PKT"
   },
   "RCDRE": {
     "state": "bull",
-    "rsi": 64.08,
-    "price": 32.97,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 57.85,
+    "price": 32.49,
+    "updated_pkt": "27 Dec 2026, 08:39:19 PM PKT"
   },
   "RCDW": {
-    "state": "bear",
-    "rsi": 32.9,
-    "price": 167.82,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 66.73,
+    "price": 188.06,
+    "updated_pkt": "27 Dec 2026, 08:39:19 PM PKT"
   },
   "RCE": {
-    "state": "bear",
-    "rsi": 28.33,
-    "price": 41.9,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 57.52,
+    "price": 44.53,
+    "updated_pkt": "27 Dec 2026, 08:39:19 PM PKT"
   },
   "RCECO": {
-    "state": "neutral",
-    "rsi": 50.21,
-    "price": 53.57,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 71.78,
+    "price": 65.35,
+    "updated_pkt": "27 Dec 2026, 08:39:19 PM PKT"
   },
   "RCEG": {
-    "state": "bear",
-    "rsi": 28.96,
-    "price": 226.84,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 75.84,
+    "price": 279.99,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCELC": {
     "state": "bear",
-    "rsi": 30.23,
-    "price": 64.82,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 41.45,
+    "price": 60.89,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCELH": {
-    "state": "bull",
-    "rsi": 65.23,
-    "price": 35.65,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 48.44,
+    "price": 34.4,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCENT": {
-    "state": "bear",
-    "rsi": 26.78,
-    "price": 35.06,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 46.06,
+    "price": 35.26,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCENTA": {
-    "state": "bear",
-    "rsi": 35.39,
-    "price": 31.44,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 47.07,
+    "price": 31.6,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCENX": {
-    "state": "bear",
-    "rsi": 30.2,
-    "price": 27.96,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 46.95,
+    "price": 27.42,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCEPU": {
-    "state": "neutral",
-    "rsi": 54.82,
-    "price": 10.7,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 73.15,
+    "price": 12.39,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCERT": {
-    "state": "bear",
-    "rsi": 24.86,
-    "price": 10.1,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 54.25,
+    "price": 10.89,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCF": {
-    "state": "bear",
-    "rsi": 18.87,
-    "price": 107.55,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 49.03,
+    "price": 110.72,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCFFN": {
     "state": "bear",
-    "rsi": 20.99,
-    "price": 7.38,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 35.3,
+    "price": 7.0,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCFG": {
-    "state": "bear",
-    "rsi": 18.24,
-    "price": 55.29,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 56.54,
+    "price": 56.12,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCFR": {
-    "state": "bear",
-    "rsi": 7.36,
-    "price": 127.33,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 48.98,
+    "price": 130.28,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCFRUY": {
-    "state": "bear",
-    "rsi": 25.67,
-    "price": 19.66,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 51.99,
+    "price": 19.48,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCG": {
-    "state": "bear",
-    "rsi": 31.09,
-    "price": 37.35,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 48.28,
+    "price": 37.11,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCGDV": {
-    "state": "bear",
-    "rsi": 36.61,
-    "price": 45.89,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 72.86,
+    "price": 48.34,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCGEM": {
-    "state": "neutral",
-    "rsi": 45.94,
-    "price": 10.28,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bear",
+    "rsi": 29.59,
+    "price": 7.62,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCGGR": {
-    "state": "neutral",
-    "rsi": 46.36,
-    "price": 44.69,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 74.07,
+    "price": 47.85,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCGNT": {
-    "state": "bear",
-    "rsi": 37.4,
-    "price": 7.77,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 66.69,
+    "price": 8.65,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCGNX": {
-    "state": "bear",
-    "rsi": 36.6,
-    "price": 46.97,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 54.4,
+    "price": 49.0,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCGON": {
     "state": "bear",
-    "rsi": 30.72,
-    "price": 78.98,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 34.35,
+    "price": 75.95,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCHA": {
     "state": "bull",
-    "rsi": 61.28,
-    "price": 13.15,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 64.75,
+    "price": 14.21,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCHCO": {
     "state": "bear",
-    "rsi": 13.53,
-    "price": 129.39,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 28.16,
+    "price": 124.14,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCHD": {
     "state": "neutral",
-    "rsi": 44.06,
-    "price": 111.59,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 52.31,
+    "price": 111.04,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCHDN": {
-    "state": "bear",
-    "rsi": 35.52,
-    "price": 92.61,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 67.65,
+    "price": 96.15,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCHE": {
     "state": "bear",
-    "rsi": 27.01,
-    "price": 519.6,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 33.35,
+    "price": 503.35,
+    "updated_pkt": "27 Dec 2026, 08:39:20 PM PKT"
   },
   "RCHGCY": {
-    "state": "bear",
-    "rsi": 38.0,
-    "price": 22.47,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 58.61,
+    "price": 22.6,
+    "updated_pkt": "27 Dec 2026, 08:39:21 PM PKT"
   },
   "RCHH": {
-    "state": "bull",
-    "rsi": 58.17,
-    "price": 125.11,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "neutral",
+    "rsi": 44.56,
+    "price": 117.03,
+    "updated_pkt": "27 Dec 2026, 08:39:21 PM PKT"
   },
   "RCHKP": {
-    "state": "neutral",
-    "rsi": 45.48,
-    "price": 170.77,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 73.8,
+    "price": 186.35,
+    "updated_pkt": "27 Dec 2026, 08:39:21 PM PKT"
   },
   "RCHRD": {
-    "state": "bear",
-    "rsi": 17.33,
-    "price": 114.3,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 62.26,
+    "price": 126.42,
+    "updated_pkt": "27 Dec 2026, 08:39:21 PM PKT"
   },
   "RCHRN": {
     "state": "bear",
-    "rsi": 33.16,
-    "price": 8.5,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 34.96,
+    "price": 7.41,
+    "updated_pkt": "27 Dec 2026, 08:39:21 PM PKT"
   },
   "RCHRW": {
-    "state": "neutral",
-    "rsi": 48.61,
-    "price": 143.38,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "state": "bull",
+    "rsi": 60.97,
+    "price": 147.33,
+    "updated_pkt": "27 Dec 2026, 08:39:21 PM PKT"
   },
   "RCHSCO": {
     "state": "bear",
-    "rsi": 36.94,
-    "price": 24.07,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 36.32,
+    "price": 23.5,
+    "updated_pkt": "27 Dec 2026, 08:39:21 PM PKT"
   },
   "RCHT": {
     "state": "bull",
-    "rsi": 70.47,
-    "price": 51.52,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 57.94,
+    "price": 52.22,
+    "updated_pkt": "27 Dec 2026, 08:39:21 PM PKT"
   },
   "RCHTR": {
     "state": "bull",
-    "rsi": 69.66,
-    "price": 176.27,
-    "updated_pkt": "12 Dec 2026, 01:47:51 PM PKT"
+    "rsi": 66.74,
+    "price": 184.0,
+    "updated_pkt": "27 Dec 2026, 08:39:21 PM PKT"
   },
   "RCHYM": {
-    "state": "bear",
-    "rsi": 38.42,
-    "price": 33.73,
-    "updated_pkt": "13 Dec 2026, 05:40:12 AM PKT"
+    "state": "neutral",
+    "rsi": 48.37,
+    "price": 33.89,
+    "updated_pkt": "27 Dec 2026, 08:39:21 PM PKT"
   },
   "RCI": {
-    "state": "bear",
-    "rsi": 23.8,
-    "price": 259.99,
-    "updated_pkt": "13 Dec 2026, 05:40:12 AM PKT"
+    "state": "bull",
+    "rsi": 61.4,
+    "price": 264.83,
+    "updated_pkt": "27 Dec 2026, 08:39:24 PM PKT"
   },
   "RCIB": {
-    "state": "bear",
-    "rsi": 40.39,
-    "price": 79.2,
-    "updated_pkt": "13 Dec 2026, 05:40:12 AM PKT"
+    "state": "bull",
+    "rsi": 73.02,
+    "price": 82.57,
+    "updated_pkt": "27 Dec 2026, 08:39:24 PM PKT"
   },
   "RCIBR": {
-    "state": "neutral",
-    "rsi": 52.47,
-    "price": 106.87,
-    "updated_pkt": "13 Dec 2026, 05:40:12 AM PKT"
+    "state": "bull",
+    "rsi": 73.49,
+    "price": 119.45,
+    "updated_pkt": "27 Dec 2026, 08:39:24 PM PKT"
   },
   "RCICHY": {
-    "state": "bear",
-    "rsi": 37.71,
-    "price": 25.09,
-    "updated_pkt": "13 Dec 2026, 05:40:12 AM PKT"
+    "state": "bull",
+    "rsi": 74.2,
+    "price": 26.61,
+    "updated_pkt": "27 Dec 2026, 08:39:25 PM PKT"
   },
   "RCIEN": {
-    "state": "bear",
-    "rsi": 38.39,
-    "price": 243.26,
-    "updated_pkt": "13 Dec 2026, 05:40:12 AM PKT"
+    "state": "neutral",
+    "rsi": 43.91,
+    "price": 266.05,
+    "updated_pkt": "27 Dec 2026, 08:39:25 PM PKT"
   },
   "RCIFR": {
     "state": "neutral",
-    "rsi": 48.79,
-    "price": 6.72,
-    "updated_pkt": "13 Dec 2026, 05:40:12 AM PKT"
+    "rsi": 47.48,
+    "price": 6.82,
+    "updated_pkt": "27 Dec 2026, 08:39:25 PM PKT"
   },
   "RCIG": {
     "state": "bear",
-    "rsi": 41.98,
-    "price": 1.88,
-    "updated_pkt": "13 Dec 2026, 05:40:12 AM PKT"
+    "rsi": 41.08,
+    "price": 1.9,
+    "updated_pkt": "27 Dec 2026, 08:39:25 PM PKT"
   },
   "RCIGI": {
-    "state": "bear",
-    "rsi": 36.37,
-    "price": 90.47,
-    "updated_pkt": "13 Dec 2026, 05:40:12 AM PKT"
+    "state": "bull",
+    "rsi": 60.56,
+    "price": 94.71,
+    "updated_pkt": "27 Dec 2026, 08:39:25 PM PKT"
   },
   "RCIHKY": {
-    "state": "bear",
-    "rsi": 41.48,
-    "price": 32.87,
-    "updated_pkt": "13 Dec 2026, 05:40:12 AM PKT"
+    "state": "bull",
+    "rsi": 77.44,
+    "price": 34.36,
+    "updated_pkt": "27 Dec 2026, 08:39:25 PM PKT"
   },
   "RCINF": {
-    "state": "bear",
-    "rsi": 18.95,
-    "price": 176.46,
-    "updated_pkt": "13 Dec 2026, 05:40:12 AM PKT"
+    "state": "neutral",
+    "rsi": 56.91,
+    "price": 180.55,
+    "updated_pkt": "27 Dec 2026, 08:39:25 PM PKT"
   },
   "RCJEWY": {
     "state": "neutral",
