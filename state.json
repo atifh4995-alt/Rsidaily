@@ -24649,603 +24649,603 @@
   },
   "RSAH": {
     "state": "neutral",
-    "rsi": 49.04,
-    "price": 56.42,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 45.49,
+    "price": 56.82,
+    "updated_pkt": "02 Jan 2027, 01:28:26 AM PKT"
   },
   "RSAIA": {
     "state": "neutral",
-    "rsi": 46.24,
-    "price": 312.3,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 43.86,
+    "price": 314.76,
+    "updated_pkt": "02 Jan 2027, 01:28:26 AM PKT"
   },
   "RSAIC": {
-    "state": "bear",
-    "rsi": 42.59,
-    "price": 152.38,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "neutral",
+    "rsi": 46.14,
+    "price": 150.23,
+    "updated_pkt": "02 Jan 2027, 01:28:26 AM PKT"
   },
   "RSAIL": {
     "state": "bull",
-    "rsi": 71.1,
-    "price": 27.67,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 65.48,
+    "price": 29.54,
+    "updated_pkt": "02 Jan 2027, 01:28:26 AM PKT"
   },
   "RSAM": {
     "state": "bear",
-    "rsi": 34.25,
-    "price": 210.87,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 34.13,
+    "price": 205.4,
+    "updated_pkt": "02 Jan 2027, 01:28:26 AM PKT"
   },
   "RSANM": {
-    "state": "bull",
-    "rsi": 78.31,
-    "price": 184.34,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "bear",
+    "rsi": 39.98,
+    "price": 166.99,
+    "updated_pkt": "02 Jan 2027, 01:28:27 AM PKT"
   },
   "RSAP": {
-    "state": "neutral",
-    "rsi": 50.12,
-    "price": 200.0,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "bull",
+    "rsi": 57.58,
+    "price": 205.8,
+    "updated_pkt": "02 Jan 2027, 01:28:27 AM PKT"
   },
   "RSARO": {
-    "state": "neutral",
-    "rsi": 47.76,
-    "price": 28.78,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "bear",
+    "rsi": 29.66,
+    "price": 27.68,
+    "updated_pkt": "02 Jan 2027, 01:28:27 AM PKT"
   },
   "RSATA": {
     "state": "bull",
-    "rsi": 57.51,
-    "price": 77.0,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 70.4,
+    "price": 83.74,
+    "updated_pkt": "02 Jan 2027, 01:28:27 AM PKT"
   },
   "RSATL": {
-    "state": "bull",
-    "rsi": 68.42,
-    "price": 2.87,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "neutral",
+    "rsi": 45.67,
+    "price": 2.55,
+    "updated_pkt": "02 Jan 2027, 01:28:27 AM PKT"
   },
   "RSBAC": {
-    "state": "bull",
-    "rsi": 73.01,
-    "price": 188.2,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "bear",
+    "rsi": 34.65,
+    "price": 183.42,
+    "updated_pkt": "02 Jan 2027, 01:28:27 AM PKT"
   },
   "RSBCF": {
     "state": "bear",
-    "rsi": 24.3,
-    "price": 27.5,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 25.8,
+    "price": 26.73,
+    "updated_pkt": "02 Jan 2027, 01:28:27 AM PKT"
   },
   "RSBET": {
-    "state": "bull",
-    "rsi": 57.95,
-    "price": 4.5,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "neutral",
+    "rsi": 45.85,
+    "price": 4.35,
+    "updated_pkt": "02 Jan 2027, 01:28:27 AM PKT"
   },
   "RSBGI": {
     "state": "bull",
-    "rsi": 77.06,
-    "price": 17.62,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 57.71,
+    "price": 17.97,
+    "updated_pkt": "02 Jan 2027, 01:28:27 AM PKT"
   },
   "RSBH": {
     "state": "bear",
-    "rsi": 41.24,
-    "price": 17.2,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 28.54,
+    "price": 16.28,
+    "updated_pkt": "02 Jan 2027, 01:28:27 AM PKT"
   },
   "RSBLK": {
     "state": "bull",
-    "rsi": 59.21,
-    "price": 27.79,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 69.34,
+    "price": 29.5,
+    "updated_pkt": "02 Jan 2027, 01:28:27 AM PKT"
   },
   "RSBR": {
     "state": "neutral",
-    "rsi": 52.52,
-    "price": 60.02,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 48.32,
+    "price": 60.8,
+    "updated_pkt": "02 Jan 2027, 01:28:27 AM PKT"
   },
   "RSBRA": {
-    "state": "neutral",
-    "rsi": 51.77,
-    "price": 21.89,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "bear",
+    "rsi": 34.45,
+    "price": 21.68,
+    "updated_pkt": "02 Jan 2027, 01:28:28 AM PKT"
   },
   "RSBS": {
-    "state": "neutral",
-    "rsi": 53.42,
-    "price": 4.9,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "bear",
+    "rsi": 37.1,
+    "price": 4.76,
+    "updated_pkt": "02 Jan 2027, 01:28:28 AM PKT"
   },
   "RSBSW": {
     "state": "neutral",
-    "rsi": 43.44,
-    "price": 7.75,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 52.25,
+    "price": 7.89,
+    "updated_pkt": "02 Jan 2027, 01:28:28 AM PKT"
   },
   "RSBUX": {
     "state": "neutral",
-    "rsi": 52.02,
-    "price": 105.12,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 47.87,
+    "price": 105.67,
+    "updated_pkt": "02 Jan 2027, 01:28:28 AM PKT"
   },
   "RSC": {
     "state": "bear",
-    "rsi": 39.35,
-    "price": 0.03276,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 30.07,
+    "price": 0.02848,
+    "updated_pkt": "02 Jan 2027, 01:28:28 AM PKT"
   },
   "RSCCO": {
-    "state": "neutral",
-    "rsi": 50.38,
-    "price": 142.0,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "bull",
+    "rsi": 63.35,
+    "price": 146.8,
+    "updated_pkt": "02 Jan 2027, 01:28:28 AM PKT"
   },
   "RSCHA": {
-    "state": "neutral",
-    "rsi": 52.69,
-    "price": 31.7,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "bear",
+    "rsi": 28.85,
+    "price": 30.89,
+    "updated_pkt": "02 Jan 2027, 01:28:28 AM PKT"
   },
   "RSCHB": {
-    "state": "bull",
-    "rsi": 64.69,
-    "price": 28.12,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "bear",
+    "rsi": 41.24,
+    "price": 27.82,
+    "updated_pkt": "02 Jan 2027, 01:28:28 AM PKT"
   },
   "RSCHD": {
     "state": "neutral",
-    "rsi": 49.62,
-    "price": 34.25,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 48.02,
+    "price": 34.54,
+    "updated_pkt": "02 Jan 2027, 01:28:28 AM PKT"
   },
   "RSCHF": {
     "state": "neutral",
-    "rsi": 45.87,
-    "price": 25.12,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 43.09,
+    "price": 25.29,
+    "updated_pkt": "02 Jan 2027, 01:28:28 AM PKT"
   },
   "RSCHG": {
-    "state": "bull",
-    "rsi": 68.37,
-    "price": 33.3,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "neutral",
+    "rsi": 43.19,
+    "price": 32.8,
+    "updated_pkt": "02 Jan 2027, 01:28:28 AM PKT"
   },
   "RSCHH": {
-    "state": "bull",
-    "rsi": 58.15,
-    "price": 23.5,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "bear",
+    "rsi": 42.31,
+    "price": 23.41,
+    "updated_pkt": "02 Jan 2027, 01:28:28 AM PKT"
   },
   "RSCHW": {
-    "state": "bull",
-    "rsi": 61.64,
-    "price": 93.35,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "bear",
+    "rsi": 37.17,
+    "price": 92.62,
+    "updated_pkt": "02 Jan 2027, 01:28:29 AM PKT"
   },
   "RSCHX": {
-    "state": "bull",
-    "rsi": 64.64,
-    "price": 28.74,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "neutral",
+    "rsi": 43.74,
+    "price": 28.53,
+    "updated_pkt": "02 Jan 2027, 01:28:29 AM PKT"
   },
   "RSCHYY": {
     "state": "bear",
-    "rsi": 34.67,
-    "price": 12.37,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 19.39,
+    "price": 11.86,
+    "updated_pkt": "02 Jan 2027, 01:28:29 AM PKT"
   },
   "RSCI": {
     "state": "neutral",
-    "rsi": 54.57,
-    "price": 73.5,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 45.48,
+    "price": 74.32,
+    "updated_pkt": "02 Jan 2027, 01:28:29 AM PKT"
   },
   "RSCL": {
     "state": "bear",
-    "rsi": 28.49,
-    "price": 61.47,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 30.49,
+    "price": 59.47,
+    "updated_pkt": "02 Jan 2027, 01:28:29 AM PKT"
   },
   "RSCSC": {
-    "state": "bull",
-    "rsi": 64.09,
-    "price": 44.65,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "neutral",
+    "rsi": 51.81,
+    "price": 45.21,
+    "updated_pkt": "02 Jan 2027, 01:28:29 AM PKT"
   },
   "RSCZ": {
     "state": "neutral",
-    "rsi": 47.99,
-    "price": 78.79,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 46.56,
+    "price": 79.6,
+    "updated_pkt": "02 Jan 2027, 01:28:29 AM PKT"
   },
   "RSCZM": {
     "state": "bull",
-    "rsi": 69.9,
-    "price": 8.65,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 65.24,
+    "price": 8.92,
+    "updated_pkt": "02 Jan 2027, 01:28:29 AM PKT"
   },
   "RSDGR": {
     "state": "neutral",
-    "rsi": 53.75,
-    "price": 24.49,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 45.33,
+    "price": 23.96,
+    "updated_pkt": "02 Jan 2027, 01:28:29 AM PKT"
   },
   "RSDRL": {
-    "state": "bull",
-    "rsi": 71.55,
-    "price": 44.2,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "neutral",
+    "rsi": 53.11,
+    "price": 44.85,
+    "updated_pkt": "02 Jan 2027, 01:28:29 AM PKT"
   },
   "RSDS": {
-    "state": "bear",
-    "rsi": 35.29,
-    "price": 58.88,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "neutral",
+    "rsi": 56.01,
+    "price": 59.23,
+    "updated_pkt": "02 Jan 2027, 01:28:29 AM PKT"
   },
   "RSE": {
-    "state": "bull",
-    "rsi": 63.97,
-    "price": 75.05,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "neutral",
+    "rsi": 53.06,
+    "price": 74.6,
+    "updated_pkt": "02 Jan 2027, 01:28:29 AM PKT"
   },
   "RSEB": {
-    "state": "neutral",
-    "rsi": 50.77,
-    "price": 3476.0,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "bull",
+    "rsi": 59.49,
+    "price": 3625.82,
+    "updated_pkt": "02 Jan 2027, 01:28:29 AM PKT"
   },
   "RSECZ": {
-    "state": "neutral",
-    "rsi": 50.35,
-    "price": 5.46,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "bear",
+    "rsi": 31.34,
+    "price": 4.94,
+    "updated_pkt": "02 Jan 2027, 01:28:29 AM PKT"
   },
   "RSEDG": {
-    "state": "bull",
-    "rsi": 70.02,
-    "price": 21.8,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "bear",
+    "rsi": 41.5,
+    "price": 19.73,
+    "updated_pkt": "02 Jan 2027, 01:28:29 AM PKT"
   },
   "RSEI": {
-    "state": "bull",
-    "rsi": 67.22,
-    "price": 70.9,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "neutral",
+    "rsi": 52.54,
+    "price": 70.0,
+    "updated_pkt": "02 Jan 2027, 01:28:29 AM PKT"
   },
   "RSEIC": {
-    "state": "neutral",
-    "rsi": 50.51,
-    "price": 101.7,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "bear",
+    "rsi": 33.78,
+    "price": 98.52,
+    "updated_pkt": "02 Jan 2027, 01:28:29 AM PKT"
   },
   "RSENEA": {
     "state": "bear",
-    "rsi": 32.85,
-    "price": 35.36,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 42.53,
+    "price": 35.77,
+    "updated_pkt": "02 Jan 2027, 01:28:29 AM PKT"
   },
   "RSENEB": {
-    "state": "bear",
-    "rsi": 29.59,
-    "price": 34.9,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "neutral",
+    "rsi": 48.13,
+    "price": 35.96,
+    "updated_pkt": "02 Jan 2027, 01:28:29 AM PKT"
   },
   "RSEPN": {
-    "state": "bull",
-    "rsi": 75.18,
-    "price": 53.6,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "neutral",
+    "rsi": 50.8,
+    "price": 52.81,
+    "updated_pkt": "02 Jan 2027, 01:28:29 AM PKT"
   },
   "RSEZL": {
-    "state": "bull",
-    "rsi": 64.55,
-    "price": 161.0,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "bear",
+    "rsi": 36.12,
+    "price": 137.36,
+    "updated_pkt": "02 Jan 2027, 01:28:30 AM PKT"
   },
   "RSF": {
     "state": "bear",
-    "rsi": 41.29,
-    "price": 63.59,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 28.35,
+    "price": 62.54,
+    "updated_pkt": "02 Jan 2027, 01:28:30 AM PKT"
   },
   "RSFB": {
-    "state": "bull",
-    "rsi": 62.75,
-    "price": 17.65,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "neutral",
+    "rsi": 45.74,
+    "price": 17.31,
+    "updated_pkt": "02 Jan 2027, 01:28:30 AM PKT"
   },
   "RSFBS": {
     "state": "bear",
-    "rsi": 36.75,
-    "price": 34.65,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 37.82,
+    "price": 34.77,
+    "updated_pkt": "02 Jan 2027, 01:28:30 AM PKT"
   },
   "RSFD": {
     "state": "neutral",
-    "rsi": 54.28,
-    "price": 18.65,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 53.61,
+    "price": 18.77,
+    "updated_pkt": "02 Jan 2027, 01:28:30 AM PKT"
   },
   "RSFL": {
     "state": "bull",
-    "rsi": 59.1,
-    "price": 11.17,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 68.54,
+    "price": 11.82,
+    "updated_pkt": "02 Jan 2027, 01:28:30 AM PKT"
   },
   "RSFM": {
-    "state": "bear",
-    "rsi": 38.2,
-    "price": 47.6,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "neutral",
+    "rsi": 43.38,
+    "price": 48.22,
+    "updated_pkt": "02 Jan 2027, 01:28:30 AM PKT"
   },
   "RSFNC": {
     "state": "bear",
-    "rsi": 23.62,
-    "price": 17.73,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 28.81,
+    "price": 17.4,
+    "updated_pkt": "02 Jan 2027, 01:28:30 AM PKT"
   },
   "RSFTBY": {
-    "state": "bull",
-    "rsi": 83.02,
-    "price": 13.25,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "neutral",
+    "rsi": 45.44,
+    "price": 12.7,
+    "updated_pkt": "02 Jan 2027, 01:28:30 AM PKT"
   },
   "RSGHC": {
-    "state": "neutral",
-    "rsi": 52.23,
-    "price": 11.19,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "bull",
+    "rsi": 61.33,
+    "price": 11.74,
+    "updated_pkt": "02 Jan 2027, 01:28:30 AM PKT"
   },
   "RSGI": {
     "state": "bear",
-    "rsi": 42.65,
-    "price": 60.0,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 25.55,
+    "price": 56.1,
+    "updated_pkt": "02 Jan 2027, 01:28:30 AM PKT"
   },
   "RSGIOY": {
-    "state": "bear",
-    "rsi": 33.57,
-    "price": 9.99,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "neutral",
+    "rsi": 47.16,
+    "price": 10.1,
+    "updated_pkt": "02 Jan 2027, 01:28:30 AM PKT"
   },
   "RSGML": {
     "state": "neutral",
-    "rsi": 44.88,
-    "price": 3.78,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "rsi": 51.24,
+    "price": 3.95,
+    "updated_pkt": "02 Jan 2027, 01:28:30 AM PKT"
   },
   "RSGOL": {
-    "state": "neutral",
-    "rsi": 44.08,
-    "price": 34.75,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "bear",
+    "rsi": 42.61,
+    "price": 34.04,
+    "updated_pkt": "02 Jan 2027, 01:28:30 AM PKT"
   },
   "RSGOV": {
-    "state": "bear",
-    "rsi": 33.9,
-    "price": 100.37,
-    "updated_pkt": "19 Dec 2026, 11:59:10 AM PKT"
+    "state": "neutral",
+    "rsi": 56.69,
+    "price": 100.45,
+    "updated_pkt": "02 Jan 2027, 01:28:30 AM PKT"
   },
   "RSGRY": {
     "state": "bull",
-    "rsi": 80.45,
-    "price": 27.09,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "rsi": 67.83,
+    "price": 27.72,
+    "updated_pkt": "02 Jan 2027, 01:28:30 AM PKT"
   },
   "RSH": {
-    "state": "bear",
-    "rsi": 35.82,
-    "price": 33.97,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "bull",
+    "rsi": 57.38,
+    "price": 34.09,
+    "updated_pkt": "02 Jan 2027, 01:28:30 AM PKT"
   },
   "RSHAK": {
-    "state": "neutral",
-    "rsi": 47.06,
-    "price": 68.88,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "bear",
+    "rsi": 38.29,
+    "price": 63.54,
+    "updated_pkt": "02 Jan 2027, 01:28:30 AM PKT"
   },
   "RSHAZ": {
-    "state": "bull",
-    "rsi": 72.26,
-    "price": 31.79,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "bear",
+    "rsi": 37.12,
+    "price": 26.95,
+    "updated_pkt": "02 Jan 2027, 01:28:30 AM PKT"
   },
   "RSHC": {
-    "state": "bull",
-    "rsi": 63.77,
-    "price": 16.92,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "neutral",
+    "rsi": 51.35,
+    "price": 17.27,
+    "updated_pkt": "02 Jan 2027, 01:28:30 AM PKT"
   },
   "RSHECY": {
-    "state": "neutral",
-    "rsi": 55.17,
-    "price": 17.6,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "bear",
+    "rsi": 37.44,
+    "price": 16.85,
+    "updated_pkt": "02 Jan 2027, 01:28:30 AM PKT"
   },
   "RSHEL": {
-    "state": "neutral",
-    "rsi": 47.99,
-    "price": 93.62,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "bull",
+    "rsi": 70.27,
+    "price": 99.23,
+    "updated_pkt": "02 Jan 2027, 01:28:31 AM PKT"
   },
   "RSHG": {
-    "state": "bear",
-    "rsi": 37.3,
-    "price": 61.34,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "neutral",
+    "rsi": 52.14,
+    "price": 63.83,
+    "updated_pkt": "02 Jan 2027, 01:28:31 AM PKT"
   },
   "RSHLS": {
-    "state": "neutral",
-    "rsi": 48.7,
-    "price": 6.93,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "bear",
+    "rsi": 36.72,
+    "price": 6.5,
+    "updated_pkt": "02 Jan 2027, 01:28:31 AM PKT"
   },
   "RSHO": {
     "state": "bear",
-    "rsi": 23.64,
-    "price": 12.28,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "rsi": 32.13,
+    "price": 12.07,
+    "updated_pkt": "02 Jan 2027, 01:28:31 AM PKT"
   },
   "RSHOO": {
     "state": "bear",
-    "rsi": 31.59,
-    "price": 31.58,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "rsi": 17.03,
+    "price": 28.4,
+    "updated_pkt": "02 Jan 2027, 01:28:31 AM PKT"
   },
   "RSHOP": {
-    "state": "bull",
-    "rsi": 64.55,
-    "price": 166.35,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "neutral",
+    "rsi": 49.48,
+    "price": 171.65,
+    "updated_pkt": "02 Jan 2027, 01:28:31 AM PKT"
   },
   "RSHTDY": {
-    "state": "neutral",
-    "rsi": 53.03,
-    "price": 11.16,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "bull",
+    "rsi": 67.13,
+    "price": 11.4,
+    "updated_pkt": "02 Jan 2027, 01:28:31 AM PKT"
   },
   "RSHV": {
-    "state": "bear",
-    "rsi": 18.36,
-    "price": 109.87,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "bull",
+    "rsi": 66.02,
+    "price": 110.06,
+    "updated_pkt": "02 Jan 2027, 01:28:31 AM PKT"
   },
   "RSHW": {
     "state": "bear",
-    "rsi": 41.59,
-    "price": 340.78,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "rsi": 27.2,
+    "price": 332.48,
+    "updated_pkt": "02 Jan 2027, 01:28:31 AM PKT"
   },
   "RSHY": {
     "state": "bear",
-    "rsi": 34.34,
-    "price": 81.13,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "rsi": 27.41,
+    "price": 80.97,
+    "updated_pkt": "02 Jan 2027, 01:28:31 AM PKT"
   },
   "RSIBN": {
-    "state": "neutral",
-    "rsi": 45.31,
-    "price": 24.51,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "bear",
+    "rsi": 37.27,
+    "price": 23.97,
+    "updated_pkt": "02 Jan 2027, 01:28:32 AM PKT"
   },
   "RSID": {
-    "state": "neutral",
-    "rsi": 50.72,
+    "state": "bear",
+    "rsi": 37.46,
     "price": 0.51,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "updated_pkt": "02 Jan 2027, 01:28:32 AM PKT"
   },
   "RSIEGY": {
     "state": "bear",
-    "rsi": 41.66,
-    "price": 136.35,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "rsi": 42.27,
+    "price": 138.9,
+    "updated_pkt": "02 Jan 2027, 01:28:32 AM PKT"
   },
   "RSIG": {
     "state": "bear",
-    "rsi": 39.67,
-    "price": 99.0,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "rsi": 22.11,
+    "price": 89.21,
+    "updated_pkt": "02 Jan 2027, 01:28:32 AM PKT"
   },
   "RSIGI": {
     "state": "neutral",
-    "rsi": 43.97,
-    "price": 100.34,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "rsi": 54.95,
+    "price": 102.44,
+    "updated_pkt": "02 Jan 2027, 01:28:32 AM PKT"
   },
   "RSII": {
-    "state": "neutral",
-    "rsi": 54.49,
-    "price": 101.56,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "bear",
+    "rsi": 34.39,
+    "price": 95.64,
+    "updated_pkt": "02 Jan 2027, 01:28:32 AM PKT"
   },
   "RSIL": {
-    "state": "neutral",
-    "rsi": 51.63,
-    "price": 70.0,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "bear",
+    "rsi": 40.9,
+    "price": 68.1,
+    "updated_pkt": "02 Jan 2027, 01:28:32 AM PKT"
   },
   "RSIM": {
-    "state": "neutral",
-    "rsi": 48.76,
-    "price": 22.85,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "bear",
+    "rsi": 15.43,
+    "price": 19.65,
+    "updated_pkt": "02 Jan 2027, 01:28:32 AM PKT"
   },
   "RSIMO": {
-    "state": "bull",
-    "rsi": 64.21,
-    "price": 162.75,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "neutral",
+    "rsi": 46.84,
+    "price": 153.0,
+    "updated_pkt": "02 Jan 2027, 01:28:32 AM PKT"
   },
   "RSIND": {
-    "state": "bull",
-    "rsi": 74.63,
-    "price": 12.5,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "neutral",
+    "rsi": 49.84,
+    "price": 10.58,
+    "updated_pkt": "02 Jan 2027, 01:28:32 AM PKT"
   },
   "RSIRI": {
     "state": "neutral",
-    "rsi": 46.94,
-    "price": 31.75,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "rsi": 53.91,
+    "price": 33.17,
+    "updated_pkt": "02 Jan 2027, 01:28:32 AM PKT"
   },
   "RSITE": {
     "state": "bear",
-    "rsi": 35.13,
-    "price": 111.42,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "rsi": 34.33,
+    "price": 108.82,
+    "updated_pkt": "02 Jan 2027, 01:28:32 AM PKT"
   },
   "RSITM": {
-    "state": "bull",
-    "rsi": 77.34,
-    "price": 176.0,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "bear",
+    "rsi": 36.8,
+    "price": 148.91,
+    "updated_pkt": "02 Jan 2027, 01:28:33 AM PKT"
   },
   "RSJM": {
-    "state": "bear",
-    "rsi": 32.95,
-    "price": 125.0,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "neutral",
+    "rsi": 46.66,
+    "price": 128.47,
+    "updated_pkt": "02 Jan 2027, 01:28:33 AM PKT"
   },
   "RSKDD": {
-    "state": "bear",
-    "rsi": 37.29,
-    "price": 6.6,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "bull",
+    "rsi": 68.03,
+    "price": 8.55,
+    "updated_pkt": "02 Jan 2027, 01:28:33 AM PKT"
   },
   "RSKE": {
-    "state": "neutral",
-    "rsi": 49.64,
-    "price": 28.56,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "bear",
+    "rsi": 35.6,
+    "price": 27.48,
+    "updated_pkt": "02 Jan 2027, 01:28:33 AM PKT"
   },
   "RSKHSY": {
-    "state": "bear",
-    "rsi": 37.34,
-    "price": 19.79,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "neutral",
+    "rsi": 50.72,
+    "price": 20.24,
+    "updated_pkt": "02 Jan 2027, 01:28:33 AM PKT"
   },
   "RSKHU": {
-    "state": "neutral",
-    "rsi": 51.78,
-    "price": 8.58,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "bear",
+    "rsi": 26.43,
+    "price": 6.47,
+    "updated_pkt": "02 Jan 2027, 01:28:33 AM PKT"
   },
   "RSKHX": {
-    "state": "neutral",
-    "rsi": 54.14,
-    "price": 6.65,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "bear",
+    "rsi": 27.77,
+    "price": 4.97,
+    "updated_pkt": "02 Jan 2027, 01:28:33 AM PKT"
   },
   "RSKHY": {
-    "state": "neutral",
-    "rsi": 56.29,
-    "price": 132.04,
-    "updated_pkt": "19 Dec 2026, 06:05:33 PM PKT"
+    "state": "bear",
+    "rsi": 28.46,
+    "price": 115.75,
+    "updated_pkt": "02 Jan 2027, 01:28:33 AM PKT"
   },
   "RSKM": {
     "state": "neutral",
